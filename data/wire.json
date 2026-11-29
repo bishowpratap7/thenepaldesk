@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T16:50:41.761944+00:00",
+ "generated_at": "2026-11-29T16:51:26.536840+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-29T16:50:41.761913+00:00",
+   "fetched_at": "2026-11-29T16:51:26.536788+00:00",
    "stale": false,
    "items": [
     {
@@ -136,7 +136,7 @@
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-29T16:50:41.761928+00:00",
+   "fetched_at": "2026-11-29T16:51:26.536803+00:00",
    "stale": false,
    "items": [
     {
@@ -238,7 +238,7 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T16:50:41.761932+00:00",
+   "fetched_at": "2026-11-29T16:51:26.536806+00:00",
    "stale": false,
    "items": [
     {
@@ -279,14 +279,6 @@
      "source": "Ratopati",
      "published": "2026-11-29T12:15:00+00:00",
      "summary": "Kathmandu. The Supreme Court has postponed the date for delivering a verdict (Nisu) in the case of Maina Sunuwar, a...",
-     "image": ""
-    },
-    {
-     "title": "FNJ launches protest against Press Council ordinance",
-     "url": "https://peoplesreview.com.np/2026/11/29/fnj-launches-protest-against-press-council-ordinance/",
-     "source": "Peoples Review",
-     "published": "2026-11-29T12:15:00+00:00",
-     "summary": "Kathmandu, November 29: The Federation of Nepali Journalists (FNJ), which has launched a protest demanding, among other things, the scrapping of the ordinance on the Press Council,",
      "image": ""
     },
     {
@@ -336,11 +328,19 @@
      "published": "2026-11-29T10:47:41+00:00",
      "summary": "Damauli (Tanahun), November 29 Minister for Infrastructure Development Sunil Lamsal has pledged to begin construction of the Ghumune Bridge connecting Tanahun and Chitwan within a ",
      "image": ""
+    },
+    {
+     "title": "Nepali Congress sets dates for district, provincial conventions",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRXhHZXFQZldzNkVQOU5mOHJUWklwNXFLLTdQdHF5TkhORVotajI2c0VUSk4tcjMzQXJSVWE4SjRGYXhLa3NvTFdLUzRScUlIc3lEQnljdlRxWmh6THhnRVZKVHg3YVFBamVDVGpjQ25qNW1tc3g1WThMcV91M0pfNWR3TzVoenhhaElqNElIMUFrSGxjZ1dUY0RtckJDVGkxd29VUndlMA?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-11-29T10:32:28+00:00",
+     "summary": "Nepali Congress sets dates for district, provincial conventions&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
     }
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-29T16:50:41.761935+00:00",
+   "fetched_at": "2026-11-29T16:51:26.536809+00:00",
    "stale": false,
    "items": [
     {
@@ -353,7 +353,7 @@
     },
     {
      "title": "रुकुमपश्चिममा जिप दुर्घटना हुँदा चालकको मृत्यु, पाँच जना घाइते",
-     "url": "https://gorkhapatraonline.com/news/230897",
+     "url": "https://www.gorkhapatraonline.com/news/230897",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-11-29T16:40:32+00:00",
      "summary": "राजु लामिछानेरुकुमपश्चिम, मङ्सिर १३ गते । रुकुम पश्चिममा जिप दुर्घटना हुँदा एक जनाको मृत्यु भएको छ भने पाँच जना घाइते भएका छन् । आइतबार बेलुका बाँफिकोट गाउँपालिका ८ दुलीस्थित भित्र",
@@ -401,7 +401,7 @@
     },
     {
      "title": "किस्ट शिक्षण अस्पताल र  मेदान्ताबिचको सहकार्य एक वर्ष पूरा",
-     "url": "https://gorkhapatraonline.com/news/230896",
+     "url": "https://www.gorkhapatraonline.com/news/230896",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-11-29T16:22:07+00:00",
      "summary": "काठमाडौं, मङ्सिर १३ गते। किस्ट शिक्षण अस्पताल र भारतको मेदान्ता–गुरुग्रामबिच चिकित्सकीय सहकार्य सुरु भएको एक वर्ष पूरा भएको छ । जटिल स्वास्थ्य समस्याको उपचारका लागि विशेषज्ञ चिकित्",
