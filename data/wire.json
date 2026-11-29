@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T20:56:41.366416+00:00",
+ "generated_at": "2026-11-29T21:27:16.608679+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-29T20:56:41.366380+00:00",
+   "fetched_at": "2026-11-29T21:27:16.608637+00:00",
    "stale": false,
    "items": [
     {
@@ -136,7 +136,7 @@
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-29T20:56:41.366395+00:00",
+   "fetched_at": "2026-11-29T21:27:16.608651+00:00",
    "stale": false,
    "items": [
     {
@@ -161,14 +161,6 @@
      "source": "The Himalayan Times",
      "published": "2026-11-29T08:27:24+00:00",
      "summary": "Why Nepal's pre-departure training for migrant workers needs an overhaul&nbsp;&nbsp;The Himalayan Times",
-     "image": ""
-    },
-    {
-     "title": "Number of Nepalis in Australia tops 213,000, up nearly five-fold in a decade",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOOWRGTTFQUVpRdmFQVjR1Uko2dmtKWW5ZcFNmUlpNbmg4YldZZGRjLU43TVVhWG1QaEJ2VTJPUXZJT1NBbjR1enA0UlpnbVFnZHUwTFJFSzhyMW1aTnM3SjdOUjhrR2NxR0NlZE5iaXRTbzZhS1FzWDNB?oc=5",
-     "source": "OnlineKhabar English News",
-     "published": "2026-11-29T06:19:26+00:00",
-     "summary": "Number of Nepalis in Australia tops 213,000, up nearly five-fold in a decade&nbsp;&nbsp;OnlineKhabar English News",
      "image": ""
     },
     {
@@ -234,11 +226,19 @@
      "published": "2026-11-24T06:02:53+00:00",
      "summary": "Over 600 Nepali workers in Romania report pay and accommodation dispute&nbsp;&nbsp;The Kathmandu Post",
      "image": ""
+    },
+    {
+     "title": "Export Promotion Federation and Omani Non-Resident Nepali Social Club Sign Understanding",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQV9qTXk0ZVo1eGs4MnFqTWZQQS0tRHhfQTYzV19hMTBGYjE4Wmg4a0xDQ3pFR2ktTHowZ3MwRUgwRW11N2U4Y0l5eGR3S0p6MnhtNXVLMElLeGJ4WV9SUnE3NEN5eC1ZMjNxS3JjM0I0SVZPMjRlYzAxZWp2YTgtQnVyTHRQMkRWUERyd1l2NnVYTFloYkQwOUlnOEZZeHpo?oc=5",
+     "source": "Ratopati",
+     "published": "2026-11-11T18:51:21+00:00",
+     "summary": "Export Promotion Federation and Omani Non-Resident Nepali Social Club Sign Understanding&nbsp;&nbsp;Ratopati",
+     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-29T20:56:41.366398+00:00",
+   "fetched_at": "2026-11-29T21:27:16.608655+00:00",
    "stale": false,
    "items": [
     {
@@ -250,19 +250,19 @@
      "image": ""
     },
     {
+     "title": "Speaker Aryal pledges private sector’s concern in lawmaking",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMzVEcEFrWWYybkRUODYzRzBYTy1yMXFYbnVwdU5hajlPWjJnN3FzeDFXczlrdDFpb1NGdGZsc3JRRUg2bGl5S3AydmtXa3d0RGthWWpsdTBzYldvZXBjWjAwNFctZ2pXVWRMLWk1NHNRd182d0hSRXlEZk00Qnp1bkhubEx3VHc5UWFqQkR0WkQ3UUJHRzZra1gwamF6RjRXUmc?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-11-29T15:14:34+00:00",
+     "summary": "Speaker Aryal pledges private sector’s concern in lawmaking&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
+    {
      "title": "Acting PM Netanyahu and Opposition Leader Eisenkot Hold Talks on Unity Government",
      "url": "http://english.ratopati.com/story/88841/initiative-to-form-a-national-unity-government-in-israel-discussions-between-netanyahu-and-eisenkot",
      "source": "Ratopati",
      "published": "2026-11-29T15:11:27+00:00",
      "summary": "Kathmandu. Acting Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot held talks on Sunday with the aim of creating...",
-     "image": ""
-    },
-    {
-     "title": "Speaker Aryal pledges private sector’s concern in lawmaking",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMzVEcEFrWWYybkRUODYzRzBYTy1yMXFYbnVwdU5hajlPWjJnN3FzeDFXczlrdDFpb1NGdGZsc3JRRUg2bGl5S3AydmtXa3d0RGthWWpsdTBzYldvZXBjWjAwNFctZ2pXVWRMLWk1NHNRd182d0hSRXlEZk00Qnp1bkhubEx3VHc5UWFqQkR0WkQ3UUJHRzZra1gwamF6RjRXUmc?oc=5",
-     "source": "Nepalnews.com",
-     "published": "2026-11-29T15:08:31+00:00",
-     "summary": "Speaker Aryal pledges private sector’s concern in lawmaking&nbsp;&nbsp;Nepalnews.com",
      "image": ""
     },
     {
@@ -340,7 +340,7 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-29T20:56:41.366401+00:00",
+   "fetched_at": "2026-11-29T21:27:16.608657+00:00",
    "stale": false,
    "items": [
     {
@@ -353,7 +353,7 @@
     },
     {
      "title": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
-     "url": "https://gorkhapatraonline.com/news/230898",
+     "url": "https://www.gorkhapatraonline.com/news/230898",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-11-29T17:28:31+00:00",
      "summary": "तिलाचन पाण्डेगुल्मी, मङ्सिर १३ गते । इस्मा गाउँपालिका वडा नम्वर दुईका ७१ वर्षीय लालबहादुर कुमार शुक्रबार दिउँसो तम्घासको एक होटलमा बास बस्नुभयो ।रेसुङगा नगरपालिका वडा नम्बर २ उदिनढ",
@@ -361,7 +361,7 @@
     },
     {
      "title": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
-     "url": "https://gorkhapatraonline.com/news/230901",
+     "url": "https://www.gorkhapatraonline.com/news/230901",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-11-29T17:14:47+00:00",
      "summary": "पाँचथर, मङ्सिर १३ गते । कोशी प्रदेशका मुख्यमन्त्री हिक्मतकुमार कार्कीले पहाडमा निर्माण भएका सडक बसाइँसराइको माध्यम बन्न नहुने बताउनुभएको छ ।कालोपत्र सडक बनेपछि पनि बसाइँ सर्नेक्रम.",
@@ -385,7 +385,7 @@
     },
     {
      "title": "बेपत्ता बालकको खोजी कार्य जारी",
-     "url": "https://gorkhapatraonline.com/news/230899",
+     "url": "https://www.gorkhapatraonline.com/news/230899",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-11-29T16:58:05+00:00",
      "summary": "अमरराज नहर्कीतनहुँ, मङ्सिर १३ गते । तनहुँको आँबुखैरेनी गाउँपालिका–४ डम्पिङस्थित पृथ्वी राजमार्गबाट भिरमा खसेर बेपत्ता भएका १५ वर्षीय बालक फेला पार्न सकिएको छैन । चितवनको भरतपुर महा",
@@ -409,7 +409,7 @@
     },
     {
      "title": "रुकुमपश्चिममा जिप दुर्घटना हुँदा चालकको मृत्यु, पाँच जना घाइते",
-     "url": "https://gorkhapatraonline.com/news/230897",
+     "url": "https://www.gorkhapatraonline.com/news/230897",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-11-29T16:40:32+00:00",
      "summary": "राजु लामिछानेरुकुमपश्चिम, मङ्सिर १३ गते । रुकुम पश्चिममा जिप दुर्घटना हुँदा एक जनाको मृत्यु भएको छ भने पाँच जना घाइते भएका छन् । आइतबार बेलुका बाँफिकोट गाउँपालिका ८ दुलीस्थित भित्र",
@@ -465,7 +465,7 @@
     },
     {
      "title": "किस्ट शिक्षण अस्पताल र  मेदान्ताबिचको सहकार्य एक वर्ष पूरा",
-     "url": "https://gorkhapatraonline.com/news/230896",
+     "url": "https://www.gorkhapatraonline.com/news/230896",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-11-29T16:22:07+00:00",
      "summary": "काठमाडौं, मङ्सिर १३ गते। किस्ट शिक्षण अस्पताल र भारतको मेदान्ता–गुरुग्रामबिच चिकित्सकीय सहकार्य सुरु भएको एक वर्ष पूरा भएको छ । जटिल स्वास्थ्य समस्याको उपचारका लागि विशेषज्ञ चिकित्",
