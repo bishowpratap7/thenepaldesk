@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T23:31:51.873700+00:00",
+ "generated_at": "2026-11-29T00:02:18.916308+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-28T23:31:51.873677+00:00",
+   "fetched_at": "2026-11-29T00:02:18.916272+00:00",
    "stale": false,
    "items": [
     {
@@ -136,9 +136,25 @@
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-28T23:31:51.873688+00:00",
+   "fetched_at": "2026-11-29T00:02:18.916284+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "न्युयोर्क बस्ने नेपाली गणेश बिष्ट ६८ हजार डलर ठगी प्रकरणमा दोषी",
+     "url": "https://www.khasokhas.com/238004",
+     "source": "Khasokhas",
+     "published": "2026-11-28T22:35:51+00:00",
+     "summary": "न्युयोर्क — अमेरिकाको न्युयोर्कस्थित वुडसाइड, क्विन्समा बस्दै आएका २८ वर्षीय नेपाली नागरिक गणेश बिष्टले लुइजियानाकी ८२ वर्षीया महिलालाई ६८ हजार डलर ठगी गर्ने योजनामा संलग्न रहेको स",
+     "image": ""
+    },
+    {
+     "title": "नेपालमा एमसीसीको खर्च लेखापरीक्षणमा दुई आन्तरिक नियन्त्रण कमजोरी र एउटा अनियमितता फेला",
+     "url": "https://www.khasokhas.com/238000",
+     "source": "Khasokhas",
+     "published": "2026-11-28T22:00:50+00:00",
+     "summary": "नेपालमा मिलेनियम च्यालेन्ज कर्पोरेसन (एमसीसी) अन्तर्गत सञ्चालित कार्यक्रमका लागि खर्च गरिएको करिब ३ करोड ५७ लाख डलरको स्वतन्त्र लेखापरीक्षणले आर्थिक विवरणलाई समग्रमा सही र निष्पक्ष",
+     "image": ""
+    },
     {
      "title": "बाढीको तीनमहिनापछि पनि सामान्य जीवनमा फर्कन सकेका छैनन् नेपाली बालबालिका, पुनर्स्थापना चुनौतीपूर्ण",
      "url": "https://www.khasokhas.com/237996",
@@ -156,14 +172,6 @@
      "image": ""
     },
     {
-     "title": "नोभेम्बर ३० देखि १० हजार डलरभन्दा बढी बालभरण ऋण भएका अमेरिकीको पासपोर्ट रद्द गरिने",
-     "url": "https://www.khasokhas.com/237967",
-     "source": "Khasokhas",
-     "published": "2026-11-27T15:07:11+00:00",
-     "summary": "न्युयोर्क — अमेरिकामा सन्तानको हेरचाह र पालनपोषणका लागि बुझाउनुपर्ने रकम (चाइल्ड सपोर्ट) नतिर्ने अभिभावकको अमेरिकी पासपोर्ट रद्द गर्ने अभियानलाई ट्रम्प प्रशासनले थप कडा बनाएको छ। अ",
-     "image": ""
-    },
-    {
      "title": "Over 600 Nepali workers in Romania report pay and accommodation dispute",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOXpsMmhOVGFPZG16bHhuTFQxZ3gwSWdqMzhUdWg1Z2lXenIxQ2ZDYUpOUGZGUEtOOW5fekY5ZUp5elVCVEpUOUhXaWNXWDFXcjZ1Sm9fMGtqZHNQRUlpM0k0UXNfWS1OM2FaODY3WVRxODd5d19SZTNFY0RXcS0wNWo0c2c5NHF6enAyUmxGZVJ4NUFDaEpKclk1YzhDM2JIaWRwSEE3M2RFYVJNUGQ2N0NGbFV1Z2ZqY2lxcXFRWU13QQ?oc=5",
      "source": "The Kathmandu Post",
@@ -172,19 +180,11 @@
      "image": ""
     },
     {
-     "title": "Export Promotion Federation and Omani Non-Resident Nepali Social Club Sign Understanding",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQV9qTXk0ZVo1eGs4MnFqTWZQQS0tRHhfQTYzV19hMTBGYjE4Wmg4a0xDQ3pFR2ktTHowZ3MwRUgwRW11N2U4Y0l5eGR3S0p6MnhtNXVLMElLeGJ4WV9SUnE3NEN5eC1ZMjNxS3JjM0I0SVZPMjRlYzAxZWp2YTgtQnVyTHRQMkRWUERyd1l2NnVYTFloYkQwOUlnOEZZeHpo?oc=5",
-     "source": "Ratopati",
-     "published": "2026-11-11T18:51:21+00:00",
-     "summary": "Export Promotion Federation and Omani Non-Resident Nepali Social Club Sign Understanding&nbsp;&nbsp;Ratopati",
-     "image": ""
-    },
-    {
-     "title": "Second Convention of Non-Resident Nepali Forum International Committee to be Inaugurated by Bidya Devi Bhandari",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjJTWjlxQndGdnBONGR3Y0NXYV9oVDEwZ0VKMkx6Qzg5Vm51bEFSUk9iaGYwN3lvYklOOEphRm9UUk1BbEd5R3hMTllITzNGS3htVmtta2U2Z3pOVS1tSTRZNjVuVUplNWlDZXhFWmp1M2NHb1p2aFFBZm5vcmZwaU5BNEZueGZfbWNzLVdRVVlwazVGWkJBYm15NE83c0ZNakEzTmkway00LWFoMXBTRTNpWXdBS1RyZHNPNnVRQjJKclU4SUVFZWMzOVAzYjN2cVpR?oc=5",
-     "source": "Ratopati",
-     "published": "2026-11-04T03:34:24+00:00",
-     "summary": "Second Convention of Non-Resident Nepali Forum International Committee to be Inaugurated by Bidya Devi Bhandari&nbsp;&nbsp;Ratopati",
+     "title": "The syndicate behind Malaysia’s migration racket",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR0xaX3VzSEhBanRzVmhXS0VKb1dyZGR3NUppR2RaVFo2akdfWE0zWm1IaDJFaXZJejFYeWlpaHg4eThRMzZVTDJBNUl0ekY0RXhoY28tejJVdEIxNW9MaDJObEV1MW4xVXMtYXgyLUtYVFhDTHRicTZQOHdLZHRUdnBBYUQyZEI3ZTZXcTJReE1aS05rcXc?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-11-22T04:17:40+00:00",
+     "summary": "The syndicate behind Malaysia’s migration racket&nbsp;&nbsp;Nepalnews.com",
      "image": ""
     },
     {
@@ -196,22 +196,6 @@
      "image": ""
     },
     {
-     "title": "Non-Resident Nepali Campaign: From Emotional Connection to Economic Partnership",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEwzS2tZaEtFRzhFU0hCTV9vLWM0YTFZZkVMY1NfNlBtdFNMT19JX09HVnlaN1FUZ19xV1JVa19SNGc4TzVtZW90ZnpkMC1KNWVSa2NSc0JaYnRJaHZEdHhZLU4yNlBUUlA5MldQTVE0QnlsWE9FMy1WWGpURzAwQW1xMTZzcWdsVzNyQ29ZN2RJWGc3RmpMeVRUcDUzSzFjNC02bmVn?oc=5",
-     "source": "Ratopati",
-     "published": "2026-10-11T07:00:00+00:00",
-     "summary": "Non-Resident Nepali Campaign: From Emotional Connection to Economic Partnership&nbsp;&nbsp;Ratopati",
-     "image": ""
-    },
-    {
-     "title": "Non-Resident Nepali Association Portugal Opens Office in Lisbon",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUdIVm1Kc1h6b1RmQ1VhQXd5TmZBek8tYWRWeG9FT2FLTkJnWS1IMmRXTmtSeFdoQXhiOEpJeFVXSkVxa3c5RW1YV1U4U1BPa09JcGtPUUdiamNXQWpZMmdxTkRjS19PX3ZNVFVYTGx3OWNKWDFQRzBncW9iR0I1UldkMDJBUWZqM0ZrN3RpMUpmWFkyMHhhakc0WUxScGlpYVZzQlJWYmlQV1Foc1U1eEtrQUZPVl9rWUNQZU5xNA?oc=5",
-     "source": "Hamro Patro",
-     "published": "2026-10-07T07:00:00+00:00",
-     "summary": "Non-Resident Nepali Association Portugal Opens Office in Lisbon&nbsp;&nbsp;Hamro Patro",
-     "image": ""
-    },
-    {
      "title": "Nepali Diaspora Gathering in Washington Highlights Entrepreneurship and Investment in Nepal",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXVhVHBNelhhNGRrdnBXZmxEa3pxQW16Um1VbXA3eHphbzk5cUI2TW9sOEVfWXh4Rk5KWGc3SUFVMy1mdUNEMGdyWGhyNHdQbVVDamJWSzFOM1g2NkVrQldTVzZ6WGVUajhOODN6Y1c5a3VYZ3FxLVB2WVBpXzk5by1BQjR2TERWSFg2X2xRNnRsRlRQel9tcjdxbEFnWVAybTJ5VnZMLUNRZS03a1g5UW5IUmwweWNtTkFZLXJn?oc=5",
      "source": "South Asian Herald",
@@ -220,25 +204,41 @@
      "image": ""
     },
     {
-     "title": "NRN Asia-Pacific Deputy Coordinator Rakesh Prasad Mahato States Nepalis Abroad are Economically Empowered",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcFFNSTRDbHdhLUVTRWhsM3FHM0VORTFaZldyWTkzbEpiRXluOEpfNzU2V19mMkc2YWRmNk5rWnRKR2E5ZE0ySjJITW9STGRBczlqVzA5bURvMklrTUlFUk95RmZoWGh3Y2hJZ3Z5SDBnYnZqRV9hZEdKZVBTSldiemxOTWt6SDA4UFY4T1QxWkRQMG1FTkVzT0hjN3JZZmtVZ1Bvejk2RHlUNEN1V3p1VldFZWMzeHlvMlU3SWh0MGthWVJWY0dZ?oc=5",
-     "source": "Ratopati",
-     "published": "2026-10-02T06:26:21+00:00",
-     "summary": "NRN Asia-Pacific Deputy Coordinator Rakesh Prasad Mahato States Nepalis Abroad are Economically Empowered&nbsp;&nbsp;Ratopati",
+     "title": "'Nepali Diaspora, a crucial pillar of Nepal's development journey'",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRaG5CSGdWZnZyeFEyLWNaQXRMSENwZGtjb19ORlFCeV9XOEljYVdjLW5SVUIzRXBXak03Z1pJU3lhLUVodnBndjRrb08zVUJ2?oc=5",
+     "source": "The Rising Nepal",
+     "published": "2026-09-26T10:31:06+00:00",
+     "summary": "'Nepali Diaspora, a crucial pillar of Nepal's development journey'&nbsp;&nbsp;The Rising Nepal",
      "image": ""
     },
     {
-     "title": "Foreign Minister Receives 17-Point Suggestions from NRNAs USA",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUMzRGo5eDQ2X0lVYUdfRTlmQnhRWGswMFA4TTM5RmJFd3lTbWtMRXNqZ3ozRjNYM1VsY09FVHFoWERBQXloa3h2czJwYzdVbWRRQW1Ybk9RVmhwalVkOGNzeHU4MVd0cXk2ZEVtcVdzRm9VLVR3MTgtM3ExbEs3YzVKeEwzRG1PMU9GSXljQnFjeFlEeU5oX3g2S01oU1ZtLUNXUlVoa1BkWXZldzJDNWdKT3BFb0NTSm5CV2p3?oc=5",
-     "source": "Ratopati",
-     "published": "2026-09-28T11:53:53+00:00",
-     "summary": "Foreign Minister Receives 17-Point Suggestions from NRNAs USA&nbsp;&nbsp;Ratopati",
+     "title": "Foreign Minister Khanal interacts with Nepali diaspora in New York",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUUVOZHdHclBMa0JlMzFGaFoxVVN2b0RuREU2RUo4MmxsSUNEOEF4OFhxWm9SM3ZlMnJNSXZDNE5pQ29LcFBNWk1YMWFfVzFPN0pSU3ZteFZsdWpXcDlhV2ZHVU9tcVMxODQ5aUdxclpEeVhVZ21LR3lrQWt1Vl9SZFJlRFJxdXVFRmlXaFltYVNZOUxzOTQ4c04zd0VjQUpLN3A4QVNIRjZwQ3B6?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-09-26T07:00:00+00:00",
+     "summary": "Foreign Minister Khanal interacts with Nepali diaspora in New York&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
+    {
+     "title": "How Nepali diaspora is responding to flood disaster and how Australians can help in relief effort",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOEp0NWdCeWpsZWRIZXREUVVBdzBTck5SaFRyTmcwcU9vMGd0V1d3ZU80djdmem9BOGx1Q203bzFvTDYwRzVvWVFvX0hhdjltdktXN3E2LTlrRXl6ZzFTLURKbFpFU3U3dWxvTmU4SDAydjZTb0g4S0pvUFdKbDE5WmtVZWFmR2hsQjJIX2toQlVyR2h1eWVvdWlOMzRlcEpsOTNWX2hJaVB1eTVWTWxGSjc1VQ?oc=5",
+     "source": "The Guardian",
+     "published": "2026-08-28T07:00:00+00:00",
+     "summary": "How Nepali diaspora is responding to flood disaster and how Australians can help in relief effort&nbsp;&nbsp;The Guardian",
+     "image": ""
+    },
+    {
+     "title": "Dhurmus-Suntali Launch New U.S.-Based Comedy Series Focused on Nepali Diaspora Life",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzFlUGpUUENSS2J6bDFNVzU1aUdYN1RTN054OWViX3ZON1JRRmhFaXJ3NW5XWUxpeTllRFdEU1FfSk0zeE9xTGpZZ3dsUHZIWFZTX0p2NEw3a1JqSC1ReXh0Ump0amJkamE3RjNmcEh0Nk9LMGhFUTZ2VjBnY2xIb3MyWnY5UndIOG13XzVwZzl1NERsT1BabEhDMzFwNi1kTXdsY0JWcGMwNFMzNmFZUDRnSXc?oc=5",
+     "source": "NepYork",
+     "published": "2026-08-25T07:00:00+00:00",
+     "summary": "Dhurmus-Suntali Launch New U.S.-Based Comedy Series Focused on Nepali Diaspora Life&nbsp;&nbsp;NepYork",
      "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-28T23:31:51.873691+00:00",
+   "fetched_at": "2026-11-29T00:02:18.916286+00:00",
    "stale": false,
    "items": [
     {
@@ -255,14 +255,6 @@
      "source": "Nepalnews.com",
      "published": "2026-11-28T15:18:20+00:00",
      "summary": "NC urges government to address economic and livelihood concerns&nbsp;&nbsp;Nepalnews.com",
-     "image": ""
-    },
-    {
-     "title": "Infrastructure Development Minister’s directive to speed up works on Shaktikhor Industrial Zone",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbzliZzRPX0M2NDI1d3ZIMzFyM0R6eGIxbEpLanIyUkd2d0dZdi1KeXRZemEyM0VVbU9pMzdTZDU4aXRwbmFXdF9hOWdTbUNOc2Q5VGp5dXlwSGlPMW9FMkZ5aVc2VWdocHE1Nm1kRTJrb1cybW9xSWZKSGJvWjZUc1pkUnJyLVhHTmZLa0RnRmloSF9QZ1lhR0FCeTZiV3J3RnRuUmFNdEJkeGgzMENPRUtrT3JRLWpaWmZkazEyaFhLVkMwczlrMkdJcWFaNVk?oc=5",
-     "source": "Nepalnews.com",
-     "published": "2026-11-28T14:58:05+00:00",
-     "summary": "Infrastructure Development Minister’s directive to speed up works on Shaktikhor Industrial Zone&nbsp;&nbsp;Nepalnews.com",
      "image": ""
     },
     {
@@ -306,6 +298,14 @@
      "image": ""
     },
     {
+     "title": "PM Shah to Visit China by January 2027",
+     "url": "https://peoplesreview.com.np/2026/11/28/pm-shah-to-visit-china-by-january-2027/",
+     "source": "Peoples Review",
+     "published": "2026-11-28T13:24:55+00:00",
+     "summary": "Kathmandu, November 28: Prime Minister Balendra Shah, popularly known as Balen, is set to visit Nepal’s northern neighbour, China, by January 2027. The Nepali Embassy in China and ",
+     "image": ""
+    },
+    {
      "title": "Koshi Province Government's Staffing Structure Review Stalled Amidst Legal Hurdles and Opposition",
      "url": "http://english.ratopati.com/story/88732/koshi-governments-onm-is-stranded",
      "source": "Ratopati",
@@ -340,9 +340,57 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-28T23:31:51.873693+00:00",
+   "fetched_at": "2026-11-29T00:02:18.916288+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "आइतबार कुन भगवानको पूजा गर्ने ?",
+     "url": "https://khabarhub.com/2026/29/1052612/",
+     "source": "Khabarhub (नेपाली)",
+     "published": "2026-11-28T23:54:29+00:00",
+     "summary": "काठमाडौँ– आज २०८३ साल मङ्सिर १३ गते आइतबार । सन् २०२६ नोभेम्बर २९ तारिख। मंसिर कृष्ण पक्षको पञ्चमी तिथि। हिन्दू धर्मअनुसार आइतबार सूर्यदेवको बार मानिन्छ, र यस दिन उनको पूजा गरिन्छ ",
+     "image": ""
+    },
+    {
+     "title": "म्यानमारमा सैन्य हवाई आक्रमणमा दर्जनौंको मृत्यु, विवाह समारोह र विद्यालयसमेत निशाना",
+     "url": "https://www.onlinekhabar.com/2026/11/2067047/dozens-killed-in-military-airstrikes-in-myanmar-weddings-and-schools-targeted",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-28T23:53:09+00:00",
+     "summary": "१३ मंसिर, काठमाडौं । म्यानमारका सेनाले विवाह समारोह स्थल र विद्यालयसहित विभिन्न स्थानमा हवाई आक्रमण गर्दा दर्जनौं नागरिकको मृत्यु भएको छ । बीबीसीका अनुसार शनिबार दिउँसो दक्षिणी शान",
+     "image": ""
+    },
+    {
+     "title": "डिपिआर सर्भे भएको चार वर्ष बित्दा पनि बनेन कोरलानाकाका पूर्वाधार",
+     "url": "https://www.ratopati.com/story/608265/four-years-after-the-dpr-survey-infrastructure-in-koralanaka-has-not-been-built",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-28T23:44:05+00:00",
+     "summary": "मुस्ताङ । नेपाल–चीन उत्तरी कोरलानाकामा भौतिक पूर्वाधार निर्माणका लागि विस्तृत परियोजना प्रतिवेदन (डिपिआर) तयार भएको चार वर्ष बितिसक्दासमेत निर्माण कार्य सुरु हुन सकेको छैन । विसं २",
+     "image": "https://npcdn.ratopati.com/media/news/mknVJGe0of.jpg"
+    },
+    {
+     "title": "आइतबारका लागि तोकियो विदेशी मुद्राको विनिमयदर",
+     "url": "https://khabarhub.com/2026/29/1052610/",
+     "source": "Khabarhub (नेपाली)",
+     "published": "2026-11-28T23:43:12+00:00",
+     "summary": "काठमाडौँ– नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४८ पैसा र बिक्रीदर १४९ रुपैयाँ ०८ पैस",
+     "image": ""
+    },
+    {
+     "title": "‘हामी तयार छौँ अभियान’का लागि कांग्रेसको अभिमुखीकरण कार्यक्रम आज हुँदै",
+     "url": "https://deshsanchar.com/2026/11/29/1257367/",
+     "source": "Desh Sanchar (देशसञ्चार)",
+     "published": "2026-11-28T23:40:21+00:00",
+     "summary": "काठमाडौँ- नेपाली कांग्रेसले देशभरका ७५३ वटै स्थानीय तहमा सञ्चालन गर्न...",
+     "image": ""
+    },
+    {
+     "title": "आज यस्तो छ विदेशी मुद्राको विनिमयदर",
+     "url": "https://www.onlinekhabar.com/2026/11/2067045/todays-foreign-exchange-rate-is-55",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-28T23:36:35+00:00",
+     "summary": "१३ मंसिर, काठमाडौं । नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४८ पैसा र बिक्रीदर १४९ रुप",
+     "image": ""
+    },
     {
      "title": "आइतबार यस्तो छ विदेशी मुद्राको विनिमय दर",
      "url": "https://www.ratopati.com/story/608263/this-is-the-foreign-exchange-rate-on-sunday",
@@ -360,6 +408,14 @@
      "image": "https://rpcdn.ratopati.com/media/albums/dang_z0ojZweiTB.jpg"
     },
     {
+     "title": "डिपिआर तयार भएको चार वर्ष बित्दा पनि कोरलानाकामा पूर्वाधार निर्माण सुरु भएन",
+     "url": "https://deshsanchar.com/2026/11/29/1257364/",
+     "source": "Desh Sanchar (देशसञ्चार)",
+     "published": "2026-11-28T23:09:03+00:00",
+     "summary": "मुस्ताङ– नेपाल–चीन उत्तरी कोरलानाकामा भौतिक पूर्वाधार निर्माणका लागि विस्तृत परियोजना...",
+     "image": ""
+    },
+    {
      "title": "जापानबाट फर्किएर किवी खेतीमा रमाउँदै घर्ती",
      "url": "https://www.ratopati.com/story/608262/gharti-enjoying-kiwi-farming-after-returning-from-japan",
      "source": "Ratopati (नेपाली)",
@@ -374,6 +430,14 @@
      "published": "2026-11-28T22:58:56+00:00",
      "summary": "बैतडी । जिल्ला प्रशासन कार्यालय बैतडीले अनलाइन माध्यमबाट ‘फेसलेस’ सेवा सुरु गरेको छ । ई–गभर्नेन्सको अवधारणाअनुसार कार्यालयले आदिवासी–जनजाति, खस–आर्य तथा दलित समुदायको प्रमाणित गर्न",
      "image": "https://rpcdn.ratopati.com/media/albums/Baitadi2_WjecJyxoJO.jpg"
+    },
+    {
+     "title": "पोखराको नौबिसेटोलमा तेस्रो दाइँ महोत्सव सम्पन्न, विदेशी पर्यटकले धपाए गोरु",
+     "url": "https://deshsanchar.com/2026/11/29/1257357/",
+     "source": "Desh Sanchar (देशसञ्चार)",
+     "published": "2026-11-28T22:57:28+00:00",
+     "summary": "कास्की– पोखरा महानगरपालिका–२९ नौबिसेटोलमा शनिबार परम्परागत दाइँ महोत्सव सम्पन्न भएको...",
+     "image": ""
     },
     {
      "title": "कानुन व्यवसाय मर्यादित हुनुपर्छ : महान्यायाधिवक्ता कँडेल",
@@ -400,76 +464,12 @@
      "image": "https://npcdn.ratopati.com/media/news/real-madrid_vjmD2Q3v0u.webp"
     },
     {
-     "title": "बर्दियामा स्थानीय तहमा भूमि प्रशासन सेवा विस्तारको तयारी",
-     "url": "https://www.ratopati.com/story/608255/preparations-to-expand-land-administration-services-at-local-level-in-bardiya",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-28T18:58:35+00:00",
-     "summary": "बर्दिया । भूमि प्रशासनसम्बन्धी सेवा नागरिकलाई आफ्नै स्थानीय तहबाट उपलब्ध गराउने सरकारी नीतिअनुसार बर्दियामा सेवा विस्तारको तयारी तीव्र पारिएको छ । जिल्लाका आठ स्थानीय तहमध्ये राजाप",
-     "image": "https://npcdn.ratopati.com/media/news/OcMKe8olse.jpg"
-    },
-    {
-     "title": "जनताप्रति उत्तरदायी भएर काम गर्नुपर्छ : गृहमन्त्री गुरुङ",
-     "url": "https://www.ratopati.com/story/608254/we-must-act-responsibly-towards-the-people-home-minister-gurung",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-28T18:54:05+00:00",
-     "summary": "सुनसरी । गृहमन्त्री सुधन गुरुङले जनताप्रति उत्तरदायी भएर काम गर्नुपर्ने बताएका छन् । शनिबार इटहरीमा आयोजित तमु ह्युल छोंज धी गुरुङ राष्ट्रिय परिषद्को १५औँ राष्ट्रिय पार्षद् सभालाई ",
-     "image": "https://npcdn.ratopati.com/media/news/3GdMDj7kzy.jpg"
-    },
-    {
-     "title": "मन्त्री श्रेष्ठद्वारा म्याग्दी र पर्वतका बाढी प्रभावित क्षेत्रको निरीक्षण",
-     "url": "https://www.ratopati.com/story/608253/minister-shrestha-inspects-flood-affected-areas-of-myagdi-and-parbat",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-28T18:50:39+00:00",
-     "summary": "म्याग्दी । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले कालीगण्डकी नदीमा आएको बाढीबाट क्षति पुगेका म्याग्दी र पर्वतका विभिन्न क्षेत्रको शनिबार स्थलगत निरीक्षण गरेका छन् । स",
-     "image": "https://npcdn.ratopati.com/media/news/0WB8I5wJwM.jpg"
-    },
-    {
-     "title": "१२ बजे १२ समाचार : मधेसमा दलहरूको दौडधुप, स्वास्थ्य बजेट खुम्चिँदा आधारभूत सेवामै संकट",
-     "url": "https://www.ratopati.com/story/608251/12-oclock-12-news-political-parties-in-madhesh-crisis-in-basic-services-as-health-budget-shrinks",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-28T18:15:00+00:00",
-     "summary": "काठमाडौँ । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुति रातोपाटी ब्रिफिङमा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. संसद् र सडकबाट खबरदारी गर्ने कांग्रेसको न",
-     "image": "https://npcdn.ratopati.com/media/news/12-news_A7brB45rup.webp"
-    },
-    {
-     "title": "एक करोडभन्दा बढी मूल्यको फर्सीको बियाँ बरामद",
-     "url": "https://www.ratopati.com/story/608252/pumpkin-seeds-worth-over-rs-10-million-seized",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-28T18:05:34+00:00",
-     "summary": "झापा । यहाँको मेचीनगर नगरपालिका–१ स्थित भालुखोपको जङ्गलमा लुकाई छिपाइ राखिएको अवस्थामा १९ हजार ४०० केजी फर्सीको बियाँ बरामद भएको छ । सशस्त्र प्रहरी बल नेपाल नं २ गण झापाबाट खटिएको ",
-     "image": "https://npcdn.ratopati.com/media/news/jhapa__dhzolqasr2_QnjZRO8TPN.webp"
-    },
-    {
-     "title": "स्रोत नखुलेको रकमसहित दुई भारतीय नागरिक पक्राउ",
-     "url": "https://gorkhapatraonline.com/news/230768",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-11-28T17:54:50+00:00",
-     "summary": "जनार्जन खत्रीसर्लाही, मङ्सिर १२ गते । सर्लाहीमा शनिबार स्रोत नखुलेको चार लाख नेपाली रुपियाँसहित दुई भारतीय युवक पक्राउ परेका छन् । पक्राउ पर्नेमा भारतको सितामढी इनर्वा ग्राम १ बस्न",
-     "image": "https://gorkhapatraonline.com/storage/media/393866/conversions/2-indians-Pakrau-original.jpg"
-    },
-    {
-     "title": "कृषि र पशुपालनलाई व्यावसायिक बनाउने अभियानमा सत्यवती गाउँपालिका",
-     "url": "https://gorkhapatraonline.com/news/230766",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-11-28T17:37:02+00:00",
-     "summary": "काठमाडौँ, मङ्सिर १२ गते । गुल्मीको सत्यवती गाउँपालिकाले स्थानीय किसानलाई निर्वाहमुखी कृषिबाट व्यावसायिक कृषितर्फ अग्रसर गराउने अभियान सञ्चालन गरिरहेको छ । स्थानीय भूगोल, हावापानी र",
-     "image": "https://gorkhapatraonline.com/storage/media/393864/conversions/photo-1-original.jpg"
-    },
-    {
-     "title": "ब्रेन्टफर्डसँग म्यानचेस्टर युनाइटेड ४–० ले पराजित",
-     "url": "https://www.ratopati.com/story/608250/manchester-united-lost-4-0-to-brentford",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-28T17:31:18+00:00",
-     "summary": "काठमाडौँ । इङ्लिस प्रिमियर लिग अन्तर्गत सम्पन्न खेलमा ब्रेन्टफर्डले म्यानचेस्टर युनाइटेडमाथि ४–० गोलको फराकिलो जित दर्ता गरेको छ । म्यानचेस्टर युनाइटेडको घरेलु मैदानमा भएको खेलमा प",
-     "image": "https://npcdn.ratopati.com/media/news/man-united_UWwpfJqXWt.webp"
-    },
-    {
-     "title": "घोप्टेभिरको सडक खुल्यो, तुइनखोलामा दिउँसो बन्द हुने",
-     "url": "https://gorkhapatraonline.com/news/230770",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-11-28T17:29:24+00:00",
-     "summary": "नारायणगढ (चितवन), मङ्सिर १२ गते । पृथ्वी राजमार्गअन्तर्गत मुग्लिन–नौबिसे सडकखण्डको घोप्टेभिरमा आज साँझदेखि सडक पूर्णरूपमा सञ्चालनमा आएको छ ।गत मङ्सिर ५ गतेदेखि आजसम्म दिउँसो सवारी.",
-     "image": "https://gorkhapatraonline.com/storage/media/393868/conversions/SA_Narayanghad-IMG_2216-original.jpg"
+     "title": "आजका लागि तोकियो विदेशी मुद्राको विनिमयदर",
+     "url": "https://deshsanchar.com/2026/11/29/1257355/",
+     "source": "Desh Sanchar (देशसञ्चार)",
+     "published": "2026-11-28T22:28:42+00:00",
+     "summary": "काठमाडौँ- नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण...",
+     "image": ""
     }
    ]
   }
