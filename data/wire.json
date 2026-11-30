@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T19:23:44.168751+00:00",
+ "generated_at": "2026-11-30T19:54:11.692200+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-30T19:23:44.168709+00:00",
+   "fetched_at": "2026-11-30T19:54:11.692160+00:00",
    "stale": false,
    "items": [
     {
@@ -102,14 +102,6 @@
      "image": ""
     },
     {
-     "title": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cEdJc0Fyay1KUlpiZ09GUFZQc19NUERxdDV6UjVZT3haNlZ1NTk5dDhuR3p3TURpQTltZkJ2bGxGMGx6el9DbGk1NWRpMVh3?oc=5",
-     "source": "The Rising Nepal",
-     "published": "2026-11-30T15:59:04+00:00",
-     "summary": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi&nbsp;&nbsp;The Rising Nepal",
-     "image": ""
-    },
-    {
      "title": "Government to integrate all tax services under single online system",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2FoTDhBTmU1eDd2MGw2aXp6a2pXZTBkYUx1LVJERGJIQlM1TUZXc29YX1d4b1N1S3duVHRQUkRKV3R4bmxLSzdEaTlDalNXNDV5bTJETDRQN0xxb3BNWXZZSFRrZC1SLVRud0J5SXdSUkNndjBROHFKZkpQekFvQy1tUkRobVpSTml5YnNrT0hJN1pGUlFocF8yWnRWdE1LbXc4aUdEZ0ZvLVZDSlE?oc=5",
      "source": "Nepalnews.com",
@@ -132,11 +124,19 @@
      "published": "2026-11-30T15:54:49+00:00",
      "summary": "Kathmandu. An Iraqi court has sentenced seven more French citizens to life imprisonment on charges of affiliation with the Islamic...",
      "image": ""
+    },
+    {
+     "title": "Today’s News in a Nutshell",
+     "url": "https://english.khabarhub.com/2026/30/577501/",
+     "source": "Khabarhub",
+     "published": "2026-11-30T15:45:55+00:00",
+     "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. President Paudel seeks c",
+     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-30T19:23:44.168725+00:00",
+   "fetched_at": "2026-11-30T19:54:11.692175+00:00",
    "stale": false,
    "items": [
     {
@@ -228,25 +228,25 @@
      "image": ""
     },
     {
-     "title": "Five Former NRNA Presidents Meet Speaker Aryal, Invite to Middle East Regional Conference",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLW1jMlFlS05LYWtuOU1ZVHN4UUdqcVVyRlBrdzMtdG55WkJTT3FTSjVmbG56T1hZOVlPRDNTOXNkTXdBUTcxQV9aUGZPczFuNldyeXAtUm1mUVlCLVoxOU5nVlNuN2F1MDFiRFNNWWtWcS1oNW5vRU5JOVJTMjhzR3VaelJOS0t3UTh3SEVCdDI0Qi1CeE5tV1k0NUZfZkpycW9kdDFKd00xYVR1QWxHQk5pTVRwM2Z6dVZMOA?oc=5",
+     "title": "Book Review: 'Khadama' Explores Nepali Migrant Worker Experiences",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGdnNXlxSlJiNW1rYnZ2bGpxVGx2YlZwSWJCRTg3aGtvZm5JZ0dRU1hmQTg4SUdvcXlEbXM3V0pRV0twOU5FM2owQ1BJWXlfTVdlX0FIQk96Zm5mOWhNWHIybFpReFhCNWk4UzdZd2hoaHNrME40NFpKZmQ1VG1ockNtR2ZJcnZLaFV4OWY4R3c?oc=5",
      "source": "Ratopati",
      "published": "2026-11-14T08:00:00+00:00",
-     "summary": "Five Former NRNA Presidents Meet Speaker Aryal, Invite to Middle East Regional Conference&nbsp;&nbsp;Ratopati",
+     "summary": "Book Review: 'Khadama' Explores Nepali Migrant Worker Experiences&nbsp;&nbsp;Ratopati",
      "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T19:23:44.168729+00:00",
+   "fetched_at": "2026-11-30T19:54:11.692179+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Today’s News in a Nutshell",
-     "url": "https://english.khabarhub.com/2026/30/577501/",
-     "source": "Khabarhub",
-     "published": "2026-11-30T15:45:55+00:00",
-     "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. President Paudel seeks c",
+     "title": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cEdJc0Fyay1KUlpiZ09GUFZQc19NUERxdDV6UjVZT3haNlZ1NTk5dDhuR3p3TURpQTltZkJ2bGxGMGx6el9DbGk1NWRpMVh3?oc=5",
+     "source": "The Rising Nepal",
+     "published": "2026-11-30T15:59:04+00:00",
+     "summary": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi&nbsp;&nbsp;The Rising Nepal",
      "image": ""
     },
     {
@@ -340,9 +340,17 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-30T19:23:44.168732+00:00",
+   "fetched_at": "2026-11-30T19:54:11.692182+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "वैजनाथको जेठीनालामा बन्ने भयो पुल",
+     "url": "https://www.ratopati.com/story/608708/a-bridge-has-been-built-on-baijanaths-jethinala",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-30T19:35:25+00:00",
+     "summary": "बाँके । बाँकेकोवैजनाथ–६ गडरियाका ६५ वर्षीय लालबहादुर खत्रीलाई पुल बन्ने खबरले खुसी लागेको छ । विसं २०२८ मा बस्ती बसेदेखि हुलाकी सडकसम्म पुग्ने जेठी नालाको पुल नहुँदा गाउँका बासिन्द",
+     "image": "https://npcdn.ratopati.com/media/news/zMNthrC01I.jpg"
+    },
     {
      "title": "चुमनुब्रीका पहिरो पीडितलाई स्थानान्तरण गरिने",
      "url": "https://www.ratopati.com/story/608707/chumanubri-landslide-victims-to-be-relocated",
@@ -462,14 +470,6 @@
      "published": "2026-11-30T16:44:47+00:00",
      "summary": "काठमाडौं &#8211; नेपाल आयल निगमले पेट्रोलियम पदार्थको खुद्रा बिक्री मूल्य यथावत् राख्ने निर्णय गरेको छ । निगम सञ्चालक समितिको सोमबार बसेको बैठकले भारतीय आयल कर्पोरेसन (आईओसी) बाट प",
      "image": ""
-    },
-    {
-     "title": "युरोलोजी, न्युरो सर्जरी र कार्डियोलोजी सेवा दाङमै",
-     "url": "https://gorkhapatraonline.com/news/231031",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-11-30T16:44:46+00:00",
-     "summary": "सन्तोष दहित दाङ, मङ्सिर १४ गते । राप्ती स्वास्थ्य विज्ञान प्रतिष्ठानले युरोलोजी, न्युरो सर्जरी र कार्डियोलोजीलगायतका विशिष्टीकृत स्वास्थ्य सेवा विस्तार गर्दै सुपर स्पेसियालिटी उपचा",
-     "image": "https://gorkhapatraonline.com/storage/media/394203/conversions/rapti-original.jpg"
     }
    ]
   }
