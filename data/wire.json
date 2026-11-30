@@ -1,10 +1,74 @@
 {
- "generated_at": "2026-11-30T02:04:00.309175+00:00",
+ "generated_at": "2026-11-30T02:34:35.441413+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-30T02:04:00.309141+00:00",
+   "fetched_at": "2026-11-30T02:34:35.441381+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Help The Displaced",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KcEZzTDZ0SHdSWG51UW5TR1RpcmQ5MnZ5MzY0Rlg0SUE2bDMwNTJORGZXSTdHdWZPN25KQXh1eUhNZ0dHd0Y2c3pQZVJwTjR5?oc=5",
+     "source": "The Rising Nepal",
+     "published": "2026-11-30T02:32:03+00:00",
+     "summary": "Help The Displaced&nbsp;&nbsp;The Rising Nepal",
+     "image": ""
+    },
+    {
+     "title": "Government Criticized for Undermining Democratic Values and Press Freedom",
+     "url": "http://english.ratopati.com/story/88866/congress-wants-to-avoid-having-to-choose-the-road-against-the-government",
+     "source": "Ratopati",
+     "published": "2026-11-30T02:29:47+00:00",
+     "summary": "The current government led by Balen Shah has become somewhat chaotic towards democratic values and principles, and criticism is being...",
+     "image": ""
+    },
+    {
+     "title": "Sandhikharka Municipality Launches 'Daughter Savings Piggy Bank Scheme' to Encourage Female Births",
+     "url": "http://english.ratopati.com/story/88865/the-amount-of-the-chhori-bachat-khutruke-yojana-has-been-doubled-in-sandhikharka-municipality-and-six-thousand-rupees-will-be-given-as-soon-as-a-daughter-is-born",
+     "source": "Ratopati",
+     "published": "2026-11-30T02:20:13+00:00",
+     "summary": "Arghakhanchi. Sandhikharka Municipality has launched the 'Daughter Savings Piggy Bank Scheme' to add enthusiasm to families giving birth to daughters.As...",
+     "image": ""
+    },
+    {
+     "title": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
+     "url": "https://english.onlinekhabar.com/gyanendra-malla-uae-batting-coach.html",
+     "source": "Online Khabar",
+     "published": "2026-11-30T02:15:55+00:00",
+     "summary": "Kathmandu, November 30 Former Nepal national cricket team captain Gyanendra Malla has been appointed batting coach of the United Arab Emirates (UAE) cricket team. Malla has been in",
+     "image": ""
+    },
+    {
+     "title": "तीन वर्षभित्र चेपाङमार्ग सम्पन्न गर्ने सरकारको तयारी, करिब तीन अर्ब बजेट विनियोजन",
+     "url": "https://nepalnews.com/2026/11/30/government-prepares-to-complete-chepang-road-within-three-years-budget-allocation-of-around-rs-3-billion/",
+     "source": "NepalNews",
+     "published": "2026-11-30T02:10:19+00:00",
+     "summary": "चितवन। सरकारले लामो समयदेखि अलपत्र अवस्थामा रहेको भण्डारा–मलेखु (चेपाङमार्ग) सडक निर्माणलाई प्राथमिकतामा राख्दै आगामी तीन वर्षभित्र सम्पन्न गर्ने भएको छ। चितवनको पहाडी क्षेत्र हुँद",
+     "image": ""
+    },
+    {
+     "title": "Nepalis pay nearly 60 per cent of healthcare costs out of pocket despite government programmes",
+     "url": "https://english.onlinekhabar.com/healthcare-costs-govt-programme.html",
+     "source": "Online Khabar",
+     "published": "2026-11-30T02:09:56+00:00",
+     "summary": "Kathmandu, November 30 Despite government efforts to expand free basic healthcare, health insurance and financial assistance for disadvantaged citizens, patients in Nepal continue ",
+     "image": ""
+    },
+    {
+     "title": "Campaign to be launched to introduce Suklaphanta",
+     "url": "https://peoplesreview.com.np/2026/11/30/campaign-to-be-launched-to-introduce-suklaphanta/",
+     "source": "Peoples Review",
+     "published": "2026-11-30T02:09:26+00:00",
+     "summary": "Kathmandu, November 30: A campaign titled “Aha Shuklaphanta” is being launched to introduce the natural beauty and tourism potential of Shuklaphanta National Park to the world. The",
+     "image": ""
+    },
+    {
+     "title": "पशुचौपाया गुमाएका भोजपुरका किसानलाई राहत, आवेदन माग",
+     "url": "https://nepalnews.com/2026/11/30/relief-for-bhojpur-farmers-who-lost-livestock-applications-sought/",
+     "source": "NepalNews",
+     "published": "2026-11-30T02:05:43+00:00",
+     "summary": "भोजपुर। प्राकृतिक विपत्ति तथा आगलागीका कारण पशुचौपाया गुमाएका भोजपुरका किसानलाई भेटेरिनरी अस्पताल तथा पशु सेवा विज्ञ केन्द्रले राहत उपलब्ध गराउँदै आएको छ। आगलागी, बाढीपहिरो र चट्या",
+     "image": ""
+    },
     {
      "title": "Teachers threaten protest over unfulfilled demands",
      "url": "https://peoplesreview.com.np/2026/11/30/teachers-threaten-protest-over-unfulfilled-demands/",
@@ -19,14 +83,6 @@
      "source": "NepalNews",
      "published": "2026-11-30T01:58:36+00:00",
      "summary": "बाँके। बाँकेको राप्ती सोनारी गाउँपालिका–६ स्थित साकार कृषि सहकारी संस्था लिमिटेडले यो वर्ष किसानसँग गाउँमै आठ हजार क्विन्टल धान खरिद गरेको छ। किसानले उत्पादन गरेको सबै जातको धानको ",
-     "image": ""
-    },
-    {
-     "title": "Bidya Bhandari’s intervention reshapes UML’s internal power dynamics, puts Oli’s plans on hold",
-     "url": "https://english.onlinekhabar.com/bidya-bhandari-reshapes-uml-oli.html",
-     "source": "Online Khabar",
-     "published": "2026-11-30T01:57:30+00:00",
-     "summary": "Kathmandu, November 30 CPN-UML had planned to hold a meeting of its Central Committee and a gathering of elected representatives alongside its national workers&#8217; gathering on ",
      "image": ""
     },
     {
@@ -46,11 +102,19 @@
      "image": ""
     },
     {
-     "title": "Horaa Esports sits 13th after first day of PMGC group stage",
-     "url": "https://english.onlinekhabar.com/horaa-esports-pmgc-group-stage.html",
+     "title": "Nepal sees mostly fair weather",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEY5azMxRnBxSHZ6N2hIenRuUjM2RjE0UDRBOFNvWm1VempvS1NGWWF0RWNxZWtjTG5zTjY0d3NHcExEenktMTB1eWRrWjlJSWpFWnNvX2tSRG14ZHpjRURYZlcxR0dVV2VPMVZsTWNjcUdCTUNmSDBGckpIMGZsVkNPeXBxRDJYaGN1VFRB?oc=5",
+     "source": "myRepublica",
+     "published": "2026-11-30T01:50:02+00:00",
+     "summary": "Nepal sees mostly fair weather&nbsp;&nbsp;myRepublica",
+     "image": ""
+    },
+    {
+     "title": "Bidya Bhandari’s intervention reshapes UML’s internal power dynamics, puts Oli’s plans on hold",
+     "url": "https://english.onlinekhabar.com/bidya-bhandari-reshapes-uml-oli.html",
      "source": "Online Khabar",
-     "published": "2026-11-30T01:47:00+00:00",
-     "summary": "Kathmandu, November 30 Nepal&#8217;s Horaa Esports is placed 13th in Group Green after the first day of the group stage of the PUBG Mobile Global Championship (PMGC), currently und",
+     "published": "2026-11-30T01:45:30+00:00",
+     "summary": "Kathmandu, November 30 CPN-UML had planned to hold a meeting of its Central Committee and a gathering of elected representatives alongside its national workers&#8217; gathering on ",
      "image": ""
     },
     {
@@ -68,75 +132,11 @@
      "published": "2026-11-30T01:44:02+00:00",
      "summary": "Former Nepali chief secretary Ek Narayan Aryal arrested near Nepal-India border&nbsp;&nbsp;Phnom Penh Post",
      "image": ""
-    },
-    {
-     "title": "Mostly fair conditions with some cloud cover in Himalayas",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckRzTDh1b3lCbjRocEJPdVh4cE9CMGEtSHl2ZEh4elIxTHB5N0tVaDUxR1B6b3pnVmcwZmxLRWVRQmp0SHFGd1dmSXBCWnMyUWJ6N0xvVkpHUlc0cXRwX3k5cElwM2RZVi1mcW82Q2JrOF9EU1A2Q3V3TXl5M2hWbjVqSUYtRXVpUHFGNUkwcVVrYVk4ZnVFdWxSc3lDUzA?oc=5",
-     "source": "Nepalnews.com",
-     "published": "2026-11-30T01:43:10+00:00",
-     "summary": "Mostly fair conditions with some cloud cover in Himalayas&nbsp;&nbsp;Nepalnews.com",
-     "image": ""
-    },
-    {
-     "title": "Sri Lanka 'A' Defeats Pakistan 'A' by One Wicket to Win Rising Stars Asia Cup",
-     "url": "http://english.ratopati.com/story/88862/sri-lanka-defeats-pakistan-by-one-wicket-to-become-rising-stars-asia-cup-champions",
-     "source": "Ratopati",
-     "published": "2026-11-30T01:37:59+00:00",
-     "summary": "Doha. Sri Lanka 'A' has become the champion by defeating Pakistan 'A' by one wicket in the low-scoring and highly...",
-     "image": ""
-    },
-    {
-     "title": "Nepali PM Shah’s India visit delivers little new on energy, with old agreements and fresh loan pledge",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0JXRUV0V3c2U3p5NlpGbWFpUFItNExXcmpLdUs0ZW1BWE8tUExHOWxMVkpPTlhFNldtajFwWVFWRi1RNmdDckNHcFpyRG83YnF3bktPdWNoU3hXVXZzNzFlLVR4RnV4a3B2ZFUwRWE4bkFJbGRYLS1NQ0tmTTQ2eU01QlJpREdscFBkYjFSVVZhazI1dmdRaktQQVpQMEdla0swWW8wUUVieTRSNmkzQlZyUkN4OFYtRHY5NHdPakNEOW8?oc=5",
-     "source": "Asia News Network",
-     "published": "2026-11-30T01:35:49+00:00",
-     "summary": "Nepali PM Shah’s India visit delivers little new on energy, with old agreements and fresh loan pledge&nbsp;&nbsp;Asia News Network",
-     "image": ""
-    },
-    {
-     "title": "साँघुरो गल्लीभित्र लुकेको मार्फाको संस्कृति",
-     "url": "https://nepalnews.com/2026/11/30/marfas-culture-hidden-in-narrow-streets/",
-     "source": "NepalNews",
-     "published": "2026-11-30T01:35:14+00:00",
-     "summary": "मार्फामा करिब आधा दर्जन डिस्टिलरी उद्योग, गुम्बा, भ्यु टावर र धम्पुस पिक पदमार्ग आदि भएकाले मार्फा गाउँ जोमसोमपछिको पर्यटकीय केन्द्र बनेको हो। मार्फामा करिब १०० बढी घरपरिवारको बसोब",
-     "image": ""
-    },
-    {
-     "title": "Province Public Service Commission Cancels Irregular Answer Sheets",
-     "url": "http://english.ratopati.com/story/88861/answer-sheet-found-long-after-exam-ends-deemed-irregular-cancelled-by-commission",
-     "source": "Ratopati",
-     "published": "2026-11-30T01:29:53+00:00",
-     "summary": "Janakpurdham. The Province Public Service Commission of Madhesh Province has canceled answer sheets obtained irregularly in the examination for the...",
-     "image": ""
-    },
-    {
-     "title": "सुन्तला ढुवानी सहज बनाउन म्याग्दीको राखुमा श्रमदानबाट सडक मर्मत",
-     "url": "https://nepalnews.com/2026/11/30/road-repairs-in-rakhuma-myagdi-through-shramdan-to-facilitate-orange-transportation/",
-     "source": "NepalNews",
-     "published": "2026-11-30T01:24:32+00:00",
-     "summary": "म्याग्दी। म्याग्दीको बेनी नगरपालिका–३ भकिम्लीको राखुका किसान सुन्तला ढुवानीका लागि श्रमदान अभियानबाट सडक मर्मतमा जुटेका छन्। बाढीले सडक भत्काएपछि यातायात अवरुद्ध हुँदा सुन्तला बजार",
-     "image": ""
-    },
-    {
-     "title": "Nepal Infrastructure Summit 2026 to Showcase Public-Private Projects",
-     "url": "http://english.ratopati.com/story/88860/project-showcase-opportunity-at-nepal-infrastructure-summit-2026",
-     "source": "Ratopati",
-     "published": "2026-11-30T01:21:16+00:00",
-     "summary": "Kathmandu. Public-private partnership (PPP) and infrastructure projects prepared by the private sector will be showcased at the upcoming ‘Nepal Infrastructure...",
-     "image": ""
-    },
-    {
-     "title": "Budhi Gandaki Project Enters Construction Phase Amidst Funding Uncertainty",
-     "url": "http://english.ratopati.com/story/88859/the-500-million-dollar-budhi-gandaki-project-was-launched-with-a-budget-of-15-billion",
-     "source": "Ratopati",
-     "published": "2026-11-30T01:16:14+00:00",
-     "summary": "Kathmandu. The 1,200 MW national pride Budhi Gandaki Reservoir Multipurpose Project has been mired in a cycle of papers, studies,...",
-     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-30T02:04:00.309157+00:00",
+   "fetched_at": "2026-11-30T02:34:35.441397+00:00",
    "stale": false,
    "items": [
     {
@@ -238,7 +238,7 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T02:04:00.309162+00:00",
+   "fetched_at": "2026-11-30T02:34:35.441400+00:00",
    "stale": false,
    "items": [
     {
@@ -247,6 +247,22 @@
      "source": "The Rising Nepal",
      "published": "2026-11-30T01:56:44+00:00",
      "summary": "Disaster-hit families still homeless in Mugu&nbsp;&nbsp;The Rising Nepal",
+     "image": ""
+    },
+    {
+     "title": "Province Public Service Commission Cancels Irregular Answer Sheets",
+     "url": "http://english.ratopati.com/story/88861/answer-sheet-found-long-after-exam-ends-deemed-irregular-cancelled-by-commission",
+     "source": "Ratopati",
+     "published": "2026-11-30T01:29:53+00:00",
+     "summary": "Janakpurdham. The Province Public Service Commission of Madhesh Province has canceled answer sheets obtained irregularly in the examination for the...",
+     "image": ""
+    },
+    {
+     "title": "Nepal Infrastructure Summit 2026 to Showcase Public-Private Projects",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGpIck5peF9ld2x0ZG5uVDhIajRtVzFKSk85UXI3UE5uRVo2QjFmOEthSGJ0Z0FNSVhXTnkybmdfRHQ1aUxvZzBuV0ZGVUFhbUxFQWVZYllNSG1hUUtMaGdsT1JQaVRwVXl5SzdBU1JMRGpad2pOX3RzZElHc0Ezc0ItNTRpajY1SVVBdTBrdjRTQXRFZmw5V0w5MER3NkVXZlBsX3dYQ1Q?oc=5",
+     "source": "Ratopati",
+     "published": "2026-11-30T01:24:29+00:00",
+     "summary": "Nepal Infrastructure Summit 2026 to Showcase Public-Private Projects&nbsp;&nbsp;Ratopati",
      "image": ""
     },
     {
@@ -271,6 +287,14 @@
      "source": "Ratopati",
      "published": "2026-11-30T00:48:48+00:00",
      "summary": "Madrid. Spanish Prime Minister Pedro Sánchez has accepted defeat after the conservative People's Party (PP) and the far-right Vox jointly...",
+     "image": ""
+    },
+    {
+     "title": "Nepal fast-tracks laws to declare dead thousands missing after the Aug 26 floods",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnhwM0ZDWkhyM1V6Ti16WVFGRE5iSm8wQkJNSkgycEdNWUkwV0UtQ1lUSlcxUWtKN2tjUnhnSE9DUE10VDdVdzFjelEzOGpKRlNRVlEwdWhkWGRZemczeU1Od25pVHNsaTRJY1U2MU4wZUNMX3lHeDZjcTlsWGZkdVFDT0tBOTNHblRiNU12cVkxOEU5MzJNMGtNOWJpeGhCeEZkaVNldU02Mll3MjZOSQ?oc=5",
+     "source": "Tibetan Review",
+     "published": "2026-11-30T00:36:59+00:00",
+     "summary": "Nepal fast-tracks laws to declare dead thousands missing after the Aug 26 floods&nbsp;&nbsp;Tibetan Review",
      "image": ""
     },
     {
@@ -312,164 +336,140 @@
      "published": "2026-11-29T18:31:14+00:00",
      "summary": "Nepal News Evening Briefing | Sunday, November 29, 2026&nbsp;&nbsp;Nepalnews.com",
      "image": ""
-    },
-    {
-     "title": "Nepal fast-tracks laws to declare dead thousands missing after the Aug 26 floods",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnhwM0ZDWkhyM1V6Ti16WVFGRE5iSm8wQkJNSkgycEdNWUkwV0UtQ1lUSlcxUWtKN2tjUnhnSE9DUE10VDdVdzFjelEzOGpKRlNRVlEwdWhkWGRZemczeU1Od25pVHNsaTRJY1U2MU4wZUNMX3lHeDZjcTlsWGZkdVFDT0tBOTNHblRiNU12cVkxOEU5MzJNMGtNOWJpeGhCeEZkaVNldU02Mll3MjZOSQ?oc=5",
-     "source": "Tibetan Review",
-     "published": "2026-11-29T18:02:43+00:00",
-     "summary": "Nepal fast-tracks laws to declare dead thousands missing after the Aug 26 floods&nbsp;&nbsp;Tibetan Review",
-     "image": ""
-    },
-    {
-     "title": "Nepal News Highlights: Sukumbasi Issues, Political Developments, and Economic Matters",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSDE2bzBQeHg2WHEzbzJhQW9aU0ZHVHV6d1hXNDNBS3l1TW1xWF9CbjFIY0NWZnhGQ1gyQlNTM3Z4eHVkendMX2NXaThvOHJVb3d2VFpMNTJ3QTVRejBfcDktT0dJb0xuRDVuVmJoVy1LUjRtZDJrNkhteDlrd1I2ZFVCdWRqcjhvaUFvNF9fbkN2RWFvQmN4MFVfS2piMkJibkFoX29jVjVzZVZYTUtQaktXX1UyWFNjdm1ZdDNpZXBVTlZlalQ3WnRxSEpIMTRUa1htQWtiUXYzaW4wM0paYVRLWGdVTUVPQWhDSXZYODlHMU1sUmtaNHNPRDRoOW81YmFhNFhqaVZlRWpSQ1kyOWdTdUE0MklLZ2lKRkFqOEZnUQ?oc=5",
-     "source": "Ratopati",
-     "published": "2026-11-29T17:26:36+00:00",
-     "summary": "Nepal News Highlights: Sukumbasi Issues, Political Developments, and Economic Matters&nbsp;&nbsp;Ratopati",
-     "image": ""
-    },
-    {
-     "title": "Acting PM Netanyahu and Opposition Leader Eisenkot Hold Talks on Unity Government",
-     "url": "http://english.ratopati.com/story/88841/initiative-to-form-a-national-unity-government-in-israel-discussions-between-netanyahu-and-eisenkot",
-     "source": "Ratopati",
-     "published": "2026-11-29T15:11:27+00:00",
-     "summary": "Kathmandu. Acting Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot held talks on Sunday with the aim of creating...",
-     "image": ""
     }
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-30T02:04:00.309164+00:00",
+   "fetched_at": "2026-11-30T02:34:35.441403+00:00",
    "stale": false,
    "items": [
     {
-     "title": "प्रहरी कार्यालयभित्रै तास खेल्ने प्रहरीलाई जिम्मेवारीबाट हटाइयो",
-     "url": "https://baahrakhari.com/detail/508616",
+     "title": "न्यायाधीशमा आकर्षणका लागि पेन्सन अवधि घटाउने प्रस्ताव प्रधानन्यायाधीशको हातमा",
+     "url": "https://baahrakhari.com/detail/508598",
      "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-11-30T02:01:31+00:00",
+     "published": "2026-11-30T02:32:52+00:00",
      "summary": "",
      "image": ""
     },
     {
-     "title": "लगानी गर्नै नजान्ने कोषहरू, बाटो देखाउन नसक्ने सरकार",
-     "url": "https://www.onlinekhabar.com/2026/11/2067650/funds-that-dont-know-how-to-invest-a-government-that-cant-show-the-way",
+     "title": "यस्तो छ आज तरकारी र फलफूलको थोक मूल्य",
+     "url": "https://www.ratopati.com/story/608475/this-is-the-wholesale-price-of-vegetables-and-fruits-today",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-30T02:32:16+00:00",
+     "summary": "काठमाडौँ । कालीमाटी फलफूल तथा तरकारी बजार विकास समितिले आजका लागि कृषिउपजको थोक मूल्य सार्वजनिक गरेको छ । समितिले सार्वजनिक गरेको मूल्यसूचीअनुसार गोलभेँडा ठूलो (नेपाली) प्रतिकिलो र",
+     "image": "https://npcdn.ratopati.com/media/news/19-kalimati-fruit-and-vegetables-market_-515_Favy1y62IV.jpg"
+    },
+    {
+     "title": "सरकारविरुद्ध सडक रोज्न नपरोस् भन्ने कांग्रेसको चाहना हो",
+     "url": "https://www.ratopati.com/story/608474/congress-wants-to-avoid-having-to-choose-the-road-against-the-government",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-30T02:29:58+00:00",
+     "summary": "वालेन्द्र (बालेन) शाह नेतृत्वको वर्तमान सरकार लोकतान्त्रिक मूल्य–मान्यताप्रति अलि अराजक भयो, यसले लोकतान्त्रिक मूल्य–मान्यतालाई हटाउन लाग्यो भनेर नागरिक तहबाटै आलोचना भइरहेको छ । द",
+     "image": "https://npcdn.ratopati.com/media/news/pp_s6ngvX0bKG.webp"
+    },
+    {
+     "title": "श्रीलंकालाई एसिया कप राइजिङ स्टार्सको उपाधि",
+     "url": "https://baahrakhari.com/detail/508618",
+     "source": "Baahrakhari (बाह्रखरी)",
+     "published": "2026-11-30T02:26:24+00:00",
+     "summary": "",
+     "image": ""
+    },
+    {
+     "title": "Nepal’s Voice on Youth-Led AI and Climate Resilience Resonates at PYEX 2026 Seoul Summit",
+     "url": "https://dcnepal.com/2026/11/819244/",
+     "source": "DC Nepal (डीसी नेपाल)",
+     "published": "2026-11-30T02:23:44+00:00",
+     "summary": "Under the theme “Youth Without Borders: AI Alliance,” the PYEX 2026 Seoul Summit was organised from November 22 to 26 as an international platform for academics, educators, institu",
+     "image": ""
+    },
+    {
+     "title": "तीन वटा संसदीय समितिको बैठक बस्दै",
+     "url": "https://www.onlinekhabar.com/2026/11/2067668/three-parliamentary-committees-are-meeting-3",
      "source": "Online Khabar (नेपाली)",
-     "published": "2026-11-30T02:01:18+00:00",
-     "summary": "यी कोषहरूको कुल आकार करिब १२ खर्ब छ। अन्य कोषलाई छाडेर ईपीएफ, सीआईटी र एसएसएफको मात्रै कुरा गर्ने हो भने पनि यी कोषहरूको कुल आकार १० खर्ब जति छ जुन नेपालको जीडीपीको १५ प्रतिशतभन्दा",
+     "published": "2026-11-30T02:23:21+00:00",
+     "summary": "१४ मंसिर, काठमाडौं । आज विभिन्न तीन वटा संसदीय समितिको बैठक बस्दै छ । संसद् सचिवालयका अनुसार पूर्वाधार विकास समिति, महिला तथा सामाजिक मामिला समिति र शिक्षा, स्वास्थ्य तथा सूचना प्र",
      "image": ""
     },
     {
-     "title": "अन्तर्राष्ट्रिय चरा महोत्सव गर्दै पोखरा",
-     "url": "https://gorkhapatraonline.com/news/230922",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-11-30T01:58:35+00:00",
-     "summary": "कास्की, मङ्सिर १४ गते । सबैजसो चाडपर्व र उत्सवलाई महोत्सवका रुपमा मनाउने पोखरामा अन्तर्राष्ट्रिय चरा महोत्सव हुने भएको छ । १६ औं एसियन बर्ड फेयर सन् २०२७ को डिसेम्बर १ देखि ४ गतेसम",
-     "image": "https://gorkhapatraonline.com/storage/media/394055/conversions/Kade-Bhyakur-original.jpg"
-    },
-    {
-     "title": "स्पेनमा दक्षिणपन्थी दलको जित, सान्चेजको ८ वर्षे शासन ढल्ने निश्चित",
-     "url": "https://khabarhub.com/2026/30/1053019/",
-     "source": "Khabarhub (नेपाली)",
-     "published": "2026-11-30T01:57:40+00:00",
-     "summary": "काठमाडौँ– स्पेनमा भएको संसदीय चुनावमा दक्षिणपन्थी दल पिपुल्स पार्टी (पीपी) ले विजय हासिल गरेको दाबी गरेको छ । मतगणना जारी रहँदा पीपी र अति दक्षिणपन्थी दल भोक्स मिलेर सरकार गठन गर्न",
+     "title": "एचआर टेक र कन्सल्टिङमा चुलिँदै- ट्यालेन्ट कनेक्ट्स",
+     "url": "https://www.onlinekhabar.com/2026/11/2067556/growing-in-hr-tech-and-consulting-talent-connects",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-30T02:23:19+00:00",
+     "summary": "दिवसलाई जुन कम्पनीले महिनाको १ लाख रुपैयाँ तलब पत्याएको थिएन, कालान्तरमा त्यही कम्पनीलाई उनले उत्कृष्ट परामर्श सेवा दिएनन् मात्र, आफ्नै कम्पनीमा मासिक १ लाखभन्दा बढी तलब दिएर कर्मच",
      "image": ""
     },
     {
-     "title": "ट्रकको ठक्करबाट एक जनाको मृत्यु, पूर्वसांसद शान्ति चौधरीसहित तीन जना घाइते",
-     "url": "https://www.setopati.com/social/403670",
+     "title": "के स्मार्टफोनको युग सकिँदैछ? प्रविधि कम्पनीहरू किन खोज्दै छन् विकल्प?",
+     "url": "https://www.setopati.com/kinmel/information-technology/403653",
      "source": "Setopati (सेतोपाटी)",
-     "published": "2026-11-30T01:57:39+00:00",
-     "summary": "गम्भीर घाइते पूर्वसांसद चौधरीलाई थप उपचारका लागि नेपालगन्ज रेफर गरिएको छ।",
-     "image": "https://www.setopati.com/uploads/posts/accident-new-1714056607.jpg"
+     "published": "2026-11-30T02:22:00+00:00",
+     "summary": "पहिले कुनै काम गर्न एप खोल्नुपर्थ्यो। अब सामान्य भाषामा प्रश्न सोधेर वा निर्देशन दिएर पनि धेरै काम गर्न सकिन्छ। एआईले प्रयोगकर्ताले भनेको कुरा मात्र होइन, वरपर देखिएको दृश्य र सुनि",
+     "image": "https://www.setopati.com/uploads/posts/glasses-1795962307.jpg"
     },
     {
-     "title": "रास्वपाको प्रशिक्षण कार्यक्रममा सहभागी हुन सभापति लामिछाने आज धनगढी जाँदै",
-     "url": "https://www.thahakhabar.com/detail/312742",
-     "source": "Thaha Khabar (थाहा खबर)",
-     "published": "2026-11-30T01:56:05+00:00",
-     "summary": "",
-     "image": "https://www.thahakhabar.com/uploads/posts/Rabi-lamichhane-1782049691.jpg"
+     "title": "योजना आयोगका पूर्वउपाध्यक्षको आरोप : सरकारले अझै पुनर्निर्माणको मोडालिटी तय गर्न सकेन",
+     "url": "https://www.onlinekhabar.com/2026/11/2067665/former-deputy-chairman-of-the-planning-commission-alleges-the-government-has-not-yet-decided-on-the-modalities-of-reconstruction",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-30T02:21:01+00:00",
+     "summary": "१४ मंसिर, लन्डन । राष्ट्रिय योजना आयोगका पूर्वउपाध्यक्ष तथा राष्ट्रिय पुनर्निर्माण प्राधिकरणका पूर्वप्रमुख कार्यकारी अधिकृत डा. गोविन्दराज पोखरेलले बाढीपहिरो गएको तीन महिना बितिसक्",
+     "image": ""
     },
     {
-     "title": "समाजवादको नारासँगै यथार्थ",
-     "url": "https://gorkhapatraonline.com/news/230921",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-11-30T01:53:54+00:00",
-     "summary": "नेपालमा समाजवादको नारा जति घन्किन्छ, जनताको जीवनमा त्यसको अनुभूति त्यति नै कमजोर देखिन्छ । देशको सबैभन्दा पुरानो राजनीतिक दल नेपाली कांग्रेसले ‘प्रजातान्त्रिक समाजवाद’ लाई आफ्नो आद",
-     "image": "https://gorkhapatraonline.com/storage/media/394054/conversions/345-original.jpg"
-    },
-    {
-     "title": "रोहिंग्या नरसंहारसम्बन्धी अन्तर्राष्ट्रिय अदालतको फैसलाविरुद्ध म्यानमारमा राष्ट्रवादीहरूको प्रदर्शन",
-     "url": "https://www.ratopati.com/story/608472/nationalists-protest-in-myanmar-against-international-court-of-justice-ruling-on-rohingya-genocide",
+     "title": "सन्धिखर्क नगरपालिकामा ‘छोरी बचत खुत्रुके योजना’ को रकम दोब्बर, छोरी जन्मिनेबित्तिकै छ हजार रुपैयाँ पाइने",
+     "url": "https://www.ratopati.com/story/608473/the-amount-of-the-chhori-bachat-khutruke-yojana-has-been-doubled-in-sandhikharka-municipality-and-six-thousand-rupees-will-be-given-as-soon-as-a-daughter-is-born",
      "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T01:52:00+00:00",
-     "summary": "म्यानमार । म्यानमारमा रोहिंग्या मुस्लिम समुदायमाथि नरसंहार गरेको ठहर गर्दै संयुक्त राष्ट्रसंघको सर्वोच्च अदालतले दिएको फैसलाविरुद्ध सयौँ राष्ट्रवादीले प्रदर्शन गरेका छन् । उनीहरूले",
-     "image": "https://npcdn.ratopati.com/media/news/myanmar-protest_SxGz8uQCq0.webp"
+     "published": "2026-11-30T02:20:19+00:00",
+     "summary": "अर्घाखाँची । अर्घाखाँचीको सन्धिखर्क नगरपालिकाले छोरी जन्माउने परिवारमा उत्साह थप्न ‘छोरी बचत खुत्रुके योजना’ सञ्चालन गरेको छ । पछिल्ला वर्षमा जन्मका आधारमा छोरीको सङ्ख्या कम देखिएप",
+     "image": "https://npcdn.ratopati.com/media/news/sandhikharka-nagarpalika_v0XgsFqcfR.jpg"
     },
     {
-     "title": "आन्तरिक पर्यटक",
-     "url": "https://baahrakhari.com/detail/508615",
+     "title": "स्पेन निर्वाचन: प्रधानमन्त्री पेद्रो साञ्चेजले स्विकारे पराजय",
+     "url": "https://dcnepal.com/2026/11/819240/",
+     "source": "DC Nepal (डीसी नेपाल)",
+     "published": "2026-11-30T02:20:11+00:00",
+     "summary": "काठमाडौं । स्पेनमा दक्षिणपन्थी पिपुल्स पार्टी (पीपी) ले निर्वाचनमा जितको दाबी गरेको छ। यता, सोसलिस्ट पार्टीका नेता तथा प्रधानमन्त्री पेद्रो साञ्चेजले पराजय स्वीकार गरेका छन्। आइतबा",
+     "image": ""
+    },
+    {
+     "title": "आर्सनल र सिटी बराबरीमा रोकिए",
+     "url": "https://baahrakhari.com/detail/508617",
      "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-11-30T01:45:34+00:00",
+     "published": "2026-11-30T02:18:00+00:00",
      "summary": "",
      "image": ""
     },
     {
-     "title": "बागमती सरकारको बिजोग : मुख्यमन्त्री थापालाई सकसैसकस",
-     "url": "https://www.ratopati.com/story/608471/bagmati-governments-dilemma-chief-minister-thapa-faces-tough-times",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T01:45:25+00:00",
-     "summary": "हेटौँडा । बागमती प्रदेशका मुख्यमन्त्री किरण थापा मगर नेतृत्वको सरकार गठन भएको तीन महिना पूरा भइसक्दा पनि मन्त्रिपरिषद्ले पूर्णता पाउन सकेको छैन । सत्ता साझेदार दलहरूबिच शक्ति बाँडफ",
-     "image": "https://npcdn.ratopati.com/media/news/kiran-thapa_DHtWDcAGpx.webp"
-    },
-    {
-     "title": "सरकारले सहमति कार्यान्वयनमा इमान्दारिता नदेखाएको भन्दै नेपाल शिक्षक महासंघको आन्दोलनको चेतावनी",
-     "url": "https://dcnepal.com/2026/11/819231/",
+     "title": "दार्चुलादेखि जापानसम्म: केयरगिभिङ वक्तृत्वकला प्रतियोगितामा नेपाली युवा कैलाश भट्ट सर्वोत्कृष्ट",
+     "url": "https://dcnepal.com/2026/11/819237/",
      "source": "DC Nepal (डीसी नेपाल)",
-     "published": "2026-11-30T01:44:10+00:00",
-     "summary": "काठमाडाैं। सरकारले यसअघि शिक्षक तथा कर्मचारीहरूसँग गरिएका सहमति कार्यान्वयन गर्न इमान्दारिता नदेखाएको भन्दै नेपाल शिक्षक महासंघले कडा आन्दोलनमा उत्रिने चेतावनी दिएको छ। महासंघका अध",
+     "published": "2026-11-30T02:16:36+00:00",
+     "summary": "जापान।. जापानमा आयोजित विदेशी केयरगिभिङ कर्मचारीहरूको जापानी भाषा वक्तृत्वकला प्रतियोगितामा नेपालको सुदूरपश्चिमस्थित दार्चुलाका २३ वर्षीय कैलाश चन्द्र भट्टले सर्वोत्कृष्ट पुरस्कार ",
      "image": ""
     },
     {
-     "title": "११३ वर्ष अघिको गोर्खापत्र",
-     "url": "https://gorkhapatraonline.com/news/230919",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-11-30T01:43:53+00:00",
-     "summary": "",
-     "image": "https://gorkhapatraonline.com/storage/media/394052/conversions/grp-30nov-4-R-original.jpg"
+     "title": "तोरीको दानामा प्वाल खोज्ने औडाहा",
+     "url": "https://khabarhub.com/2026/30/1052854/",
+     "source": "Khabarhub (नेपाली)",
+     "published": "2026-11-30T02:15:49+00:00",
+     "summary": "अमेरिकी राष्ट्रपति अब्राहम लिङ्कनलाई एक हितैषीले पत्रिकामा छापिएको विषय देखाउँदै भने– ‘हेर्नुस् त अन्य मानिस तपाईंको कति आलोचना गर्छन् । तपाईं किन प्रतिवाद गर्नुहुन्न ?’ लिङ्कनले स",
+     "image": ""
     },
     {
-     "title": "तीन वर्षभित्र चेपाङमार्ग सम्पन्न गर्ने सरकारको तयारी, करिब तीन अर्ब बजेट विनियोजन",
-     "url": "https://www.ratopati.com/story/608470/government-prepares-to-complete-chepang-road-within-three-years-budget-allocation-of-around-rs-3-billion",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T01:41:09+00:00",
-     "summary": "चितवन । सरकारले लामो समयदेखि अलपत्र अवस्थामा रहेको भण्डारा–मलेखु (चेपाङमार्ग) सडक निर्माणलाई प्राथमिकतामा राख्दै आगामी तीन वर्षभित्र सम्पन्न गर्ने भएको छ । चितवनको पहाडी क्षेत्र हु",
-     "image": "https://npcdn.ratopati.com/media/news/936272519_3094553484228949_3606431110450655728_n_dj5g90imff.webp"
-    },
-    {
-     "title": "शुक्लाफाँटा चिनाउन ‘आहा शुक्लाफाँटा’ अभियान",
-     "url": "https://www.setopati.com/social/403668",
+     "title": "स्पेनमा दक्षिणपन्थीको जित, ८ वर्षपछि सत्ताबाट बाहिरिँदै समाजवादी सान्चेज",
+     "url": "https://www.setopati.com/social/403671",
      "source": "Setopati (सेतोपाटी)",
-     "published": "2026-11-30T01:40:35+00:00",
-     "summary": "उनले यसका लागि यहाँका सबै सरकारको सहयोग र सहकार्य आवश्यक रहेको बताइन्।",
-     "image": "https://www.setopati.com/uploads/posts/shuklafata-1796002811.JPG"
+     "published": "2026-11-30T02:13:09+00:00",
+     "summary": "उनले आफ्नो पार्टीले प्रगतिशील सरकारलाई निरन्तरता दिन नसकेको बताए। ‘आज हाम्रो देशका लागि दुःखद दिन हो। हामीले प्रगतिशील सरकारलाई निरन्तरता दिन सक्ने लक्ष्य हासिल गर्न सकेनौँ,’ सान्च",
+     "image": "https://www.setopati.com/uploads/posts/spain-election-1796004728.jpg"
     },
     {
-     "title": "पाकिस्तानलाई एक विकेटले हराउँदै श्रीलंका बन्यो राइजिङ स्टार्स एसिया कप च्याम्पियन",
-     "url": "https://www.ratopati.com/story/608469/sri-lanka-defeats-pakistan-by-one-wicket-to-become-rising-stars-asia-cup-champions",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T01:38:04+00:00",
-     "summary": "दोहा । कतारको दोहामा सम्पन्न राइजिङ स्टार्स एसिया कपको कम स्कोरको तथा निकै प्रतिस्पर्धात्मक फाइनलमा पाकिस्तान 'ए' लाई एक विकेटले पराजित गर्दै श्रीलंका 'ए' च्याम्पियन बनेको छ। यो जि",
-     "image": "https://npcdn.ratopati.com/media/news/rising-star-asia-cup_FhU1B4aWtW.webp"
-    },
-    {
-     "title": "काठमाडौं उपत्यकामा ट्राफिक नियम उल्लङ्घन गर्ने ६८९ चालक कारबाहीमा",
-     "url": "https://dcnepal.com/2026/11/819229/",
-     "source": "DC Nepal (डीसी नेपाल)",
-     "published": "2026-11-30T01:36:15+00:00",
-     "summary": "काठमाडौं उपत्यकामा ट्राफिक नियम उल्लङ्घन गर्ने ६८९ जना सवारीसाधनका चालकलाई पछिल्लो २४ घण्टामा कारबाही गरिएको छ। सोमबार बिहानसम्म उपत्यकाका विभिन्न स्थानमा ट्राफिक प्रहरीले सञ्चालन ",
-     "image": ""
+     "title": "सेन्झोउ–२३ अन्तरिक्ष अभियान सफल: चिनियाँ र पाकिस्तानी अन्तरिक्ष यात्री सकुशल अवतरण",
+     "url": "https://www.thahakhabar.com/detail/312743",
+     "source": "Thaha Khabar (थाहा खबर)",
+     "published": "2026-11-30T02:12:24+00:00",
+     "summary": "",
+     "image": "https://www.thahakhabar.com/uploads/posts/Abataran-1796004729.JPG"
     }
    ]
   }
