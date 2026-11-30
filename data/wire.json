@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T18:22:11.434148+00:00",
+ "generated_at": "2026-11-30T18:22:50.199399+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-30T18:22:11.434119+00:00",
+   "fetched_at": "2026-11-30T18:22:50.199351+00:00",
    "stale": false,
    "items": [
     {
@@ -136,9 +136,17 @@
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-30T18:22:11.434133+00:00",
+   "fetched_at": "2026-11-30T18:22:50.199368+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "रोजगारीमा आधारित ग्रिनकार्डका अधिकांश मिति यथावत्, धार्मिक कामदारको भिसा रोकिन सक्ने",
+     "url": "https://www.khasokhas.com/238025",
+     "source": "Khasokhas",
+     "published": "2026-11-30T18:21:54+00:00",
+     "summary": "अमेरिकी विदेश मन्त्रालयले डिसेम्बर २०२६ का लागि सार्वजनिक गरेको भिसा बुलेटिनमा रोजगारीमा आधारित ग्रिनकार्डका अधिकांश श्रेणीको अन्तिम स्वीकृति मिति यथावत् राखेको छ। चीनमा जन्मिएका आ",
+     "image": ""
+    },
     {
      "title": "अमेरिकामा मेडिकेड कार्य-सर्त लागू गर्ने मितिबारे अन्योल, लाखौँ लाभग्राही प्रभावित हुने चिन्ता",
      "url": "https://www.khasokhas.com/238022",
@@ -212,14 +220,6 @@
      "image": ""
     },
     {
-     "title": "बाढीको तीनमहिनापछि पनि सामान्य जीवनमा फर्कन सकेका छैनन् नेपाली बालबालिका, पुनर्स्थापना चुनौतीपूर्ण",
-     "url": "https://www.khasokhas.com/237996",
-     "source": "Khasokhas",
-     "published": "2026-11-28T18:19:16+00:00",
-     "summary": "काठमाडौं — बाढीमा आमाबुवा गुमाएका बालबालिकाका लागि अहिलेको सबैभन्दा ठूलो प्रश्न कहाँ बस्ने वा कसरी पढ्ने भन्ने मात्र होइन। उनीहरूलाई परिवारको अभाव, गुमेका आफन्तको सम्झना र अबको जीव",
-     "image": ""
-    },
-    {
      "title": "The syndicate behind Malaysia’s migration racket",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR0xaX3VzSEhBanRzVmhXS0VKb1dyZGR3NUppR2RaVFo2akdfWE0zWm1IaDJFaXZJejFYeWlpaHg4eThRMzZVTDJBNUl0ekY0RXhoY28tejJVdEIxNW9MaDJObEV1MW4xVXMtYXgyLUtYVFhDTHRicTZQOHdLZHRUdnBBYUQyZEI3ZTZXcTJReE1aS05rcXc?oc=5",
      "source": "Nepalnews.com",
@@ -228,17 +228,17 @@
      "image": ""
     },
     {
-     "title": "Book Review: 'Khadama' Explores Nepali Migrant Worker Experiences",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGdnNXlxSlJiNW1rYnZ2bGpxVGx2YlZwSWJCRTg3aGtvZm5JZ0dRU1hmQTg4SUdvcXlEbXM3V0pRV0twOU5FM2owQ1BJWXlfTVdlX0FIQk96Zm5mOWhNWHIybFpReFhCNWk4UzdZd2hoaHNrME40NFpKZmQ1VG1ockNtR2ZJcnZLaFV4OWY4R3c?oc=5",
-     "source": "Ratopati",
-     "published": "2026-11-14T08:00:00+00:00",
-     "summary": "Book Review: 'Khadama' Explores Nepali Migrant Worker Experiences&nbsp;&nbsp;Ratopati",
+     "title": "Pay Heed To Our Woes: Nepali Diasporas",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qWlJlRGhmVldGOGtGMGd1Zl9iS0k0Und1YTFFUWlteWNFNkFjRU80R18tWF9IaTlLNmV6NkJjenlfU3JORy1tdFZjUGVYelpZ?oc=5",
+     "source": "The Rising Nepal",
+     "published": "2026-11-20T04:44:44+00:00",
+     "summary": "Pay Heed To Our Woes: Nepali Diasporas&nbsp;&nbsp;The Rising Nepal",
      "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T18:22:11.434137+00:00",
+   "fetched_at": "2026-11-30T18:22:50.199373+00:00",
    "stale": false,
    "items": [
     {
@@ -340,7 +340,7 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-30T18:22:11.434139+00:00",
+   "fetched_at": "2026-11-30T18:22:50.199376+00:00",
    "stale": false,
    "items": [
     {
