@@ -1,10 +1,34 @@
 {
- "generated_at": "2026-11-30T15:19:15.521830+00:00",
+ "generated_at": "2026-11-30T15:49:42.310794+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-30T15:19:15.521799+00:00",
+   "fetched_at": "2026-11-30T15:49:42.310764+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Today’s News in a Nutshell",
+     "url": "https://english.khabarhub.com/2026/30/577501/",
+     "source": "Khabarhub",
+     "published": "2026-11-30T15:45:55+00:00",
+     "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. President Paudel seeks c",
+     "image": ""
+    },
+    {
+     "title": "पहिलो पटक घर किन्नेका लागि सरकारले ल्यायो ४० वर्षे आवास कर्जा",
+     "url": "https://nepalnews.com/2026/11/30/government-introduces-40-year-housing-loan-for-first-time-home-buyers/",
+     "source": "NepalNews",
+     "published": "2026-11-30T15:44:36+00:00",
+     "summary": "काठमाडौं: सरकारले पहिलो पटक घर निर्माण वा खरिद गर्ने नागरिकका लागि सहज र दीर्घकालीन आवास कर्जाको व्यवस्था गर्ने भएको छ। अर्थ मन्त्रालयले सोमबार सार्वजनिक गरेको २५ बुँदे आर्थिक सुधा",
+     "image": ""
+    },
+    {
+     "title": "नेपाल राष्ट्र बैंकद्वारा मौद्रिक नीतिको पहिलो समीक्षा सार्वजनिक",
+     "url": "https://nepalnews.com/2026/11/30/nepal-rastra-bank-publishes-first-review-of-monetary-policy/",
+     "source": "NepalNews",
+     "published": "2026-11-30T15:27:07+00:00",
+     "summary": "काठमाडौं: नेपाल राष्ट्र बैंकले चालु आर्थिक वर्ष २०८३/८४ को मौद्रिक नीतिको पहिलो त्रैमासिक समीक्षा सार्वजनिक गरेको छ। बैंकले मौद्रिक नीतिका विद्यमान नीतिगत व्यवस्थाहरूलाई यथावत राखे",
+     "image": ""
+    },
     {
      "title": "Magnitude 6.8 Earthquake Strikes Southern Mexico",
      "url": "http://english.ratopati.com/story/88981/68-magnitude-earthquake-hits-mexico-tremors-felt-in-guatemala-and-honduras",
@@ -27,14 +51,6 @@
      "source": "Cricbuzz",
      "published": "2026-11-30T15:11:27+00:00",
      "summary": "Stuart Law steps down as Nepal head coach&nbsp;&nbsp;Cricbuzz",
-     "image": ""
-    },
-    {
-     "title": "Government to impose 1% VAT on electricity consumption above 150 units",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXMwZnJwb3dmSy1tQlRaUjlTbEFHV3B5QWdET3l2MmE5VE5waGd5RWJBMVNKU1B1eUxvdEc3UGlITXMyaXZUallrVlNLSVl3RExOWmRranoxMjZfVXAyemdsM3o1bXE5RXZiMUJEMW82NklEQTdJaV83STMtTDRWUGRvX0ZQRWFhSU9DZDBOYy1CWjJHdUtBNW9jOGllUXpKZ2RDalhYRTZjbHZIOVE?oc=5",
-     "source": "Nepalnews.com",
-     "published": "2026-11-30T15:08:54+00:00",
-     "summary": "Government to impose 1% VAT on electricity consumption above 150 units&nbsp;&nbsp;Nepalnews.com",
      "image": ""
     },
     {
@@ -116,27 +132,11 @@
      "published": "2026-11-30T14:10:33+00:00",
      "summary": "DHANGADHI: Rastriya Swatantra Party (RSP) Chairperson Rabi Lamichhane has dismissed speculation about differences between his party and the government, saying that constructive eng",
      "image": ""
-    },
-    {
-     "title": "We Raise Hope Holds New York Gala in Support of Healthcare and Education in Nepal",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOODFoUzd6RXlvalVjbjNHaHREN1c3LWthQWx4UEZVZnp1QkQ1QXJ1YkFiWGM5cVU0eTBBWkF6aGlqMFhCTUNERHBaY3A1elAxMGNXTW9UWE8xZG96ZTIyVmZSeTRlUnJjc25XV295NVU4eDVDUWpULU03d3huUy11X0FsZ3JXOExieTR6Y0xWeVlKRWZiMXY3cUVUYk1RZ05rSExSanVfMWtkOS1oblR2QjdnQUdDTkFSRzhqOUtyOU8?oc=5",
-     "source": "EIN News",
-     "published": "2026-11-30T14:00:00+00:00",
-     "summary": "We Raise Hope Holds New York Gala in Support of Healthcare and Education in Nepal&nbsp;&nbsp;EIN News",
-     "image": ""
-    },
-    {
-     "title": "Nepal Government Faces Challenges in Achieving Economic Growth Target",
-     "url": "http://english.ratopati.com/story/88977/challenges-added-to-economic-growth-target-nepal-rastra-bank",
-     "source": "Ratopati",
-     "published": "2026-11-30T13:56:53+00:00",
-     "summary": "Kathmandu. The Nepal government has stated that achieving the economic growth target of 7.0 percent set for the current fiscal...",
-     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-30T15:19:15.521813+00:00",
+   "fetched_at": "2026-11-30T15:49:42.310778+00:00",
    "stale": false,
    "items": [
     {
@@ -228,19 +228,35 @@
      "image": ""
     },
     {
-     "title": "Five Former NRNA Presidents Meet Speaker Aryal, Invite to Middle East Regional Conference",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLW1jMlFlS05LYWtuOU1ZVHN4UUdqcVVyRlBrdzMtdG55WkJTT3FTSjVmbG56T1hZOVlPRDNTOXNkTXdBUTcxQV9aUGZPczFuNldyeXAtUm1mUVlCLVoxOU5nVlNuN2F1MDFiRFNNWWtWcS1oNW5vRU5JOVJTMjhzR3VaelJOS0t3UTh3SEVCdDI0Qi1CeE5tV1k0NUZfZkpycW9kdDFKd00xYVR1QWxHQk5pTVRwM2Z6dVZMOA?oc=5",
-     "source": "Ratopati",
-     "published": "2026-11-14T08:00:00+00:00",
-     "summary": "Five Former NRNA Presidents Meet Speaker Aryal, Invite to Middle East Regional Conference&nbsp;&nbsp;Ratopati",
+     "title": "Pay Heed To Our Woes: Nepali Diasporas",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qWlJlRGhmVldGOGtGMGd1Zl9iS0k0Und1YTFFUWlteWNFNkFjRU80R18tWF9IaTlLNmV6NkJjenlfU3JORy1tdFZjUGVYelpZ?oc=5",
+     "source": "The Rising Nepal",
+     "published": "2026-11-20T04:44:44+00:00",
+     "summary": "Pay Heed To Our Woes: Nepali Diasporas&nbsp;&nbsp;The Rising Nepal",
      "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T15:19:15.521817+00:00",
+   "fetched_at": "2026-11-30T15:49:42.310782+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Government to impose 1% VAT on electricity consumption above 150 units",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXMwZnJwb3dmSy1tQlRaUjlTbEFHV3B5QWdET3l2MmE5VE5waGd5RWJBMVNKU1B1eUxvdEc3UGlITXMyaXZUallrVlNLSVl3RExOWmRranoxMjZfVXAyemdsM3o1bXE5RXZiMUJEMW82NklEQTdJaV83STMtTDRWUGRvX0ZQRWFhSU9DZDBOYy1CWjJHdUtBNW9jOGllUXpKZ2RDalhYRTZjbHZIOVE?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-11-30T15:08:54+00:00",
+     "summary": "Government to impose 1% VAT on electricity consumption above 150 units&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
+    {
+     "title": "Nepal Government Faces Challenges in Achieving Economic Growth Target",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1o3cVVEVVVZbE42Z3Y3U0F0Q3NWMEo4YkxjclJoOWlmbGI2MFNXMXo5TkpQaVp5NHo3bjZSMmd5dVIxWVZpQm52Ml9OTG9nZFZCd0RYNWdPeFZKRXJpUkRmTC1zWjNleUZ2ck5Rem5FSHpKV0VRVHgyd1FyWUp0MUdvdTBzdkswVFEySWNLQXYya3A5TmRNRHY0UUo4T2lZX0tj?oc=5",
+     "source": "Ratopati",
+     "published": "2026-11-30T14:00:32+00:00",
+     "summary": "Nepal Government Faces Challenges in Achieving Economic Growth Target&nbsp;&nbsp;Ratopati",
+     "image": ""
+    },
     {
      "title": "Minister Shah Recommends Removal of Quota System for Spices, Nuts, and Betel Nuts",
      "url": "http://english.ratopati.com/story/88972/preparations-to-remove-quotas-risk-of-smuggling-remains",
@@ -282,14 +298,6 @@
      "image": ""
     },
     {
-     "title": "Chief Minister Thapa Magar conducts onsite inspection of flood-hit areas in Nuwakot",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS0FsTWNSdnhtLUZ3cnd0TEs0VXdkR3ZtUk1MSUY0THZYWkRlRHlNVjB0M3RXR21DTXhxNjBqdEp1Y0huM2VSRDduWFI2RXVEMm1VWXpKZ0RxWDlGaUNRd3g5My1jWHVNTnR5T1U4T2s4N1Q2UFhFN3ZuY0w4Sk9MLVdDVU9IT2M5MTctN29UcEV0Z0t4bjNRY0ZYQ0dtRkZnU1dVNGpERndvdzBoRGhFeEd6VUdiTmV3ZmEyWDh4U0w?oc=5",
-     "source": "Nepalnews.com",
-     "published": "2026-11-30T13:18:58+00:00",
-     "summary": "Chief Minister Thapa Magar conducts onsite inspection of flood-hit areas in Nuwakot&nbsp;&nbsp;Nepalnews.com",
-     "image": ""
-    },
-    {
      "title": "Nepal's First Jute Mill to be Leased Out to Strategic Investors",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRGZscmtTdnFkUEkyTGJXQkhLRFp4M2NjeEoxbG5lSkxWbGh1MUo3N3hsWF9wLW56eGRpRjNQV3JXRUtfdUE3U3daYlZEdUpucnk1MmhQTGRkbnZ1Z1AzeHVIc0F4YmZlTmlxZlpZcm9iN3A1NHgzTnI3dzU0dmxVWG45SU4?oc=5",
      "source": "Ratopati",
@@ -328,21 +336,125 @@
      "published": "2026-11-30T12:05:44+00:00",
      "summary": "Kathmandu. The government has expanded treatment services in federal and provincial hospitals to facilitate the treatment of burn patients. According...",
      "image": ""
-    },
-    {
-     "title": "Morang Land Commission Seeks High-Level Body for Land Dispute Resolution",
-     "url": "http://english.ratopati.com/story/88967/nearly-10000-households-in-morang-at-risk-of-being-displaced-demands-for-empowered-committee",
-     "source": "Ratopati",
-     "published": "2026-11-30T11:55:44+00:00",
-     "summary": "Biratnagar. The District Land Problem Resolution Committee has demanded the formation of a separate, empowered high-level mechanism to resolve the...",
-     "image": ""
     }
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-30T15:19:15.521819+00:00",
+   "fetched_at": "2026-11-30T15:49:42.310784+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "जिप दुर्घटनामा १३ जना घाइते",
+     "url": "https://gorkhapatraonline.com/news/231030",
+     "source": "Gorkhapatra (गोरखापत्र)",
+     "published": "2026-11-30T15:43:18+00:00",
+     "summary": "जुम्ला, मङ्सिर १४ गते । जुम्लाको तातोपानी गाउँपालिकाको भोटानचौरमा जिप दुर्घटनाहुँदा १३ जना घाइते भएका छन् ।लु १ ज १७४५ नम्बरको जिप आज सडकबाट खस्दा उक्त दुर्घटना भएको जिल्ला प्रहरी.",
+     "image": "https://gorkhapatraonline.com/storage/media/394202/conversions/Accident1-original.jpg"
+    },
+    {
+     "title": "क्रिकेटको नयाँ अन्तरिम प्रशिक्षकमा राजीव दत्त",
+     "url": "https://baahrakhari.com/detail/508702",
+     "source": "Baahrakhari (बाह्रखरी)",
+     "published": "2026-11-30T15:41:29+00:00",
+     "summary": "",
+     "image": ""
+    },
+    {
+     "title": "इटहरीमा भूतपूर्व सैनिक सम्मेलन सुरु, १० हजार अवकाश प्राप्त सैनिक तथा परिवारजन सहभागी",
+     "url": "https://dcnepal.com/2026/11/819484/",
+     "source": "DC Nepal (डीसी नेपाल)",
+     "published": "2026-11-30T15:37:51+00:00",
+     "summary": "काठमाडौं। नेपाली सेनाले कोशी प्रदेशमा भूतपूर्व सैनिक सम्मेलन–२०८३ सुरु गरेको छ। सैनिक पुनर्मिलन, हिताधिकारीको कल्याण र कोषको दिगोपन भन्ने मूल नारासहित सोमबार इटहरीस्थित पूर्वी पृतन",
+     "image": ""
+    },
+    {
+     "title": "अध्यादेशबारे राष्ट्रपतिलाई विज्ञहरूले भने- असहमति भए प्रधानमन्त्रीलाई भन्नुहोस्",
+     "url": "https://www.onlinekhabar.com/2026/11/2068279/experts-tell-president-about-ordinance-if-you-disagree-tell-the-prime-minister",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-30T15:37:33+00:00",
+     "summary": "जनप्रतिनिधिहरूले विगतमा संसदमार्फत् बनाएका कानुनलाई केही कर्मचारीहरूले तयार पारेका अध्यादेशमार्फत् प्रतिस्थापित गरिने खतरा रहेकामा कानुनविद्हरूको चिन्ता थियो ।",
+     "image": ""
+    },
+    {
+     "title": "दसाैँ राष्ट्रिय खेलकुद उद्घाटन समारोहमा पासकाे व्यवस्थापन",
+     "url": "https://www.ratopati.com/story/608693/pass-management-for-the-opening-ceremony-of-the-10th-national-games",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-30T15:35:50+00:00",
+     "summary": "सुर्खेत। प्रधानमन्त्री वालेन्द्र शाहले उद्घाटन गर्ने दसाैँ राष्ट्रिय खेलकुदकाे उद्घाटन समारोहमा प्रवेश गर्न पास अनिवार्य गरिएको छ। बुधबार बिहान हुने उद्घाटन समारोह आधादेखि १ घण्टाज",
+     "image": "https://npcdn.ratopati.com/media/news/surkhet-rangashala_sWh6mroGmc.webp"
+    },
+    {
+     "title": "सुदूरपश्चिम सरकारको संकट टार्न प्रचण्ड-माधव धनगढीमा",
+     "url": "https://www.onlinekhabar.com/2026/11/2068284/prachanda-madhav-in-dhangadhi-to-avert-the-crisis-of-the-far-western-government",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-30T15:33:44+00:00",
+     "summary": "असन्तुष्टि हल हुन नसकेपछि आज संयोजक प्रचण्ड, सह–संयोजक माधव नेपाल, नेताहरु भीम रावल, रञ्जिता श्रेष्ठ लगायत धनगढी पुगेका छन् ।",
+     "image": ""
+    },
+    {
+     "title": "को हुन् नेपाली क्रिकेट टोलीका अन्तरिम मुख्य प्रशिक्षक राजीव दत्त ?",
+     "url": "https://www.onlinekhabar.com/2026/11/2068253/who-is-rajiv-dutt-the-interim-head-coach-of-the-nepali-cricket-team",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-30T15:33:10+00:00",
+     "summary": "अनुभवी प्रशिक्षक दत्त भारतीय क्रिकेटको खेलाडी विकास र प्रशिक्षक उत्पादन गर्ने संरचनासँग लामो समय जोडिएका व्यक्ति हुन्। उनले बीसीसीआईको नेसनल क्रिकेट एकेडेमी (एनसीए) मा झन्डै १७ वर्",
+     "image": ""
+    },
+    {
+     "title": "कालोसूचीमा परेका ऋणीलाई दुई श्रेणीमा वर्गीकरण गर्ने सरकारको तयारी",
+     "url": "https://www.ratopati.com/story/608692/government-preparing-to-classify-blacklisted-borrowers-into-two-categories",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-30T15:27:44+00:00",
+     "summary": "काठमाडौँ। सरकारले बैंक तथा वित्तीय संस्थाको निष्क्रिय कर्जामा भइरहेको वृद्धि र कालोसूचीमा समावेश हुने ऋणीहरूको संख्यालाई दृष्टिगत गर्दै ऋणीहरूलाई दुई छुट्टाछुट्टै श्रेणीमा वर्गीकरण",
+     "image": "https://rpcdn.ratopati.com/archived-media/Loan-Rin.png"
+    },
+    {
+     "title": "एनआरएनएलाई लगानीको प्रतिफल विदेशी मुद्रामा फिर्ता लैजान सक्ने प्रबन्ध गर्दै सरकार",
+     "url": "https://baahrakhari.com/detail/508701",
+     "source": "Baahrakhari (बाह्रखरी)",
+     "published": "2026-11-30T15:26:43+00:00",
+     "summary": "",
+     "image": ""
+    },
+    {
+     "title": "सुदूरपश्चिमका नेकपा नेताले गराए प्रचण्ड र माधवको मुड खराब",
+     "url": "https://www.onlinekhabar.com/2026/11/2068252/far-western-ncp-leader-puts-prachanda-and-madhav-in-a-bad-mood",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-30T15:25:29+00:00",
+     "summary": "सरकारमात्रै संकटमा परेन, त्यसको तनाव गिजोलिँदै काठमाडौंसम्मै आइपुग्यो । तब त नेपाली कम्युनिष्ट पार्टीका संयोजक पुष्पकमल दाहाल प्रचण्ड, सह-संयोजक माधवकुमार नेपाल सहितका नेताहरूले धन",
+     "image": ""
+    },
+    {
+     "title": "अब करसम्बन्धी सबै सेवा एउटै अनलाइन प्रणालीबाट",
+     "url": "https://www.ratopati.com/story/608691/now-all-tax-related-services-are-available-through-a-single-online-system",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-30T15:23:21+00:00",
+     "summary": "काठमाडौँ। सरकारले संघ, प्रदेश र स्थानीय तहबाट प्रदान हुने करसम्बन्धी सबै प्रक्रियालाई एकीकृत अनलाइन प्रणालीमा आबद्ध गर्ने भएको छ । अर्थ मन्त्रालयले सार्वजनिक गरेको २५ बुँदे आर्थिक ",
+     "image": "https://rpcdn.ratopati.com/media/albums/online-system_dTJ2BdFLdt.jpg"
+    },
+    {
+     "title": "विशेष महाधिवेशन कांग्रेसका लागि दुर्घटना : विमलेन्द्र निधि",
+     "url": "https://dcnepal.com/2026/11/819481/",
+     "source": "DC Nepal (डीसी नेपाल)",
+     "published": "2026-11-30T15:23:20+00:00",
+     "summary": "जनकपुरधाम । नेपाली कांग्रेसका नेता विमलेन्द्र निधिले विशेष महाधिवेशनलाई पार्टीका लागि दुर्घटनाको संज्ञा दिँदै यसले कांग्रेसलाई विभाजनको अवस्थामा पुर्‍याएको बताएका छन्। जनकपुरधाममा ",
+     "image": ""
+    },
+    {
+     "title": "आर्थिक कसुरलाई फौजदारी अपराधबाट हटाइने, वित्तीय जरिबाना मात्रै",
+     "url": "https://www.onlinekhabar.com/2026/11/2068266/economic-offenses-will-be-removed-from-criminal-offenses-only-financial-fines-will-be-imposed",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-11-30T15:21:16+00:00",
+     "summary": "जालसाजी, ठगी, सम्पत्ति शुद्धीकरण, भ्रष्टाचार वा गम्भीर आपराधिक नियत भएका कसुरलाई भने यस्तो संरक्षण नहुने गरी कानुनी परिवर्तन गरिने अर्थ मन्त्रालयको घोषणामा उल्लेख छ ।",
+     "image": ""
+    },
+    {
+     "title": "व्यापारी खुसी बनाउने प्रयास : ८ वटा ऐन संशोधन गर्ने सरकारको घोषणा",
+     "url": "https://www.ratopati.com/story/608690/efforts-to-make-traders-happy-government-announces-amendments-to-8-acts",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-11-30T15:20:36+00:00",
+     "summary": "काठमाडौँ। उद्यमशीलता प्रवर्द्धन र लगानीमैत्री वातावरण निर्माण गर्न सरकारले आठवटा ऐनसहित मुलुकी अपराध संहितालगायतका कानुन संशोधन गर्ने भएको छ। अर्थ मन्त्रालयले सोमबार सार्वजनिक गरेक",
+     "image": "https://npcdn.ratopati.com/media/news/artha-mantralaya_Uu6CBMMjLV.jpg"
+    },
     {
      "title": "अपाङ्गता भएका व्यक्तिको अधिकार सुनिश्चित गर्न कानुनी व्यवस्थामा परिर्वतन आवश्यक : मन्त्री बादी",
      "url": "https://www.ratopati.com/story/608689/changes-in-the-legal-system-are-necessary-to-ensure-the-rights-of-persons-with-disabilities",
@@ -358,118 +470,6 @@
      "published": "2026-11-30T15:15:26+00:00",
      "summary": "कास्की &#8211; महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसङ्ख्यक र सामाजिक सुरक्षामन्त्री सीता बादीले अपाङ्गता भएका व्यक्तिको अधिकार सुनिश्चित गर्न विद्यमान कानुनी व्यवस्था, सरकारी क",
      "image": ""
-    },
-    {
-     "title": "मेक्सिकोमा ६.८ म्याग्निच्युडको भूकम्प, ग्वाटेमाला र होन्डुरससम्म धक्का",
-     "url": "https://www.ratopati.com/story/608688/68-magnitude-earthquake-hits-mexico-tremors-felt-in-guatemala-and-honduras",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T15:14:57+00:00",
-     "summary": "काठमाडाैँ। मेक्सिकोको दक्षिणी राज्य चियापासलाई केन्द्रविन्दु बनाएर सोमबार ६.८ म्याग्निच्युडको भूकम्प गएको छ। भूकम्पले दक्षिणी मेक्सिकोसहित राजधानी मेक्सिको सिटीमा समेत धक्का दिएको ",
-     "image": "https://npcdn.ratopati.com/media/news/earthquake_uZ9IjKBdRr.webp"
-    },
-    {
-     "title": "पहिलोपटक घर निर्माण गर्नेलाई ८० प्रतिशतसम्म वित्तीय लगानीको व्यवस्था गर्दै सरकार",
-     "url": "https://baahrakhari.com/detail/508700",
-     "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-11-30T15:12:08+00:00",
-     "summary": "",
-     "image": ""
-    },
-    {
-     "title": "नेपाल टेलिकमको सेवा आज किन भएको थियो अवरुद्ध ?",
-     "url": "https://www.onlinekhabar.com/2026/11/2068258/why-was-nepal-telecoms-service-disrupted-today",
-     "source": "Online Khabar (नेपाली)",
-     "published": "2026-11-30T15:11:31+00:00",
-     "summary": "आयु नाघेको पुरानो प्रणालीलाई जबर्जस्ती तन्काएर चलाउँदा सिस्टममा समस्या आई फोन नलाग्ने, लागे पनि बीचैमा काटिने र बेलाबेला सेवा नै ठप्प हुने समस्या पटक-पटक देखिँदै आएको छ ।",
-     "image": ""
-    },
-    {
-     "title": "भोटेकोशी बाढी प्रभावित व्यवसायीलाई सरकारको १२ महिने राहत",
-     "url": "https://www.ratopati.com/story/608687/government-provides-12-month-relief-to-bhotekoshi-flood-affected-businessmen",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T15:08:54+00:00",
-     "summary": "काठमाडौँ । सरकारले रसुवा–भोटेकोशी बाढीबाट क्षति पुगेका उद्यमी तथा व्यवसायीलाई १२ महिनाको ब्याजमा अनुदान राहत दिने भएको छ । अर्थ मन्त्रालयले सोमबार सार्वजनिक गरेको २५ बुँदे ‘आर्थिक ",
-     "image": "https://npcdn.ratopati.com/media/news/rasuwa-badhi_UDfR4HgAOK.webp"
-    },
-    {
-     "title": "जुम्लामा जीप दुर्घटना, ५ गम्भीरसहित १३ जना घाइते",
-     "url": "https://dcnepal.com/2026/11/819479/",
-     "source": "DC Nepal (डीसी नेपाल)",
-     "published": "2026-11-30T15:07:11+00:00",
-     "summary": "जुम्ला । जुम्लाको त्रिवेणी–टोप्ला सडकखण्डको भोटानचौरमा जीप दुर्घटना हुँदा ५ जना गम्भीरसहित १३ जना घाइते भएका छन्। टोप्लातर्फ जाँदै गरेको जीप दुर्घटनामा परेको तातोपानी गाउँपालिका–४ ",
-     "image": ""
-    },
-    {
-     "title": "राष्ट्रपतिलाई विज्ञले के दिए सुझाव?, गगनले पार्टी ‘हाइज्याक’ गरेको देउवाको आरोप",
-     "url": "https://www.thahakhabar.com/detail/312790",
-     "source": "Thaha Khabar (थाहा खबर)",
-     "published": "2026-11-30T15:06:19+00:00",
-     "summary": "",
-     "image": "https://www.thahakhabar.com/uploads/posts/1-1796051149.jpg"
-    },
-    {
-     "title": "उद्योगको कच्चा पदार्थमा लाग्ने भन्सारको पुनरावलोकन हुने",
-     "url": "https://baahrakhari.com/detail/508699",
-     "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-11-30T15:03:26+00:00",
-     "summary": "",
-     "image": ""
-    },
-    {
-     "title": "८ वाणिज्य बैंकलाई कर्णाली विकास बैंकको कर्जा बिक्री गरिने",
-     "url": "https://www.onlinekhabar.com/2026/11/2068254/karnali-bikas-banks-loans-to-be-sold-to-8-commercial-banks",
-     "source": "Online Khabar (नेपाली)",
-     "published": "2026-11-30T15:02:42+00:00",
-     "summary": "राष्ट्र बैंकको मध्यस्थतामा कर्णाली विकास बैंकको तरलता व्यवस्थापनका लागि कर्जा बिक्री गर्न लागिएको हो ।",
-     "image": ""
-    },
-    {
-     "title": "राजिब दत्त नेपाली राष्ट्रिय क्रिकेट टोलीको अन्तरिम मुख्य प्रशिक्षक नियुक्त",
-     "url": "https://www.ratopati.com/story/608686/rajiv-dutt-appointed-interim-head-coach-of-nepal-mens-national-cricket-team",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T15:00:28+00:00",
-     "summary": "राजीव दत्त नेपाल पुरुष राष्ट्रिय क्रिकेट टोलीको अन्तरिम मुख्य प्रशिक्षकमा नियुक्त भएका छन्। आगामी अन्तर्राष्ट्रिय खेल तथा प्रतियोगिताको तयारीमा रहेको नेपाली टोलीको जिम्मेवारी अब दत",
-     "image": "https://npcdn.ratopati.com/media/news/rajb_um4iVucjKK.webp"
-    },
-    {
-     "title": "आर्थिक सुधार प्याकेज: ब्याज अनुदान र कर्जा पुनर्संरचनादेखि ४० वर्षे घर कर्जासम्म",
-     "url": "https://nepalsamaya.com/detail/148092",
-     "source": "Nepal Samaya (नेपाल समय)",
-     "published": "2026-11-30T14:58:59+00:00",
-     "summary": "",
-     "image": "https://nepalsamaya.com/uploads/posts/960-artha(3)-1788871296.jpg"
-    },
-    {
-     "title": "बाढीपीडितकाे प्रश्न : हामी सधैँ अरूको घरमा बसिरहनुपर्ने हो ?",
-     "url": "https://www.ratopati.com/story/608685/question-from-flood-victims-do-we-always-have-to-live-in-other-peoples-homes",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T14:56:41+00:00",
-     "summary": "धादिङ । ल्हेन्दे हुँदै उक्त नदीमा आएको विनाशकारी बाढी आएको तीन महिना बितिसक्दा पनि पुनःस्थापन सुरु नभएकोमा स्थानीयबासिन्दाले गुनासो गरेका छन् । क्षतिग्रस्त घर मर्मत गरेर बस्न पाउने",
-     "image": "https://npcdn.ratopati.com/media/news/rasuwa-badhi_27y4wVkjOC.webp"
-    },
-    {
-     "title": "दलित थर सूचीकरणको सिफारिस रोक्न माग",
-     "url": "https://www.thahakhabar.com/detail/312789",
-     "source": "Thaha Khabar (थाहा खबर)",
-     "published": "2026-11-30T14:52:00+00:00",
-     "summary": "",
-     "image": "https://www.thahakhabar.com/uploads/posts/Dalit-Ayog-1796050563.jpg"
-    },
-    {
-     "title": "विश्वकप छनोट प्लेअफका लागि भारतका राजीव दत्त नेपालको अन्तरिम प्रशिक्षक",
-     "url": "https://www.setopati.com/sports/cricket/403735",
-     "source": "Setopati (सेतोपाटी)",
-     "published": "2026-11-30T14:51:00+00:00",
-     "summary": "आईसीसी क्रिकेट विश्वकप छनोट प्लेअफअघि नेपालको प्रशिक्षक परिवर्तन गरिएको छ।",
-     "image": "https://www.setopati.com/uploads/posts/930082225_1758628779217383_6730086754866822635_n-1796050474.jpg"
-    },
-    {
-     "title": "दक्षिण कोरियामा ज्याला वृद्धिदर दोब्बरभन्दा बढी",
-     "url": "https://www.ratopati.com/story/608684/wage-growth-rate-more-than-doubles-in-south-korea",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-11-30T14:50:55+00:00",
-     "summary": "काठमाडाैँ । दक्षिण कोरियामा सेप्टेम्बर महिनामा वास्तविक ज्याला लगातार दोस्रो महिना वृद्धि भएको छ। चुसोक पर्वका अवसरमा दिइने अतिरिक्त भत्ताका कारण ज्यालामा वृद्धि भएको सरकारी तथ्याङ",
-     "image": "https://rpcdn.ratopati.com/media/albums/south-korea_HDBEAAog21.JPG"
     }
    ]
   }
