@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T21:25:37.427368+00:00",
+ "generated_at": "2026-11-30T21:56:04.085031+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-11-30T21:25:37.427330+00:00",
+   "fetched_at": "2026-11-30T21:56:04.084992+00:00",
    "stale": false,
    "items": [
     {
@@ -62,14 +62,6 @@
      "image": ""
     },
     {
-     "title": "Rajib Datta appointed interim head coach of Nepal men's cricket team",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHlyMFc1ZDliS2Nud2t1T1JCaGV1NDNwUTd3d2U1cUFqWm5qZmRUM244WlpuRFBuczJsV09qUXlObTk0ZERyYlkwWXMyaVdsTWJ4dzF0dUtZWEZLSWh2VVJLT2lMdnJZNVZDaExQckhTSGRTMndMQThDdE5pWVJGNDBSOVZuOEJqcWI2QkZVMDBKVUZqQ3dZN1UxTEtoZnpHUXJRQWFQSzFLc2pmREZ0Zm5DbHdWM3VxTXg4R2FyRURSUQ?oc=5",
-     "source": "ANI News",
-     "published": "2026-11-30T16:45:00+00:00",
-     "summary": "Rajib Datta appointed interim head coach of Nepal men's cricket team&nbsp;&nbsp;ANI News",
-     "image": ""
-    },
-    {
      "title": "Indian National Arrested with Heroin in Birtamod",
      "url": "http://english.ratopati.com/story/88984/indian-national-arrested-with-brown-heroin-from-birtamod",
      "source": "Ratopati",
@@ -110,14 +102,6 @@
      "image": ""
     },
     {
-     "title": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cEdJc0Fyay1KUlpiZ09GUFZQc19NUERxdDV6UjVZT3haNlZ1NTk5dDhuR3p3TURpQTltZkJ2bGxGMGx6el9DbGk1NWRpMVh3?oc=5",
-     "source": "The Rising Nepal",
-     "published": "2026-11-30T15:59:04+00:00",
-     "summary": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi&nbsp;&nbsp;The Rising Nepal",
-     "image": ""
-    },
-    {
      "title": "Government to integrate all tax services under single online system",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2FoTDhBTmU1eDd2MGw2aXp6a2pXZTBkYUx1LVJERGJIQlM1TUZXc29YX1d4b1N1S3duVHRQUkRKV3R4bmxLSzdEaTlDalNXNDV5bTJETDRQN0xxb3BNWXZZSFRrZC1SLVRud0J5SXdSUkNndjBROHFKZkpQekFvQy1tUkRobVpSTml5YnNrT0hJN1pGUlFocF8yWnRWdE1LbXc4aUdEZ0ZvLVZDSlE?oc=5",
      "source": "Nepalnews.com",
@@ -132,11 +116,27 @@
      "published": "2026-11-30T15:56:48+00:00",
      "summary": "काठमाडौं: जापानको औद्योगिक उत्पादन अक्टोबर महिनामा १.६ प्रतिशतले घटेको छ। सेप्टेम्बरमा २ प्रतिशतले वृद्धि भएको औद्योगिक उत्पादन अक्टोबरमा पुनः ओरालो लागेको सरकारी तथ्याङ्कले देखाएक",
      "image": ""
+    },
+    {
+     "title": "Iraq Sentences Seven French IS Members to Life Imprisonment",
+     "url": "http://english.ratopati.com/story/88982/iraqi-court-sentences-seven-french-citizens-to-life-in-prison",
+     "source": "Ratopati",
+     "published": "2026-11-30T15:54:49+00:00",
+     "summary": "Kathmandu. An Iraqi court has sentenced seven more French citizens to life imprisonment on charges of affiliation with the Islamic...",
+     "image": ""
+    },
+    {
+     "title": "Today’s News in a Nutshell",
+     "url": "https://english.khabarhub.com/2026/30/577501/",
+     "source": "Khabarhub",
+     "published": "2026-11-30T15:45:55+00:00",
+     "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. President Paudel seeks c",
+     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-11-30T21:25:37.427345+00:00",
+   "fetched_at": "2026-11-30T21:56:04.085007+00:00",
    "stale": false,
    "items": [
     {
@@ -238,15 +238,15 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-11-30T21:25:37.427349+00:00",
+   "fetched_at": "2026-11-30T21:56:04.085013+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Today’s News in a Nutshell",
-     "url": "https://english.khabarhub.com/2026/30/577501/",
-     "source": "Khabarhub",
-     "published": "2026-11-30T15:45:55+00:00",
-     "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. President Paudel seeks c",
+     "title": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cEdJc0Fyay1KUlpiZ09GUFZQc19NUERxdDV6UjVZT3haNlZ1NTk5dDhuR3p3TURpQTltZkJ2bGxGMGx6el9DbGk1NWRpMVh3?oc=5",
+     "source": "The Rising Nepal",
+     "published": "2026-11-30T15:59:04+00:00",
+     "summary": "Attitudinal change needed to ensure rights of PWDs, says Minister Badi&nbsp;&nbsp;The Rising Nepal",
      "image": ""
     },
     {
@@ -340,7 +340,7 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-11-30T21:25:37.427352+00:00",
+   "fetched_at": "2026-11-30T21:56:04.085015+00:00",
    "stale": false,
    "items": [
     {
