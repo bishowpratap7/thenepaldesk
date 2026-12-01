@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T21:21:39.871393+00:00",
+ "generated_at": "2026-12-01T21:52:06.760028+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-01T21:21:39.871338+00:00",
+   "fetched_at": "2026-12-01T21:52:06.759987+00:00",
    "stale": false,
    "items": [
     {
@@ -78,14 +78,6 @@
      "image": ""
     },
     {
-     "title": "Nepal's mountain agenda at COP31 falls short of formal adoption, but secures draft commitments: FM Khanal",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd0RUcTZpVlhKWk5jSzY3bmVmUkZESXQ3NFhjLWdSQVVNdm1kT281NEhwSFNqUjUxN1NPRWM3ZXo4VGFvbjdTdkdqWjhXdFV2bXJFQTZILUZBbjY3MU0xSWxKc2Q5X0xscVZKNXJYTXE0OVRfdkFLN1U4Q1JQUS10R1ljWUlUa240YWJHYTU0ZV92N180T0Mzam16SVR0R09xODFxU2dLNkpTcFhDM2paNkttUENIVmJvd2ZRSUhxSDBXZjdFdUJreFU3Y3F6VTljSTAxNDNCTkZydHBOMVZkc0RveUtMY3R1Z0xZ?oc=5",
-     "source": "ANI News",
-     "published": "2026-12-01T16:48:00+00:00",
-     "summary": "Nepal's mountain agenda at COP31 falls short of formal adoption, but secures draft commitments: FM Khanal&nbsp;&nbsp;ANI News",
-     "image": ""
-    },
-    {
      "title": "Top 10 News Highlights of the Day",
      "url": "http://english.ratopati.com/story/89105/10-news-at-10",
      "source": "Ratopati",
@@ -132,11 +124,19 @@
      "published": "2026-12-01T15:51:17+00:00",
      "summary": "Kathmandu. A new study has shown that the risk of people falling and getting injured can increase due to excessive...",
      "image": ""
+    },
+    {
+     "title": "Finance Minister Dr. Swarnim Wagle Emphasizes Shift from Traditional Business to Modern Production and Long-Term Enterprise",
+     "url": "http://english.ratopati.com/story/89117/its-time-to-change-the-gear-of-the-economy-finance-minister-urges-investment-in-production-and-exports",
+     "source": "Ratopati",
+     "published": "2026-12-01T15:47:26+00:00",
+     "summary": "Kathmandu. Finance Minister Dr. Swarnim Wagle has stated that Nepal's economy needs to be moved from traditional business to modern...",
+     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-01T21:21:39.871357+00:00",
+   "fetched_at": "2026-12-01T21:52:06.760003+00:00",
    "stale": false,
    "items": [
     {
@@ -238,17 +238,9 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T21:21:39.871361+00:00",
+   "fetched_at": "2026-12-01T21:52:06.760007+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "Finance Minister Dr. Swarnim Wagle Emphasizes Shift from Traditional Business to Modern Production and Long-Term Enterprise",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTHZuaDdSRlN1WVpsdnp4UzQ0N2txUXlBLXFvT0JQZ0FYWGdobTNrMkhyeWdMak5Kc3MzbjEySDRGTUh6MmRHVV9LenV2S1B6dlQwNFZ6LVBRMmR2ajdvWm5yWjJvWWR0b0FIaW1Gakc0MS1GZ3NzLU9Zc016Ukl6emMyRnAxVnlxTnY1Zl9YeDBDSDNmU1RXcm9VRTJHdHVIaWd2Y1RQNHFkSTR1dkxLZ1NINWwtR3NJaVQ0eVpKUkxyM25LQzBoOF93c0NKTlFvOUNaMFYxdTRYdUU?oc=5",
-     "source": "Ratopati",
-     "published": "2026-12-01T15:51:49+00:00",
-     "summary": "Finance Minister Dr. Swarnim Wagle Emphasizes Shift from Traditional Business to Modern Production and Long-Term Enterprise&nbsp;&nbsp;Ratopati",
-     "image": ""
-    },
     {
      "title": "Tenth National Games: Prime Minister Balen Shah to Inaugurate Event in Karnali Amidst Grand Preparations and Tight Security",
      "url": "http://english.ratopati.com/story/89116/security-tightened-after-prime-ministers-visit-2000-security-personnel-deployed-drones-banned",
@@ -336,11 +328,19 @@
      "published": "2026-12-01T13:35:03+00:00",
      "summary": "Kathmandu, December 1: The CPN-UML has expressed serious concern over what it described as attempts by the government to control press and freedom of expression. The party has also",
      "image": ""
+    },
+    {
+     "title": "Private Schools and Local Bodies Defy Government's Two-Day Weekend Holiday Decision",
+     "url": "http://english.ratopati.com/story/89086/private-schools-and-local-levels-begin-to-challenge-the-federal-governments-return-on-time",
+     "source": "Ratopati",
+     "published": "2026-12-01T13:15:00+00:00",
+     "summary": "Kathmandu. Although the federal government has implemented the decision to give a two-day public holiday a week, some private schools...",
+     "image": ""
     }
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-01T21:21:39.871364+00:00",
+   "fetched_at": "2026-12-01T21:52:06.760010+00:00",
    "stale": false,
    "items": [
     {
@@ -385,7 +385,7 @@
     },
     {
      "title": "विद्यार्थी मूल्याङ्कन अभ्याससम्बन्धी संवाद : व्यावहारिक शिक्षामा चुनौती",
-     "url": "https://gorkhapatraonline.com/news/231171",
+     "url": "https://www.gorkhapatraonline.com/news/231171",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-12-01T17:37:53+00:00",
      "summary": "काठमाडौँ, मङ्सिर १५ गते । विद्यार्थी मूल्याङ्कन अभ्याससम्बन्धी सरोकारवालाबिच संवाद कार्यक्रमको आयोजना गरिएको छ । शिक्षा अधिकार अनुगमन समूह नेपाल र लू निभाः बाल सरोकार समूहद्वारा रा",
@@ -401,7 +401,7 @@
     },
     {
      "title": "चिकित्सकको परामर्श शुल्क एक हजार दुई सय पुग्याे",
-     "url": "https://gorkhapatraonline.com/news/231173",
+     "url": "https://www.gorkhapatraonline.com/news/231173",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-12-01T17:32:32+00:00",
      "summary": "काठमाडौँ, मङ्सिर १५ गते । बिरामीको स्वास्थ्य परीक्षण गर्ने चिकित्सकको बहिरङ्ग सेवा (ओपीडी) शुल्क वृद्धि गरिएको छ । नेपाल चिकित्सक संघ र निजी अस्पतालहरूको छाता संस्था एसोसिएसन अफ प्",
@@ -417,7 +417,7 @@
     },
     {
      "title": "खाद्यन्न ढुवानी गर्ने सवारी साधन न्यालु लेकमा फस्योे",
-     "url": "https://gorkhapatraonline.com/news/231175",
+     "url": "https://www.gorkhapatraonline.com/news/231175",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-12-01T17:21:25+00:00",
      "summary": "राजन रावत हुम्ला मङ्सिर १५ गते । नाम्खा गाउँपालिका– ६ को हिमालपारीको गाउँ लिमीका लागि खाद्य व्यवस्था तथा व्यापार कम्पनी लिमीटेडको ढुवानी अनुदानको खाद्यन्न ढुवानी गरिरहेका यातायातका",
@@ -425,7 +425,7 @@
     },
     {
      "title": "गाँजासहित सिटी सफारी चालक पक्राउ",
-     "url": "https://gorkhapatraonline.com/news/231170",
+     "url": "https://www.gorkhapatraonline.com/news/231170",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-12-01T17:19:43+00:00",
      "summary": "बाबुराम कार्कीसुनसरी, मङ्सिर १५ गते । सुनसरीको भोक्राहा नरसिंह गाउँपालिकाबाट प्रहरीले ३० किलो गाँजासहित एक जना सिटी सफारी चालकलाई पक्राउ गरेको छ । जिल्ला प्रहरी कार्यालय सुनसरीका अ",
