@@ -1,10 +1,18 @@
 {
- "generated_at": "2026-12-01T19:49:43.417904+00:00",
+ "generated_at": "2026-12-01T19:50:20.550256+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-01T19:49:43.417860+00:00",
+   "fetched_at": "2026-12-01T19:50:20.550221+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Nepal minister pays tribute to pioneering mountain guide Lakpa Sherpa",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcE1qV3RTcTktbDFvM040cWJYckI2RElDN201OWxhUEwwdEswelJ5a3Q3eWl2M2lQZWJSNWJNaVd3MHFKN25LTU5vNHl4N00tbjM1dURtaVNpSldMMlRwMFlOU0JZcWlSZTMwRmFmRS14bmZMNzh1cXE5UEpnSFE3bnNSR0NORTNuNEFDYjVfLThtWE5lbkhKUFdmSEZzUDA?oc=5",
+     "source": "Everest Chronicle",
+     "published": "2026-12-01T19:41:42+00:00",
+     "summary": "Nepal minister pays tribute to pioneering mountain guide Lakpa Sherpa&nbsp;&nbsp;Everest Chronicle",
+     "image": ""
+    },
     {
      "title": "Call for legislation to curb online GBV in Nepal",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dlFtci1iVG9YcUE5M091Xy1MdnZUNmhrT1FDM3hsMlVIb2ZKOE40UUFDQ2FDZU1MdVRTcEpHcHFrM3ptMkdvbGF2cmtWSUFh?oc=5",
@@ -124,19 +132,11 @@
      "published": "2026-12-01T15:47:26+00:00",
      "summary": "Kathmandu. Finance Minister Dr. Swarnim Wagle has stated that Nepal's economy needs to be moved from traditional business to modern...",
      "image": ""
-    },
-    {
-     "title": "Today’s News in a Nutshell",
-     "url": "https://english.khabarhub.com/2026/01/577600/",
-     "source": "Khabarhub",
-     "published": "2026-12-01T15:45:28+00:00",
-     "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Court extends remand of ",
-     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-01T19:49:43.417876+00:00",
+   "fetched_at": "2026-12-01T19:50:20.550239+00:00",
    "stale": false,
    "items": [
     {
@@ -238,7 +238,7 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T19:49:43.417880+00:00",
+   "fetched_at": "2026-12-01T19:50:20.550243+00:00",
    "stale": false,
    "items": [
     {
@@ -340,7 +340,7 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-01T19:49:43.417883+00:00",
+   "fetched_at": "2026-12-01T19:50:20.550246+00:00",
    "stale": false,
    "items": [
     {
