@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T18:48:50.283596+00:00",
+ "generated_at": "2026-12-01T19:19:18.059404+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-01T18:48:50.283555+00:00",
+   "fetched_at": "2026-12-01T19:19:18.059359+00:00",
    "stale": false,
    "items": [
     {
@@ -62,14 +62,6 @@
      "image": ""
     },
     {
-     "title": "INTERVIEW: Nepal Seeks Japan’s Help in Building Flood Evacuation Towers",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKcVF5N19PcXFmbUphOFhzQ1ZDbEpxZllBSGZ6VHNyZU1LbElKM05mSWZqbVVwOTFoc1lGc3h4ZXhCYTNDNFJzTlFJczlCc1BRcFU4WFpWdWFqRnpMd0E?oc=5",
-     "source": "jiji press",
-     "published": "2026-12-01T16:55:35+00:00",
-     "summary": "INTERVIEW: Nepal Seeks Japan’s Help in Building Flood Evacuation Towers&nbsp;&nbsp;jiji press",
-     "image": ""
-    },
-    {
      "title": "Nepal's mountain agenda at COP31 falls short of formal adoption, but secures draft commitments: FM Khanal",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd0RUcTZpVlhKWk5jSzY3bmVmUkZESXQ3NFhjLWdSQVVNdm1kT281NEhwSFNqUjUxN1NPRWM3ZXo4VGFvbjdTdkdqWjhXdFV2bXJFQTZILUZBbjY3MU0xSWxKc2Q5X0xscVZKNXJYTXE0OVRfdkFLN1U4Q1JQUS10R1ljWUlUa240YWJHYTU0ZV92N180T0Mzam16SVR0R09xODFxU2dLNkpTcFhDM2paNkttUENIVmJvd2ZRSUhxSDBXZjdFdUJreFU3Y3F6VTljSTAxNDNCTkZydHBOMVZkc0RveUtMY3R1Z0xZ?oc=5",
      "source": "ANI News",
@@ -110,14 +102,6 @@
      "image": ""
     },
     {
-     "title": "Karnali Province to award gold medal winners with Rs 200,000",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU1IxUVFLdkt3ZFhKbzNtT2V3bUhzck1abGpGd2Nsd3pOVm1ZaUZGZElQNVpCS2VwRFFES1MwR2lNb0lOLVJpSmN4cjljNlVib1RHNDdQOUI0VUVmMDg5bDcyajVJSURJYWNtNE1vZFcxZ3EzenBZaXVoazRhWnowM1VWcjFtV0VLRnU2NElPT1pSZVpIMkIydHJ6V2V3b3VY?oc=5",
-     "source": "Nepalnews.com",
-     "published": "2026-12-01T16:03:48+00:00",
-     "summary": "Karnali Province to award gold medal winners with Rs 200,000&nbsp;&nbsp;Nepalnews.com",
-     "image": ""
-    },
-    {
      "title": "New Study Links Heatwaves to Increased Risk of Falls",
      "url": "http://english.ratopati.com/story/89118/researchers-suggest-paying-special-attention-to-the-safety-of-senior-citizens-during-heatwaves",
      "source": "Ratopati",
@@ -132,11 +116,27 @@
      "published": "2026-12-01T15:47:26+00:00",
      "summary": "Kathmandu. Finance Minister Dr. Swarnim Wagle has stated that Nepal's economy needs to be moved from traditional business to modern...",
      "image": ""
+    },
+    {
+     "title": "Today’s News in a Nutshell",
+     "url": "https://english.khabarhub.com/2026/01/577600/",
+     "source": "Khabarhub",
+     "published": "2026-12-01T15:45:28+00:00",
+     "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Court extends remand of ",
+     "image": ""
+    },
+    {
+     "title": "लगानीको वातावरण सुधार्न सरकारको पहल सकारात्मक : चन्द्र ढकाल",
+     "url": "https://nepalnews.com/2026/12/01/governments-initiative-to-improve-investment-climate-positive-chandra-dhakal/",
+     "source": "NepalNews",
+     "published": "2026-12-01T15:42:53+00:00",
+     "summary": "काठमाडौँ । नेपाल उद्योग वाणिज्य महासङ्घका निवर्तमान अध्यक्ष तथा आइएमई ग्रुपका अध्यक्ष चन्द्रप्रसाद ढकालले लगानीको वातावरण सुधारका लागि सरकारले अघि बढाएका पहल सकारात्मक रहेको बताएका",
+     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-01T18:48:50.283574+00:00",
+   "fetched_at": "2026-12-01T19:19:18.059378+00:00",
    "stale": false,
    "items": [
     {
@@ -238,9 +238,17 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-01T18:48:50.283578+00:00",
+   "fetched_at": "2026-12-01T19:19:18.059383+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Karnali Province to award gold medal winners with Rs 200,000",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU1IxUVFLdkt3ZFhKbzNtT2V3bUhzck1abGpGd2Nsd3pOVm1ZaUZGZElQNVpCS2VwRFFES1MwR2lNb0lOLVJpSmN4cjljNlVib1RHNDdQOUI0VUVmMDg5bDcyajVJSURJYWNtNE1vZFcxZ3EzenBZaXVoazRhWnowM1VWcjFtV0VLRnU2NElPT1pSZVpIMkIydHJ6V2V3b3VY?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-12-01T16:03:48+00:00",
+     "summary": "Karnali Province to award gold medal winners with Rs 200,000&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
     {
      "title": "Nepal to use India's credit line mainly for energy projects, grants for reconstruction: Foreign Minister Khanal",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSkhUSGVFVTh0Z2lzTEd2dy1fcU9HWFJkcDlIVFBBTFFEaUpJRFZhYUlpZV9zZ0FjXzJTZGQ0eElDUlpURV9SZHlFNnlQM05iQXFDSFdWMFRHZXU4RjNOd3pFY2s4akpWVWlzY2U5bmlPQUVzT1J5MWRSUlZVemU5dURMOVEtMm5lQjlVNldlcmV3OFVidjdjV1hhVkhKRkpBX3ZwNkh2dy1uMU80Wnd1cDZxdUROZ2xvSUVyeXBrSTVnQmhpamsyRE0tclVlT3FoUmRXbkxyNmJRd1pLM0RrbW02SlpXRE5Pby05YWhoZzZrZ0U?oc=5",
@@ -328,21 +336,21 @@
      "published": "2026-12-01T13:43:32+00:00",
      "summary": "Nepal’s prime minister visits India and seals rapprochement with Modi – Global South Institute&nbsp;&nbsp;Brasil 247",
      "image": ""
-    },
-    {
-     "title": "UML extends solidarity on FNJ’s struggle for press freedom",
-     "url": "https://peoplesreview.com.np/2026/12/01/uml-extends-solidarity-on-fnjs-struggle-for-press-freedom/",
-     "source": "Peoples Review",
-     "published": "2026-12-01T13:35:03+00:00",
-     "summary": "Kathmandu, December 1: The CPN-UML has expressed serious concern over what it described as attempts by the government to control press and freedom of expression. The party has also",
-     "image": ""
     }
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-01T18:48:50.283580+00:00",
+   "fetched_at": "2026-12-01T19:19:18.059385+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "बेतका सामग्री बनाएर परिवार पाल्दै आएका चौधरीलाई कच्चा पदार्थको चिन्ता",
+     "url": "https://www.ratopati.com/story/608965/chaudhary-who-supports-his-family-by-making-rattan-products-is-worried-about-raw-materials",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-01T19:15:00+00:00",
+     "summary": "कैलाली । कैलालीको धनगढी उपमहानगरपालिका–४ उत्तरबेहडीका बाधुराम चौधरीका लागि बेतका सामग्री निर्माण गर्ने काम केवल पेसा मात्र होइन, परिवारको जीविकोपार्जनको आधार पनि हो । विगत आठ वर्षद",
+     "image": "https://npcdn.ratopati.com/media/news/c851ptr9LW.jpg"
+    },
     {
      "title": "बेलायती अभिनेता सर माइकल केनको ९३ वर्षको उमेरमा निधन",
      "url": "https://www.ratopati.com/story/608964/british-actor-sir-michael-caine-dies-at-93",
@@ -462,14 +470,6 @@
      "published": "2026-12-01T17:13:47+00:00",
      "summary": "",
      "image": "https://nepalsamaya.com/uploads/posts/photo-13_e09b9e35-1796145215.jpg"
-    },
-    {
-     "title": "संरक्षणको अभावमा जीर्ण बन्दै दुल्लुको प्रसिद्ध पादुका मन्दिर [भिडियो]",
-     "url": "https://nepalsamaya.com/detail/148128",
-     "source": "Nepal Samaya (नेपाल समय)",
-     "published": "2026-12-01T17:12:29+00:00",
-     "summary": "",
-     "image": "https://nepalsamaya.com/uploads/posts/web-post_fc28a650-1796145125.png"
     }
    ]
   }
