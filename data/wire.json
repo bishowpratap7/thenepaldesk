@@ -1,10 +1,130 @@
 {
- "generated_at": "2026-12-02T04:30:04.958172+00:00",
+ "generated_at": "2026-12-02T05:00:31.672480+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-02T04:30:04.958138+00:00",
+   "fetched_at": "2026-12-02T05:00:31.672447+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Dahal says Sudurpaschim budget to be corrected within 10 days, NCP to quit government if UML refuses",
+     "url": "https://english.onlinekhabar.com/sudurpaschim-budget-to-be-corrected.html",
+     "source": "Online Khabar",
+     "published": "2026-12-02T04:54:49+00:00",
+     "summary": "Nepali Communist Party (NCP) convenor Pushpa Kamal Dahal has returned to Kathmandu after committing to hold talks with the UML to correct the flaws in the budget brought by the Sud",
+     "image": ""
+    },
+    {
+     "title": "Sashastra Prahari Investigates Unofficial Guard of Honor",
+     "url": "http://english.ratopati.com/story/89155/investigation-underway-into-the-incident-where-the-armed-forces-saluted-at-the-funeral-of-the-mother-of-the-rsvp-municipal-secretary",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:50:56+00:00",
+     "summary": "Kathmandu. An investigation has been launched by the Armed Police into the incident where a contingent of Armed Police gave...",
+     "image": ""
+    },
+    {
+     "title": "22 households receive landownership certificates in Chitwan’s Kalika",
+     "url": "https://english.khabarhub.com/2026/02/577722/",
+     "source": "Khabarhub",
+     "published": "2026-12-02T04:50:24+00:00",
+     "summary": "CHITWAN: Twenty-two households in Kalika Municipality-3 of Chitwan district have received landownership certificates, including seven Dalit families and 15 landless squatters. The ",
+     "image": ""
+    },
+    {
+     "title": "MP Narayan Bahadur Byak Discusses Parliamentary Role and Agricultural Policy",
+     "url": "http://english.ratopati.com/story/89154/i-work-to-make-laws-for-citizens-with-disabilities",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:48:06+00:00",
+     "summary": "Kathmandu. Narayan Bahadur Byak is a proportional member of parliament from the Nepali Communist Party (NCP). He became a member...",
+     "image": ""
+    },
+    {
+     "title": "Prime Minister Balen Shah's China Visit Preparation and BRI Discussion",
+     "url": "http://english.ratopati.com/story/89153/if-implemented-bri-could-become-a-game-changer-project-for-nepal",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:47:20+00:00",
+     "summary": "Prime Minister Balen Shah's China visit preparation has started the discussion of BRI. In recent years, no matter which government...",
+     "image": ""
+    },
+    {
+     "title": "22 households provided landownership certificates in Kalika",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWotMUpsM3NKbXYwbERLVEw1QW1ENWo4T2JXWG4xY1VGNVNIVTRBcVRDaE9WUE5JbDc4OEdtOW1xX0VtMkJkUVpMcjJreTlMZS1PekdXQlBrMG1OZkpQcGV2cDRHb2xBbzMyZi1zaWc4Vi1obDdla1JNTWE5TDF3NkpjUC10RFROLU5fU01jZnBZZklON1VzLXFyeWpWTmM2?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-12-02T04:44:44+00:00",
+     "summary": "22 households provided landownership certificates in Kalika&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
+    {
+     "title": "Artist Ragini Upadhyay passes away",
+     "url": "https://english.onlinekhabar.com/artist-ragini-upadhyay-passes-away.html",
+     "source": "Online Khabar",
+     "published": "2026-12-02T04:42:22+00:00",
+     "summary": "Kathmandu, December 2 Ragini Upadhyay (Grela), former chancellor of the Nepal Academy of Fine Arts, has passed away at the age of 67. She had been suffering from cancer for a long ",
+     "image": ""
+    },
+    {
+     "title": "Old stockbrokers retain 75% of Nepal’s share market as new firms struggle to gain ground",
+     "url": "https://english.onlinekhabar.com/old-stockbrokers-retain-nepse-earning.html",
+     "source": "Online Khabar",
+     "published": "2026-12-02T04:40:33+00:00",
+     "summary": "Kathmandu, December 2 Despite expanding the number of stockbrokers to encourage competition, Nepal’s securities market remains dominated by established firms, which accounted for n",
+     "image": ""
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang Faces US Congress Over National Security Concerns",
+     "url": "http://english.ratopati.com/story/89152/nvidia-chief-accused-of-turning-a-blind-eye-to-national-security",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:39:28+00:00",
+     "summary": "Republican leaders in the US Congress have accused Nvidia CEO Jensen Huang of deliberately ignoring national security. Huang, who denied...",
+     "image": ""
+    },
+    {
+     "title": "Encroaching structures on TU land to be removed in phases",
+     "url": "https://english.onlinekhabar.com/encroaching-structures-on-tu.html",
+     "source": "Online Khabar",
+     "published": "2026-12-02T04:38:11+00:00",
+     "summary": "Kathmandu, December 2 Structures built by encroaching on Tribhuvan University (TU) land will be removed in phases. TU officials and Ishwar Raj Paudel, chief of the District Adminis",
+     "image": ""
+    },
+    {
+     "title": "प्रधानमन्त्रीको चासोपछि उद्योगमन्त्रीले गरे उदयपुर सिमेन्ट उद्योगको निरीक्षण",
+     "url": "https://nepalnews.com/2026/12/02/following-the-prime-ministers-concern-the-industry-minister-inspected-the-udayapur-cement-industry/",
+     "source": "NepalNews",
+     "published": "2026-12-02T04:36:05+00:00",
+     "summary": "उदयपुर। उद्योग, वाणिज्य तथा आपूर्ति मन्त्री दीपककुमार साहले उदयपुर सिमेन्ट उद्योग जसरी पनि सञ्चालनमा ल्याउने बताएका छन्। उद्योगको मंगलबार निरीक्षणपछि उनले उक्त कुरा बताएका हुन्। उद",
+     "image": ""
+    },
+    {
+     "title": "International Day for the Abolition of Slavery Observed Worldwide",
+     "url": "http://english.ratopati.com/story/89151/a-century-of-international-commitment-to-abolish-slavery-50-million-people-still-exploited",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:34:55+00:00",
+     "summary": "Kathmandu. Today, December 2, the International Day for the Abolition of Slavery is being observed in various countries around the...",
+     "image": ""
+    },
+    {
+     "title": "नेपाल-युरोप आर्थिक सहकार्य विस्तारमा जोड",
+     "url": "https://nepalnews.com/2026/12/02/emphasis-on-expanding-nepal-europe-economic-cooperation/",
+     "source": "NepalNews",
+     "published": "2026-12-02T04:33:19+00:00",
+     "summary": "काठमाडौँ। नेपाल र युरोपबीच व्यापार, लगानी, पर्यटन, प्रविधि तथा व्यावसायिक सहकार्य विस्तार गर्ने उद्देश्यले लक्जेम्बर्गमा आयोजित दुईदिने ‘नेपाल-युरोप प्रविधि, व्यापार तथा लगानीसम्बन",
+     "image": ""
+    },
+    {
+     "title": "Shaping Nepal's Sporting Future",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JUXdxZXFOTWduYUhUWWhtb2tKQ0dqdF9HNVZRZVU3YWRtcGRhUURvakszNjVxdlNLSDB1ejlyRE9fSGZ2cUt4NENHTG1lNmdm?oc=5",
+     "source": "The Rising Nepal",
+     "published": "2026-12-02T04:31:08+00:00",
+     "summary": "Shaping Nepal's Sporting Future&nbsp;&nbsp;The Rising Nepal",
+     "image": ""
+    },
+    {
+     "title": "Emphasis laid on expansion of Nepal-Europe economic cooperation",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUlTR0c4LU1jdmVGd05zNHh1cENFNlQtNzA5aWlneExzXzV4ajBZN0RXUW5Oa2tfb2Q3NG5xenBRcmlkSG1pZXJwWWlsV1lxd3RHWWxjeGdrbUprcUxmcWVuLTJybWNWVjkzRkNzcFROdlJkdl9EQXN3R2FLOW1qbm54TV9EVnc2ay1WTUNQQzlPTVhHT21xdEZBdXpZZ0FUUW5UQUhsOEk?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-12-02T04:29:44+00:00",
+     "summary": "Emphasis laid on expansion of Nepal-Europe economic cooperation&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
     {
      "title": "15 held for attempting to overcharge passengers at Kathmandu and Pokhara airports",
      "url": "https://english.onlinekhabar.com/held-overcharge-passenger-airports.html",
@@ -12,133 +132,37 @@
      "published": "2026-12-02T04:25:50+00:00",
      "summary": "Kathmandu, December 2 Fifteen people have been detained at Tribhuvan International Airport and Pokhara International Airport for allegedly demanding fares higher than the governmen",
      "image": ""
-    },
-    {
-     "title": "Industry Minister Deepak Kumar Shah Vows to Operate Udaipur Cement Industry",
-     "url": "http://english.ratopati.com/story/89150/the-prime-minister-has-special-interest-in-the-operation-of-udaipur-cement",
-     "source": "Ratopati",
-     "published": "2026-12-02T04:20:25+00:00",
-     "summary": "Udaypur. Minister of Industry, Commerce and Supplies Deepak Kumar Shah has said that the Udaipur Cement Industry will be brought...",
-     "image": ""
-    },
-    {
-     "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
-     "url": "https://english.onlinekhabar.com/warren-buffett-investment-patience.html",
-     "source": "Online Khabar",
-     "published": "2026-12-02T04:16:17+00:00",
-     "summary": "Warren Buffett, the legendary investor and chairman of the conglomerate Berkshire Hathaway, has died at the age of 96. One of the most consequential figures of modern capitalism, B",
-     "image": ""
-    },
-    {
-     "title": "Scientists confirm global warming is accelerating faster than before: Study",
-     "url": "https://english.khabarhub.com/2026/02/577715/",
-     "source": "Khabarhub",
-     "published": "2026-12-02T04:16:01+00:00",
-     "summary": "WASHINGTON DC: A new study revealed that the warming rate has surged to approximately 0.35°C per decade, nearly double the average pace observed from 1970 to 2015. After removing n",
-     "image": ""
-    },
-    {
-     "title": "Two Dead in Motorcycle Accident on Janakpur-Jaleshwor Road",
-     "url": "http://english.ratopati.com/story/89149/two-youths-die-in-motorcycle-accident-in-janakpur",
-     "source": "Ratopati",
-     "published": "2026-12-02T04:15:57+00:00",
-     "summary": "Janakpurdham. Two people have died in a motorcycle accident on the Janakpur-Jaleshwor road in Bindhi, Janakpurdham Sub-Metropolitan City-23, Dhanusha. On...",
-     "image": ""
-    },
-    {
-     "title": "राजदूतहरूको शङ्कास्पद भूमिका",
-     "url": "https://nepalnews.com/2026/12/02/%e0%a4%b0%e0%a4%be%e0%a4%9c%e0%a4%a6%e0%a5%82%e0%a4%a4%e0%a4%b9%e0%a4%b0%e0%a5%82%e0%a4%95%e0%a5%8b-%e0%a4%b6%e0%a4%99%e0%a5%8d%e0%a4%95%e0%a4%be%e0%a4%b8%e0%a5%8d%e0%a4%aa%e0%a4%a6-%e0%a4%ad%e0%a5%82/",
-     "source": "NepalNews",
-     "published": "2026-12-02T04:15:10+00:00",
-     "summary": "मलेसियामा रोजगारीका लागि जाने नेपाली श्रमिकबाट उठाइएको बायोमेडिकल शुल्कको विवाद अब नेपालका व्यवसायी र सरकारी अधिकारीको जिम्मेवारीमा मात्र सीमित छैन। नेपाल प्रहरीको केन्द्रीय अनुसन्",
-     "image": ""
-    },
-    {
-     "title": "India's Parliament Expansion Sparks Debate on Electoral Boundaries and Political Power",
-     "url": "http://english.ratopati.com/story/89148/preparations-to-enlarge-the-size-of-parliament-in-india-who-benefits-who-loses",
-     "source": "Ratopati",
-     "published": "2026-12-02T04:11:11+00:00",
-     "summary": "New Delhi. Following India's decision to increase the size of its parliament, a debate has intensified over how electoral constituencies...",
-     "image": ""
-    },
-    {
-     "title": "Nepal School Employees Council Welcomes Social Security Fund Decision, Demands Inclusion of School Staff",
-     "url": "http://english.ratopati.com/story/89147/council-demands-inclusion-of-school-employees-in-social-security-fund",
-     "source": "Ratopati",
-     "published": "2026-12-02T04:09:58+00:00",
-     "summary": "Kathmandu. The Nepal School Employees Council National Committee has welcomed the government's decision to include contract employees working in government...",
-     "image": ""
-    },
-    {
-     "title": "PM Balen has special interest in resuming Udaypur Cement Industry’s operations: Minister Sah",
-     "url": "https://english.khabarhub.com/2026/02/577712/",
-     "source": "Khabarhub",
-     "published": "2026-12-02T04:08:54+00:00",
-     "summary": "UDAYPUR: Minister for Industry, Commerce and Supplies Deepak Kumar Sah has said the government will take all necessary measures to resume operations at Udaypur Cement Industry. Spe",
-     "image": ""
-    },
-    {
-     "title": "रंगशाला दर्शकले भरियो, प्रवेशद्वारमा अनियन्त्रित भीड",
-     "url": "https://nepalnews.com/2026/12/02/%e0%a4%b0%e0%a4%82%e0%a4%97%e0%a4%b6%e0%a4%be%e0%a4%b2%e0%a4%be-%e0%a4%a6%e0%a4%b0%e0%a5%8d%e0%a4%b6%e0%a4%95%e0%a4%b2%e0%a5%87-%e0%a4%ad%e0%a4%b0%e0%a4%bf%e0%a4%af%e0%a5%8b-%e0%a4%aa%e0%a5%8d/",
-     "source": "NepalNews",
-     "published": "2026-12-02T04:02:42+00:00",
-     "summary": "सुर्खेत । दशौँ राष्ट्रिय खेलकुद प्रतियोगिताको उद्घाटन समारोहका दिन कर्णाली रंगशाला दर्शकले भरिएको छ। बुधबार १० हजार दर्शक क्षमताको रंगशालाको भिआइपी प्यारापिटबाहेक अन्य सबै प्यारापि",
-     "image": ""
-    },
-    {
-     "title": "Three Arrested in Jhapa for Online Fraud",
-     "url": "http://english.ratopati.com/story/89146/three-arrested-for-defrauding-nepali-students-living-in-australia",
-     "source": "Ratopati",
-     "published": "2026-12-02T04:01:20+00:00",
-     "summary": "Jhapa. Police have arrested three people in Birtamod, Jhapa on charges of running a fraud racket by creating fake accounts...",
-     "image": ""
-    },
-    {
-     "title": "10th National Games Begin in Surkhet, Prime Minister Balen Shah Attends Opening",
-     "url": "http://english.ratopati.com/story/89145/10th-national-games-police-lathicharge-crowd-watching-opening-ceremony",
-     "source": "Ratopati",
-     "published": "2026-12-02T03:50:51+00:00",
-     "summary": "Surkhet. The 10th National Games competition is starting today in Surkhet, Karnali Province. As Prime Minister Balen Shah is present...",
-     "image": ""
-    },
-    {
-     "title": "KMC provides Rs 1 million for education of children born to HIV-positive parents",
-     "url": "https://english.khabarhub.com/2026/02/577709/",
-     "source": "Khabarhub",
-     "published": "2026-12-02T03:44:59+00:00",
-     "summary": "KATHMANDU: Kathmandu Metropolitan City (KMC) has provided Rs one million in financial assistance to support the education and accommodation of children born to HIV-positive parents",
-     "image": ""
-    },
-    {
-     "title": "पुष्पलाल राजमार्गको काम अलपत्र पार्ने दुई कम्पनीलाई ७२ करोड तिर्न ३५ दिने अल्टिमेटम",
-     "url": "https://nepalnews.com/2026/12/02/%e0%a4%aa%e0%a5%81%e0%a4%b7%e0%a5%8d%e0%a4%aa%e0%a4%b2%e0%a4%be%e0%a4%b2-%e0%a4%b0%e0%a4%be%e0%a4%9c%e0%a4%ae%e0%a4%be%e0%a4%b0%e0%a5%8d%e0%a4%97%e0%a4%95%e0%a5%8b-%e0%a4%95%e0%a4%be%e0%a4%ae/",
-     "source": "NepalNews",
-     "published": "2026-12-02T03:44:12+00:00",
-     "summary": "काठमाडौं। पुष्पलाल (मध्यपहाडी) राजमार्ग योजना कार्यालय पाँचथरले सडक निर्माणको काम अलपत्र पार्ने दुई निर्माण कम्पनीलाई ७२ करोड ५४ लाख रुपैयाँभन्दा बढी रकम सरकारी खातामा दाखिला गर्न ",
-     "image": ""
-    },
-    {
-     "title": "Six Recommended for First Class Gazetted Promotion in Civil Service",
-     "url": "http://english.ratopati.com/story/89144/recommendation-for-promotion-of-6-people-to-the-rank-of-gazetted-first-class-joint-secretary",
-     "source": "Ratopati",
-     "published": "2026-12-02T03:42:51+00:00",
-     "summary": "Kathmandu. The Secretariat of the Promotion Committee (Ministry of Land Management, Cooperatives, and Poverty Alleviation) has recommended 6 individuals for...",
-     "image": ""
-    },
-    {
-     "title": "Film Development Board Announces Scholarships for Film Studies",
-     "url": "http://english.ratopati.com/story/89143/the-board-will-provide-scholarships-to-students-and-researchers-studying-film",
-     "source": "Ratopati",
-     "published": "2026-12-02T03:40:17+00:00",
-     "summary": "Kathmandu. The Film Development Board has called for applications for scholarships for film-related studies, research, and scholarship. Issuing a notice,...",
-     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-02T04:30:04.958155+00:00",
+   "fetched_at": "2026-12-02T05:00:31.672463+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Emphasis laid on expansion of Nepal-Europe economic cooperation",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUlTR0c4LU1jdmVGd05zNHh1cENFNlQtNzA5aWlneExzXzV4ajBZN0RXUW5Oa2tfb2Q3NG5xenBRcmlkSG1pZXJwWWlsV1lxd3RHWWxjeGdrbUprcUxmcWVuLTJybWNWVjkzRkNzcFROdlJkdl9EQXN3R2FLOW1qbm54TV9EVnc2ay1WTUNQQzlPTVhHT21xdEZBdXpZZ0FUUW5UQUhsOEk?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-12-02T04:29:44+00:00",
+     "summary": "Emphasis laid on expansion of Nepal-Europe economic cooperation&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
+    {
+     "title": "‘दलित’ सूचीबाट ४० नेवाः थर हटाउन माग गर्दै न्युयोर्कस्थित नेपाली महावाणिज्यदूतमा ज्ञापन",
+     "url": "https://www.khasokhas.com/238093",
+     "source": "Khasokhas",
+     "published": "2026-12-02T03:55:25+00:00",
+     "summary": "वर्ल्ड नेवाः अर्गनाइजेसनले नेपाल सरकारले ‘दलित’ समुदायको वर्गीकरण सूचीमा समावेश गरेका ४० नेवाः थर हटाउन माग गरेको छ। संस्थाले नेपाल राजपत्रमा प्रकाशित सूचना सच्याउन माग गर्दै न्युय",
+     "image": ""
+    },
+    {
+     "title": "अदालती पुर्जीबिना आप्रवासीको घरमा प्रवेश गर्ने अमेरिकी नीतिको विरुद्धमा अधिकारकर्मीहरू अदालतमा",
+     "url": "https://www.khasokhas.com/238091",
+     "source": "Khasokhas",
+     "published": "2026-12-02T03:22:07+00:00",
+     "summary": "आपराधिक वा न्यायिक पक्राउ पुर्जी बिना नै आप्रवासीहरूको घरमा प्रवेश गर्न पाउने अमेरिकी आइसको नीतिमाथि रोक लगाउन आप्रवासी अधिकारकर्मीहरूले मंगलबार बोस्टनस्थित एक संघीय न्यायाधीशसमक्ष",
+     "image": ""
+    },
     {
      "title": "अदालत परिसरभित्र अध्यागमन पक्राउ रोक्ने नियमविरुद्ध ट्रम्प प्रशासनको निवेदन ओहायोका न्यायाधीशद्वारा खारेज",
      "url": "https://www.khasokhas.com/238089",
@@ -180,19 +204,19 @@
      "image": ""
     },
     {
-     "title": "साउथ क्यालिफोर्नियामा भीषण आँधी र बाढीको उच्च जोखिम, अत्यावश्यक बाहेक यात्रा नगर्न आग्रह",
-     "url": "https://www.khasokhas.com/238054",
-     "source": "Khasokhas",
-     "published": "2026-12-01T14:04:18+00:00",
-     "summary": "अमेरिकाको नेसनल वेदर सर्भिसले साउथ क्यालिफोर्नियामा खतरनाक र व्यापक बाढीको उच्च जोखिम रहेको चेतावनी दिँदै सम्भव भएसम्म आज यात्रा नगर्न सर्वसाधारणलाई आग्रह गरेको छ। नेसनल वेदर सर्भि",
-     "image": ""
-    },
-    {
      "title": "Non-resident Nepalis to get the same investment and property rights as Nepali citizens",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkc3a1VOZ1JtRDBNVjNaVEh0NVJLSE1CM0QycHotcXB6U2RlUjNfTGdlbFZPNi1nd0tXRDFDQjJXaFVaeEhjbEtGckZKNDhCMDIzVURKV2M1R05oYjNQeHFGVk1DYnlUeXNuV1NETVVoQ2xPc2FDRXRqaUtFdlVwdXJzbG1HUHVwWnZRZ2o4dkNJQ096WEJzV0tpblFmbW8zck9HNkc3dHhrRTV0ckFEYVFPdlNoZW0tWUt3RWFBc2U5NnR4OUxoOVduV3k?oc=5",
      "source": "The Kathmandu Post",
      "published": "2026-12-01T13:14:51+00:00",
      "summary": "Non-resident Nepalis to get the same investment and property rights as Nepali citizens&nbsp;&nbsp;The Kathmandu Post",
+     "image": ""
+    },
+    {
+     "title": "Non-resident Nepalis to be allowed to invest and conduct business in Nepal on par with Nepali citizens",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc0luWUVOanc1aTk1dXI1X1Q5Y0djN3h2M2JvSE1FY01TZm0tSEhSc0UyRHpKTVNYSnJSY01IN3pXbHgxdGRZS3lJQ1g0ZndIN2I4X0ROUEt5V2FrYUdXbFpUZXZ2cGdyb193VVJNX2U0OHo3cktaN01McXBZMDZDVGY4c3BRUHhNUlJXSnVMel9LcDlhbU1nUHhZcW1RSVdxc1VSWUo3MWdmMWRTT0xxSktVdnI1UlRUSU10MTJ4bmlzQ0xNZGtvNnVaU3hPM1hlSWo4cE5MWXJONVFnV0E?oc=5",
+     "source": "Ekantipur",
+     "published": "2026-12-01T13:00:14+00:00",
+     "summary": "Non-resident Nepalis to be allowed to invest and conduct business in Nepal on par with Nepali citizens&nbsp;&nbsp;Ekantipur",
      "image": ""
     },
     {
@@ -210,37 +234,45 @@
      "published": "2026-12-01T03:15:24+00:00",
      "summary": "EU envoy: Nepal-Europe trade and investment far below potential&nbsp;&nbsp;OnlineKhabar English News",
      "image": ""
-    },
-    {
-     "title": "Non-Resident Nepali Citizens Can Now Invest and Own Property in Nepal",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUI5OXBIem5RUzVmWkhzSEZ3c3Rka2RFVFdwQ1FPbGtlN0F2MWkyc1RaSUxZSWdjcnVPcFZuMVFJdWRZTVFOMVhBV3lCVEctWEhxRUpxRVdVeHVCdHRqT0hqLXlNdjJVRHVLRV9sRlNxTzZsQzdsTjBCbUR3eU0xcWVKVG1BQ29qbjN4NUlPY3RJZk9OdXRFZzZFRFB6R2d6V09XSGpMbVUxQjFsX1d6dWJNSmZDRnJfbkdRMEllT1JDWjg?oc=5",
-     "source": "Ratopati",
-     "published": "2026-11-30T14:50:46+00:00",
-     "summary": "Non-Resident Nepali Citizens Can Now Invest and Own Property in Nepal&nbsp;&nbsp;Ratopati",
-     "image": ""
-    },
-    {
-     "title": "NC Leader NP Saud Assures Representation for Nepali Diaspora in Central Working Committee",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTkZkUHQxWWI5azV5Y3UwLWJ1RGh0TWl1VGNqaXF4NjZJQnZFR0UtNzZWU2hTc1o0MDJSMHpKY2xIcEdORTB2QjloQUduQUJnZFY5ci1HZHN0djR4cGU0YUNEWU9sODdRSHlPZVltZzdCU0tLWW56MHJIQTdNaDNNcE5ydTUtUlk0eXBRQkhSYmlJemxFbWtOcHJEcUlyaWs1cXoxc0dXWDhxSklScnRNZERnb0syWVRvd3lfR0VVZXhPTTFTQkc3cUM3alVUMUFNemhRQmpsakZZVmJEU282Zw?oc=5",
-     "source": "Ratopati",
-     "published": "2026-11-29T09:16:36+00:00",
-     "summary": "NC Leader NP Saud Assures Representation for Nepali Diaspora in Central Working Committee&nbsp;&nbsp;Ratopati",
-     "image": ""
-    },
-    {
-     "title": "Why Nepal's pre-departure training for migrant workers needs an overhaul",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRWVjc0gxY1BRblRSSHdIUVJNYnE4dVBfRFRpbFRLb1ZxeVNsbXZrQm83QjJqSHZ5Zkg0NHFtX3k5Xzh4cWV2aFVMOV9jM0x0ZFQ5aEpMZDVRSnc3dFVvRWc5ejdGWkFxYk9pTlNrSmg1QTVyMEkxVWJvelZjdmg4ZkJvN090VW16ZDVlNnJQdk9OQXNTUEdyNENyMGo1ZGNBa2k0YVp1VkEtQjk4UVE?oc=5",
-     "source": "The Himalayan Times",
-     "published": "2026-11-29T08:17:37+00:00",
-     "summary": "Why Nepal's pre-departure training for migrant workers needs an overhaul&nbsp;&nbsp;The Himalayan Times",
-     "image": ""
     }
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T04:30:04.958159+00:00",
+   "fetched_at": "2026-12-02T05:00:31.672467+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Industry Minister Deepak Kumar Shah Vows to Operate Udaipur Cement Industry",
+     "url": "http://english.ratopati.com/story/89150/the-prime-minister-has-special-interest-in-the-operation-of-udaipur-cement",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:20:25+00:00",
+     "summary": "Udaypur. Minister of Industry, Commerce and Supplies Deepak Kumar Shah has said that the Udaipur Cement Industry will be brought...",
+     "image": ""
+    },
+    {
+     "title": "Nepal School Employees Council Welcomes Social Security Fund Decision, Demands Inclusion of School Staff",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRGtULWZnMVVpc05qLXJDVWVoVTlpRGh0OUpiUmhna1ZiRlotT3UydE5hWlowZDhMUVpXNTZnYmZqbWZDX2hmZS1IWXpqV0poOGY0dEFlbHhhdGROSHVlQVV1TVVFd2RWNzZ6TmxudFo5VW84d3BFaXAwY1Q3MTNUbVZDNTVVN3NSM1hYVXptcEd0ZEJiZFhMU1hORHlKMFFTSEdPQnEtMzZHZ3AycF9F?oc=5",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:12:01+00:00",
+     "summary": "Nepal School Employees Council Welcomes Social Security Fund Decision, Demands Inclusion of School Staff&nbsp;&nbsp;Ratopati",
+     "image": ""
+    },
+    {
+     "title": "India's Parliament Expansion Sparks Debate on Electoral Boundaries and Political Power",
+     "url": "http://english.ratopati.com/story/89148/preparations-to-enlarge-the-size-of-parliament-in-india-who-benefits-who-loses",
+     "source": "Ratopati",
+     "published": "2026-12-02T04:11:11+00:00",
+     "summary": "New Delhi. Following India's decision to increase the size of its parliament, a debate has intensified over how electoral constituencies...",
+     "image": ""
+    },
+    {
+     "title": "PM Balen has special interest in resuming Udaypur Cement Industry’s operations: Minister Sah",
+     "url": "https://english.khabarhub.com/2026/02/577712/",
+     "source": "Khabarhub",
+     "published": "2026-12-02T04:08:54+00:00",
+     "summary": "UDAYPUR: Minister for Industry, Commerce and Supplies Deepak Kumar Sah has said the government will take all necessary measures to resume operations at Udaypur Cement Industry. Spe",
+     "image": ""
+    },
     {
      "title": "National Games Return Amid Challenges",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UMTgtako2djJiMEhPRjhCWDktczFoVWRUUHJHMGtwczYtNUFxSVVtNXJRRmN6YlJKcjZLS0xVWl8wYXd0SnNIVWtBWV8xZkRm?oc=5",
@@ -255,6 +287,14 @@
      "source": "The Rising Nepal",
      "published": "2026-12-02T03:52:18+00:00",
      "summary": "Hetauda-Dhalkebar 400 kV line completed&nbsp;&nbsp;The Rising Nepal",
+     "image": ""
+    },
+    {
+     "title": "10th National Games Begin in Surkhet, Prime Minister Balen Shah Attends Opening",
+     "url": "http://english.ratopati.com/story/89145/10th-national-games-police-lathicharge-crowd-watching-opening-ceremony",
+     "source": "Ratopati",
+     "published": "2026-12-02T03:50:51+00:00",
+     "summary": "Surkhet. The 10th National Games competition is starting today in Surkhet, Karnali Province. As Prime Minister Balen Shah is present...",
      "image": ""
     },
     {
@@ -296,180 +336,140 @@
      "published": "2026-12-02T03:20:00+00:00",
      "summary": "New Delhi, Dec 2: Former Bangladeshi Prime Minister Sheikh Hasina has said she will return to her home country on December 16, regardless of the risks involved. Hasina, who is livi",
      "image": ""
-    },
-    {
-     "title": "Orange farmers repair road in Myagdi",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xR2h0djZVRW13UF9YTjd1d2VJY2hNMVhtczhFYThNZTBGYmRiTWFDV0hteGxTX1JGYU1GU0hyU0hsNzE4VnV1bGFJWHNYYXh6WVdmQmRR?oc=5",
-     "source": "The Rising Nepal",
-     "published": "2026-12-02T03:17:15+00:00",
-     "summary": "Orange farmers repair road in Myagdi&nbsp;&nbsp;The Rising Nepal",
-     "image": ""
-    },
-    {
-     "title": "Home Minister Sudan Gurung deflects questions on Sapkota case, police conduct and journalists",
-     "url": "https://english.onlinekhabar.com/home-minister-deflects-questions.html",
-     "source": "Online Khabar",
-     "published": "2026-12-02T03:15:00+00:00",
-     "summary": "Kathmandu, December 2 Home Minister Sudan Gurung faced more than three hours of questioning from lawmakers at the House State Affairs and Good Governance Committee on Tuesday, with",
-     "image": ""
-    },
-    {
-     "title": "Prime Minister Balen Shah to Address 10th National Games Opening Ceremony",
-     "url": "http://english.ratopati.com/story/89133/hundreds-of-people-lined-up-the-stadium-is-full-photos",
-     "source": "Ratopati",
-     "published": "2026-12-02T02:47:58+00:00",
-     "summary": "Surkhet. Hundreds of people are entering the stadium in line to participate in the opening ceremony of the 10th National...",
-     "image": ""
-    },
-    {
-     "title": "Good Governance Key To Development",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sNWp1M1QzaUlsd2hFc2RXMXpVaDRydDJQV2xibzlJYzRKd1NnTXFhRTR2WVpaamFocmNtRVp6VWhMenJfTGxHQ19QcTRiRG9P?oc=5",
-     "source": "The Rising Nepal",
-     "published": "2026-12-02T02:10:53+00:00",
-     "summary": "Good Governance Key To Development&nbsp;&nbsp;The Rising Nepal",
-     "image": ""
-    },
-    {
-     "title": "Prime Minister Balen Shah to Inaugurate 10th National Games",
-     "url": "http://english.ratopati.com/story/89128/people-have-been-queuing-since-morning-to-participate-in-the-opening-ceremony-of-the-10th-national-games",
-     "source": "Ratopati",
-     "published": "2026-12-02T02:00:52+00:00",
-     "summary": "Surkhet. General public have been lining up since morning for the opening ceremony of the 10th National Games. Prime Minister...",
-     "image": ""
     }
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-02T04:30:04.958162+00:00",
+   "fetched_at": "2026-12-02T05:00:31.672470+00:00",
    "stale": false,
    "items": [
     {
-     "title": "भिरबाट खसेर बेपत्ता बालकको ड्रोनबाट खोजी",
-     "url": "https://gorkhapatraonline.com/news/231233",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-12-02T04:25:41+00:00",
-     "summary": "अमरराज नहर्कीतनहुँ, मङ्सिर १६ गते । तनहुँको आँबुखैरेनी गाउँपालिका–४, डम्पिङ क्षेत्रमा भिरबाट खसेर बेपत्ता भएका १५ वर्षीय बालकको खोजी कार्य जारी रहेको छ । सम्भावित स्थानमा प्रहरीले.",
-     "image": "https://gorkhapatraonline.com/storage/media/394452/conversions/WhatsApp-Image-2026-12-01-at-2.55.22-PM-original.jpg"
+     "title": "उदयपुर सिमेन्ट सञ्चालनमा प्रधानमन्त्रीको चासो छ : उद्योगमन्त्री",
+     "url": "https://khabarhub.com/2026/02/1053709/",
+     "source": "Khabarhub (नेपाली)",
+     "published": "2026-12-02T04:57:13+00:00",
+     "summary": "उदयपुर– उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपककुमार साहले उदयपुर सिमेन्ट उद्योग जसरी पनि सञ्चालनमा ल्याउने बताएका छन् । उद्योगको मङ्गलबार निरीक्षणपछि उनले उद्योग सञ्चालनमा प्रधानम",
+     "image": ""
     },
     {
-     "title": "विदेशी रेफ्रीको भरमा प्रथम राष्ट्रिय खेलकुद",
-     "url": "https://gorkhapatraonline.com/news/231232",
+     "title": "भारतमा संसद् विस्तार र महिलालाई ३३ प्रतिशत सिट आरक्षण गर्ने विधेयक पारित",
+     "url": "https://gorkhapatraonline.com/news/231243",
      "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-12-02T04:25:35+00:00",
-     "summary": "विसं. २०३४ मा शरदचन्द्र शाह राष्ट्रिय खेलकुद परिषद्को सदस्यसचिव नियुक्त हुँदा नेपालमा बृहत् राष्ट्रिय खेलकुद प्रतियोगिताको परिकल्पना भएको पनि थिएन । यद्यपि फुटबल, भलिबल, टेबल टेनिस",
-     "image": "https://gorkhapatraonline.com/storage/media/394451/conversions/IMG_20261201_113105~2-original.jpg"
+     "published": "2026-12-02T04:56:34+00:00",
+     "summary": "नयाँदिल्ली, मङ्सिर १६ गते । भारतको संसद्को तल्लो सदनले संसद्को आकार विस्तार गर्ने र महिलाका लागि ३३ प्रतिशत सिट आरक्षण गर्ने विधेयक मङ्गलबार पारित गरेको छ । दशकौँयताको ठूलो निर्वाच",
+     "image": "https://gorkhapatraonline.com/storage/media/394465/conversions/INDIA-original.jpg"
     },
     {
-     "title": "धनुषामा पानी भरिएको बाल्टिनमा डुबेर १८ महिने बालकको मृत्यु",
-     "url": "https://www.ratopati.com/story/609007/18-month-old-boy-dies-after-drowning-in-a-bucket-filled-with-water-in-dhanusha",
+     "title": "दसौँ राष्ट्रिय खेलकुदको प्रत्यक्ष प्रसारण",
+     "url": "https://gorkhapatraonline.com/news/231242",
+     "source": "Gorkhapatra (गोरखापत्र)",
+     "published": "2026-12-02T04:52:39+00:00",
+     "summary": "काठमाडौँ, मङ्सिर १६ गते । दसौँ राष्ट्रिय खेलकुद प्रतियोगिताका खेलहरू दर्शकले घरमै बसेर प्रत्यक्ष हेर्न पाउने भएका छन् । प्रतियोगिताको प्रचारप्रसार र खेलको पहुँच विस्तार गर्न आयोजकल",
+     "image": "https://gorkhapatraonline.com/storage/media/394466/conversions/1000184383-original.jpg"
+    },
+    {
+     "title": "भूमिहीनको समस्या समाधान गरिने प्रतिबद्धता",
+     "url": "https://gorkhapatraonline.com/news/231241",
+     "source": "Gorkhapatra (गोरखापत्र)",
+     "published": "2026-12-02T04:51:50+00:00",
+     "summary": "अविनाश चौधरीधनगढी, मङ्सिर १६ गते । पूर्वसूचना र योजनाबिना कैलालीको विपत् प्रभावित गाउँमा पुग्नुभएका राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेले स्थानीय पीडितलाई द",
+     "image": "https://gorkhapatraonline.com/storage/media/394464/conversions/223-original.jpg"
+    },
+    {
+     "title": "कानुनी रूपमा दासप्रथा अन्त्य भए पनि गरिबी र विभेदका कारण आधुनिक दासत्व कायमै",
+     "url": "https://dcnepal.com/2026/12/819845/",
+     "source": "DC Nepal (डीसी नेपाल)",
+     "published": "2026-12-02T04:51:48+00:00",
+     "summary": "काठमाडौं। नेपालमा कमैया, कमलरी, हलिया तथा हरुवाचरुवा प्रथा कानुनी रूपमा अन्त्य भए पनि गरिबी, जातीय विभेद, आर्थिक अभाव, सामाजिक बहिष्करण र कमजोर कानुनी कार्यान्वयनका कारण आधुनिक दास",
+     "image": ""
+    },
+    {
+     "title": "रास्वपा नगर सचिवकी आमाको अन्त्येष्टिमा सशस्त्रले सलामी दिएको घटनामा छानबिन हुँदै",
+     "url": "https://www.ratopati.com/story/609013/investigation-underway-into-the-incident-where-the-armed-forces-saluted-at-the-funeral-of-the-mother-of-the-rsvp-municipal-secretary",
      "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T04:24:35+00:00",
-     "summary": "जनकपुरधाम । धनुषामा पानी भरिएको प्लास्टिकको बाल्टिनमा डुबेर १८ महिनाका बालकको मृत्यु भएको छ । जिल्ला प्रहरी कार्यालय धनुषाका अनुसार जिल्लाको क्षिरेश्वरनाथ नगरपालिका–८ दिगम्बरपुर टो",
-     "image": "https://npcdn.ratopati.com/media/news/dhanusha_bmC6nJydkL.jpg"
+     "published": "2026-12-02T04:51:02+00:00",
+     "summary": "काठमाडौँ । बाराको कोल्हवी नगरका रास्वपाका सचिवकी आमाको दाहसंस्कारमा सशस्त्र प्रहरीको टुकडीले सलामी दिएको घटनामा सशस्त्र प्रहरीले छानबिन थालेको छ । प्रचलन विपरित सलामी दिइएको भेटिएप",
+     "image": "https://npcdn.ratopati.com/media/news/salami_OG5YoD9THe.webp"
     },
     {
-     "title": "कर्णाली रंगशाला परिसरमा भीड बढेसँगै तनाव",
-     "url": "https://www.ujyaaloonline.com/detail/134057",
+     "title": "पुटिनको लक्जरी कार ‘ओरस’ मा देखिए सहबाज सरिफ, रुससँग विभिन्न सम्झौतामा सहमति",
+     "url": "https://dcnepal.com/2026/12/819846/",
+     "source": "DC Nepal (डीसी नेपाल)",
+     "published": "2026-12-02T04:50:51+00:00",
+     "summary": "काठमाडौं । पाकिस्तानका प्रधानमन्त्री सहबाज सरिफ रुसको चार दिने भ्रमणका क्रममा मङ्गलबार मस्को पुगेका छन्। उनको स्वागतका क्रममा सार्वजनिक भएका भिडियोहरूमा उनी रुसी लक्जरी कार &#8216;",
+     "image": ""
+    },
+    {
+     "title": "सामुदायिक विद्यालयमा विद्यार्थी फर्काउन सुधार अभियान सञ्चालन",
+     "url": "https://www.ujyaaloonline.com/detail/134059",
      "source": "Ujyaalo (उज्यालो)",
-     "published": "2026-12-02T04:23:00+00:00",
-     "summary": "सुर्खेतको कर्णाली रंगशालामा प्रवेशका लागि भीड बढेसँगै परिसरमा तनाव भएको छ ।",
-     "image": "https://www.ujyaaloonline.com/uploads/posts/Karnali-Rangasalaa-1796185346.JPG"
+     "published": "2026-12-02T04:50:47+00:00",
+     "summary": "म्याग्दीको भानु माध्यमिक विद्यालयमा विद्यार्थी फर्काउन स्थानीय समुदायले सुधार अभियान सञ्चालन गरेको छ ।",
+     "image": "https://www.ujyaaloonline.com/uploads/posts/Bhanu-Mavi-Magdi-1796186713.jpg"
     },
     {
-     "title": "सुन्तला खेतीले फेरिएको जीवन, विदेशमा रहेका सन्तान गाउँ फर्किन उत्साहित",
-     "url": "https://gorkhapatraonline.com/news/231227",
+     "title": "सत्यवती मेलाबाट ३५ लाख बढी भेटी सङ्कलन",
+     "url": "https://gorkhapatraonline.com/news/231240",
      "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-12-02T04:22:02+00:00",
-     "summary": "म्याग्दी, मङ्सिर १६ गते । धान खेतीबाट अपेक्षित आम्दानी लिन नसकेपछि दुई दशकअघि परम्परागत खेतीयोग्य जमिनमा सुन्तलाका बिरुवा रोप्नुभएका म्याग्दीको बेनी नगरपालिका–४ बास्कुनाका शेरबहादु",
-     "image": "https://gorkhapatraonline.com/storage/media/394446/conversions/sher-bhadur-kc-dampati--(1)-original.jpg"
+     "published": "2026-12-02T04:49:41+00:00",
+     "summary": "इमान सिं रानारामपुर (पाल्पा), मङ्सिर १६ गते । कार्तिक पूर्णिमाको अवसरमा सत्यवती मन्दिरमा लागेको चिच्याएर वर माग्ने मेलाबाट ३५ लाख १२ हजार रुपियाँ भेटी सङ्कलन भएको छ । तिनाउ गाउँपाल",
+     "image": "https://gorkhapatraonline.com/storage/media/394463/conversions/satyabati-original.jpg"
     },
     {
-     "title": "तयार छ कर्णाली",
-     "url": "https://gorkhapatraonline.com/news/231231",
+     "title": "हराउँदै परम्परागत घर",
+     "url": "https://gorkhapatraonline.com/news/231239",
      "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-12-02T04:21:31+00:00",
-     "summary": "पटक पटक मिति सारिएको १० औँ राष्ट्रिय खेलकुद प्रतियोगिता सञ्चालन हुने भएपछि सबै खेलप्रेमी र कर्णालीका बासिन्दामा खुसी र उत्साह छाएको छ । विसं. २०७९ असोजमा पोखरामा सम्पन्न नवौँ राष्ट",
-     "image": "https://gorkhapatraonline.com/storage/media/394450/conversions/karnali-stiduam-skt-1-original.jpg"
+     "published": "2026-12-02T04:49:14+00:00",
+     "summary": "जुम्ला समाचारदाता जुम्ला, मङ्सिर १६ गते । जुम्लामा आधुनिक घर निर्माण गर्ने मोह बढेसँगै परम्परागत शैलीमा ढुङ्गामाटो र काठ प्रयोग गरी बनाइएका घर हराउँदै जान थालेका छन् । कुनै समय गाउ",
+     "image": "https://gorkhapatraonline.com/storage/media/394462/conversions/Gotichaur---jumla---naurate-original.jpg"
     },
     {
-     "title": "विश्वप्रसिद्ध लगानीकर्ता वारेन बफेटको निधन",
-     "url": "https://gorkhapatraonline.com/news/231230",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-12-02T04:20:18+00:00",
-     "summary": "वासिङ्टन, मङ्सिर १६ गते । अमेरिकी अर्बपति वारेन बफेटको ९६ वर्षको उमेरमा मङ्गलबार निधन भएको छ । घाटामा रहेको न्यु इङ्ग्ल्यान्डको कपडा उद्योगलाई बर्कसायर ह्याथवेमा रूपान्तरण गरी इतिह",
-     "image": "https://gorkhapatraonline.com/storage/media/394449/conversions/WARREN-original.jpg"
-    },
-    {
-     "title": "‘उदयपुर सिमेन्ट सञ्चालनमा प्रधानमन्त्रीको विशेष चासो छ’",
-     "url": "https://www.ratopati.com/story/609005/the-prime-minister-has-special-interest-in-the-operation-of-udaipur-cement",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T04:19:19+00:00",
-     "summary": "उदयपुर । उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपककुमार साहले उदयपुर सिमेन्ट उद्योग जसरी पनि सञ्चालनमा ल्याउने बताएका छन् । उद्योगको मङ्गलबार निरीक्षणपछि उनले उक्त कुरा बताएका हुन् ।",
-     "image": "https://npcdn.ratopati.com/media/news/acmjxYCrcC.jpg"
-    },
-    {
-     "title": "नेकाङ गुफा",
-     "url": "https://baahrakhari.com/detail/508837",
-     "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-12-02T04:18:58+00:00",
-     "summary": "",
-     "image": ""
-    },
-    {
-     "title": "नियमित नहुँदा प्रतिभा पलायन",
-     "url": "https://gorkhapatraonline.com/news/231229",
-     "source": "Gorkhapatra (गोरखापत्र)",
-     "published": "2026-12-02T04:16:14+00:00",
-     "summary": "सुरसार थालेको चार वर्षपछि सुर्खेतले खेलाडीहरूको स्वागत गर्न पाएको छ । हुनुपर्ने विसं. २०८१ मै हो । पोखराले सुर्खेतलाई झन्डा हस्तान्तरण गर्दा जुन उत्साह कर्णाली प्रदेशले देखाएको थिय",
-     "image": "https://gorkhapatraonline.com/storage/media/394448/conversions/1000184383-original.jpg"
-    },
-    {
-     "title": "जनकपुरमा मोटरसाइकल दुर्घटना, दुई युवकको मृत्यु",
-     "url": "https://www.ratopati.com/story/609004/two-youths-die-in-motorcycle-accident-in-janakpur",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T04:16:03+00:00",
-     "summary": "जनकपुरधाम । धनुषाको जनकपुरधाम उपमहानगरपालिका–२३ बिन्धीस्थित जनकपुर–जलेश्वर सडकखण्डमा मोटरसाइकल दुर्घटना हुँदा दुई जनाको मृत्यु भएको छ । मंगलबार राति करिब ९ः२५ बजे माँ सोनासती पेट्र",
-     "image": "https://npcdn.ratopati.com/media/news/accident-durghatana-acc-cartoon_nRZRX5TBy7_ghOTEaKA0f.jpg"
-    },
-    {
-     "title": "भेनेजुएलाकी अन्तरिम राष्ट्रपतिद्वारा विपक्षी प्रदर्शनमा पक्राउ परेकालाई आममाफी दिने घोषणा",
-     "url": "https://baahrakhari.com/detail/508835",
-     "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-12-02T04:12:19+00:00",
-     "summary": "",
-     "image": ""
-    },
-    {
-     "title": "भारतमा संसद्को आकार ठुलो बनाउने तयारी : कसलाई लाभ, कसलाई घाटा ?",
-     "url": "https://www.ratopati.com/story/609003/preparations-to-enlarge-the-size-of-parliament-in-india-who-benefits-who-loses",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T04:11:17+00:00",
-     "summary": "नयाँ दिल्ली । भारतले आफ्नो संसद्को आकार बढाउने निर्णय गरेसँगै अब निर्वाचन क्षेत्रको सीमा कसरी निर्धारण हुन्छ र त्यसको राजनीतिक लाभ कसले पाउँछ भन्ने विषयमा बहस चर्किएको छ। प्रधानमन्",
-     "image": "https://npcdn.ratopati.com/media/news/pb_eN61qtjY9n.webp"
-    },
-    {
-     "title": "दूध कुण्डली",
-     "url": "https://baahrakhari.com/detail/508836",
-     "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-12-02T04:11:06+00:00",
-     "summary": "",
-     "image": ""
-    },
-    {
-     "title": "कृषि अनुदानको प्रलोभन देखाएर ५ करोड ८० लाख ठगी, चार जना पक्राउ",
-     "url": "https://www.imagekhabar.com/news/564697/",
+     "title": "गगनलाई सुनिल शर्माको चेतावनीः विपी, किसुनजी र गिरिजाबाबुको विरासत बोकेको कुर्सीमा बसेर रत्यौली नगर्नुस्",
+     "url": "https://www.imagekhabar.com/news/564699/",
      "source": "Image Khabar (इमेज खबर)",
-     "published": "2026-12-02T04:10:37+00:00",
-     "summary": "काठमाडौं । प्रधानमन्त्री कृषि आधुनिकीकरण कार्यक्रमअन्तर्गत सात करोड रुपैयाँ अनुदान उपलब्ध गराइदिने भन्दै पाँच करोड ८० लाख रुपैयाँ ठगी गरेको आरोपमा चार जना पक्राउ परेका छन्। नेपाल प",
+     "published": "2026-12-02T04:48:16+00:00",
+     "summary": "काठमाडौं । नेपाली काँग्रेसका नेता डा. सुनिल शर्माले पार्टीभित्र गुटबन्दी र नेताहरूले बन्द कोठामा बसेर नेतृत्व चयन गर्ने प्रवृत्तिविरुद्ध विद्रोह गर्न कार्यकर्तालाई आह्वान गर्नुभएको",
      "image": ""
     },
     {
-     "title": "सामाजिक सुरक्षा कोषमा विद्यालय कर्मचारीलाई समेट्न परिषद्को माग",
-     "url": "https://www.ratopati.com/story/609002/council-demands-inclusion-of-school-employees-in-social-security-fund",
+     "title": "‘अपाङ्गता भएका नागरिकहरूका लागि कानुन बनाउने काम गर्छु’",
+     "url": "https://www.ratopati.com/story/609012/i-work-to-make-laws-for-citizens-with-disabilities",
      "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T04:10:36+00:00",
-     "summary": "काठमाडौँ । ​नेपाल विद्यालय कर्मचारी परिषद् राष्ट्रिय समितिले सरकारी सेवामा कार्यरत करार कर्मचारी तथा सामुदायिक विद्यालयमा कार्यरत विभिन्न प्रकृतिका शिक्षकहरूलाई सामाजिक सुरक्षा कोष",
-     "image": "https://npcdn.ratopati.com/media/news/karmachari-parisadh_ZrITb83HEu.webp"
+     "published": "2026-12-02T04:48:11+00:00",
+     "summary": "काठमाडौँ । नारायण बहादुर बयक नेपाली कम्युनिस्ट पार्टी (नेकपा)बाट समानुपातिक सांसद हुन् । उनी समानुपातिक प्रणाली (घाइते/अपाङ्गता क्लस्टर) मार्फत सांसद बनेका हुन् । माओवादी जनयुद्धका",
+     "image": "https://npcdn.ratopati.com/media/news/sansad_2kXmb2FSKI.webp"
+    },
+    {
+     "title": "‘कार्यान्वयन गर्न सकेमा बीआरआई नेपालको लागि गेम चेन्जर परियोजना बन्न सक्छ’",
+     "url": "https://www.ratopati.com/story/609011/if-implemented-bri-could-become-a-game-changer-project-for-nepal",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T04:47:27+00:00",
+     "summary": "प्रधानमन्त्री वालेन्द्र (बालेन) शाहको चीन भ्रमणको तयारीसँगै बीआआईको चर्चा सुरु भएको छ । पछिल्ला वर्ष नेपालमा जुनसुकै सरकार बने पनि चीनको पहिलो प्राथमिकता नै बीआरआई हुन्छ । चीनले बी",
+     "image": "https://npcdn.ratopati.com/media/news/br_3AkpXeyfqX.webp"
+    },
+    {
+     "title": "ललितकला प्रज्ञा-प्रतिष्ठानकी पूर्वकुलपति रागिनी उपाध्यायको निधन",
+     "url": "https://dcnepal.com/2026/12/819842/",
+     "source": "DC Nepal (डीसी नेपाल)",
+     "published": "2026-12-02T04:42:21+00:00",
+     "summary": "काठमाडौं। नेपाल ललितकला प्रज्ञा-प्रतिष्ठानकी पूर्वकुलपति तथा वरिष्ठ चित्रकार रागिनी उपाध्याय (ग्रेला) को ६७ वर्षको उमेरमा निधन भएको छ। लामो समयदेखि क्यान्सर रोगबाट पीडित उनको भक्तप",
+     "image": ""
+    },
+    {
+     "title": "१०औं राष्ट्रिय खेलकुद उद्घाटनअघिको उल्लास (तस्वीरहरू)",
+     "url": "https://www.onlinekhabar.com/2026/12/2069098/the-excitement-before-the-opening-of-the-10th-national-games-photos",
+     "source": "Online Khabar (नेपाली)",
+     "published": "2026-12-02T04:41:26+00:00",
+     "summary": "उद्घाटनअघि कर्णालीको पहिचान झल्किने गरी झाँकी निकाल्ने तयारी गरिएको छ ।",
+     "image": ""
+    },
+    {
+     "title": "बसपार्क नबन्दा सास्ती",
+     "url": "https://gorkhapatraonline.com/news/231237",
+     "source": "Gorkhapatra (गोरखापत्र)",
+     "published": "2026-12-02T04:40:58+00:00",
+     "summary": "म्याग्दी समाचारदाताम्याग्दी, मङ्सिर १६ गते । म्याग्दीको मालिका गाउँपालिकाको केन्द्र दरबाङ बजारमा व्यवस्थित बसपार्क नहुँदा यात्रु र यातायात व्यवसायी समस्यामा छन् । सडक पुगेको दुई दश",
+     "image": "https://gorkhapatraonline.com/storage/media/394458/conversions/211-original.jpg"
     }
    ]
   }
