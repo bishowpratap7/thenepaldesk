@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T20:48:25.301884+00:00",
+ "generated_at": "2026-12-02T21:18:54.048880+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-02T20:48:25.301829+00:00",
+   "fetched_at": "2026-12-02T21:18:54.048842+00:00",
    "stale": false,
    "items": [
     {
@@ -27,6 +27,14 @@
      "source": "Nepalnews.com",
      "published": "2026-12-02T19:35:54+00:00",
      "summary": "Nepal News Evening Briefing | Wednesday, December 02, 2026&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
+    {
+     "title": "Government to pay medical expenses of those injured at National Games opening",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGctcTEwUllsOGdnZE9XdTNfdkctb3JzNldJbEJJa1Qtc1B0RnNUcWtBVWVYZmdkVC1VVVFJMmV6WlZtQnBlRDE2S1Jrc0kxNkZFSS1IaVpmXzdOQm1PZWlndHBHYmw0UlA2czRYaU5jS3cxc0pKNXM4TlNyMktjbHUyQThkemVlRlJobHlPNUdlejkxT3N5a3FyZ25tYWtRbmYzSGlTLVVkajJKVmF3NzhzTGlkVVN1R2c?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-12-02T18:26:03+00:00",
+     "summary": "Government to pay medical expenses of those injured at National Games opening&nbsp;&nbsp;Nepalnews.com",
      "image": ""
     },
     {
@@ -124,21 +132,29 @@
      "published": "2026-12-02T15:39:52+00:00",
      "summary": "Kathmandu. At least 17 people have died in clashes between supporters of political parties in Bangladesh in November. According to...",
      "image": ""
-    },
-    {
-     "title": "करदाता प्रोत्साहन कार्यक्रमका १६ विजेता घोषणा, एक जनालाई १० लाख",
-     "url": "https://nepalnews.com/2026/12/02/16-winners-of-the-taxpayer-incentive-program-announced-one-to-receive-rs-1-million/",
-     "source": "NepalNews",
-     "published": "2026-12-02T15:34:31+00:00",
-     "summary": "पोखरा । आन्तरिक राजस्व विभागले करदाता प्रोत्साहन उपहार कार्यक्रमअन्तर्गत मङ्सिर १ देखि १५ गतेसम्मका १६ जना विजेता घोषणा गरेको छ। बुधबार पोखरा उद्योग वाणिज्य संघको सभाहलमा आयोजित का",
-     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-02T20:48:25.301844+00:00",
+   "fetched_at": "2026-12-02T21:18:54.048858+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "गैरआवासीय नेपाली सम्बन्धी ऐन संशोधन विधेयकको मस्यौदामा ७ दिनभित्र सर्वसाधारणको राय माग",
+     "url": "https://www.khasokhas.com/238124",
+     "source": "Khasokhas",
+     "published": "2026-12-02T20:20:14+00:00",
+     "summary": "परराष्ट्र मन्त्रालयले “गैरआवासीय नेपाली सम्बन्धी केही नेपाल ऐनलाई संशोधन गर्न बनेको विधेयक” को मस्यौदा सर्वसाधारणको रायका लागि सार्वजनिक गरेको छ। मन्त्रालयले विधायन ऐन, २०८१ को दफा",
+     "image": ""
+    },
+    {
+     "title": "कोपमा १६ वर्षदेखि हिमालको मुद्दा उठाउँदै नेपाल, तर कमजोर कूटनीतिक लबिङले उपलब्धि सीमित",
+     "url": "https://www.khasokhas.com/238114",
+     "source": "Khasokhas",
+     "published": "2026-12-02T19:17:28+00:00",
+     "summary": "संयुक्त राष्ट्रसंघीय जलवायु परिवर्तन सम्मेलन (कोप) मा नेपालले हिमाल र जलवायु न्यायको मुद्दा उठाउन थालेको १६ वर्ष पूरा भएको छ। यो अवधिमा हिमाली क्षेत्रको संकटलाई अन्तर्राष्ट्रिय बहस",
+     "image": ""
+    },
     {
      "title": "अमेरिकामा बिक्री भइरहेको ‘नेपालको म्याड हनी’ मा प्रतिबन्धित नशालु रसायन फेला",
      "url": "https://www.khasokhas.com/238111",
@@ -196,22 +212,6 @@
      "image": ""
     },
     {
-     "title": "अदालत परिसरभित्र अध्यागमन पक्राउ रोक्ने नियमविरुद्ध ट्रम्प प्रशासनको निवेदन ओहायोका न्यायाधीशद्वारा खारेज",
-     "url": "https://www.khasokhas.com/238089",
-     "source": "Khasokhas",
-     "published": "2026-12-02T02:22:31+00:00",
-     "summary": "अमेरिकाको ओहायो राज्यस्थित एक संघीय न्यायाधीशले राष्ट्रपति डोनाल्ड ट्रम्प प्रशासनको निवेदन मंगलबार खारेज गरिदिएका छन् । कोलम्बसस्थित एक स्थानीय अदालत परिसरभित्र अमेरिकी आइसले गर्ने",
-     "image": ""
-    },
-    {
-     "title": "ट्रम्प प्रशासनको कडा आप्रवासन नीतिको असर: एक शताब्दीयता पहिलोपटक घट्दै अमेरिकी जनसङ्ख्या",
-     "url": "https://www.khasokhas.com/238087",
-     "source": "Khasokhas",
-     "published": "2026-12-02T01:53:02+00:00",
-     "summary": "राष्ट्रपति डोनाल्ड ट्रम्पको कडा आप्रवासन नीतिका कारण बसाइँसराइ दरमा भारी गिरावट आएसँगै यो वर्ष अमेरिकाको जनसङ्ख्या एक शताब्दीभन्दा बढी समयपछि पहिलोपटक घट्न सक्ने देखिएको छ। जनसङ्ख्",
-     "image": ""
-    },
-    {
      "title": "Non-resident Nepalis to get the same investment and property rights as Nepali citizens",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkc3a1VOZ1JtRDBNVjNaVEh0NVJLSE1CM0QycHotcXB6U2RlUjNfTGdlbFZPNi1nd0tXRDFDQjJXaFVaeEhjbEtGckZKNDhCMDIzVURKV2M1R05oYjNQeHFGVk1DYnlUeXNuV1NETVVoQ2xPc2FDRXRqaUtFdlVwdXJzbG1HUHVwWnZRZ2o4dkNJQ096WEJzV0tpblFmbW8zck9HNkc3dHhrRTV0ckFEYVFPdlNoZW0tWUt3RWFBc2U5NnR4OUxoOVduV3k?oc=5",
      "source": "The Kathmandu Post",
@@ -238,17 +238,9 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T20:48:25.301849+00:00",
+   "fetched_at": "2026-12-02T21:18:54.048862+00:00",
    "stale": false,
    "items": [
-    {
-     "title": "Government to pay medical expenses of those injured at National Games opening",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGctcTEwUllsOGdnZE9XdTNfdkctb3JzNldJbEJJa1Qtc1B0RnNUcWtBVWVYZmdkVC1VVVFJMmV6WlZtQnBlRDE2S1Jrc0kxNkZFSS1IaVpmXzdOQm1PZWlndHBHYmw0UlA2czRYaU5jS3cxc0pKNXM4TlNyMktjbHUyQThkemVlRlJobHlPNUdlejkxT3N5a3FyZ25tYWtRbmYzSGlTLVVkajJKVmF3NzhzTGlkVVN1R2c?oc=5",
-     "source": "Nepalnews.com",
-     "published": "2026-12-02T18:26:03+00:00",
-     "summary": "Government to pay medical expenses of those injured at National Games opening&nbsp;&nbsp;Nepalnews.com",
-     "image": ""
-    },
     {
      "title": "Nepal Highlights Mountain Issues at COP-31, Seeks Climate Finance",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcm5VbnVmdjE5UGFlTGk5dXEzNEJTSGdiT28xQ0UtQy00ZjdrVzJ0S3hRMW04elhjUHlXcmlvWm1CQktZNlp5QUlrY0tLdThhM2xDckMyd3FmaGJiU1JBZFVUN0dOMFFmOFctN2M0RUM3TGU3ampOcjRsM2RDNEJQSjF3MXR2cGFsOU5PaTlhQS1LQl9jMlU4VFI0SmZfQkNMRVJXeUp3aHN1MkxVM3JvLVBRSVkwUGJHbzlMQlA0eHF3RkphTEg0MUln?oc=5",
@@ -336,11 +328,19 @@
      "published": "2026-12-02T13:17:37+00:00",
      "summary": "Nepal-Malaysia Labor Dispute Creates Uncertainty for Nepali Workers&nbsp;&nbsp;Ratopati",
      "image": ""
+    },
+    {
+     "title": "CPN UML Arghakhanchi Mobilizes Organizations for Local Elections",
+     "url": "http://english.ratopati.com/story/89263/uml-arghakhanchi-decides-to-prepare-for-local-elections",
+     "source": "Ratopati",
+     "published": "2026-12-02T12:41:42+00:00",
+     "summary": "Arghakhanchi. CPN UML Arghakhanchi has decided to mobilize all levels of party organizations targeting the upcoming local level elections. The...",
+     "image": ""
     }
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-02T20:48:25.301851+00:00",
+   "fetched_at": "2026-12-02T21:18:54.048865+00:00",
    "stale": false,
    "items": [
     {
