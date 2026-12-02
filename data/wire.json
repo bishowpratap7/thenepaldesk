@@ -1,15 +1,31 @@
 {
- "generated_at": "2026-12-02T16:44:30.298074+00:00",
+ "generated_at": "2026-12-02T17:14:59.282567+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-02T16:44:30.298043+00:00",
+   "fetched_at": "2026-12-02T17:14:59.282533+00:00",
    "stale": false,
    "items": [
     {
-     "title": "Police Fire Shot to Control Vehicle Carrying 284kg Ganja",
+     "title": "36 Individuals Detained for Harassing Public Transport Passengers in Kathmandu's New Buspark Area",
+     "url": "http://english.ratopati.com/story/89287/36-people-arrested-for-harassing-passengers-at-new-bus-park",
+     "source": "Ratopati",
+     "published": "2026-12-02T17:01:12+00:00",
+     "summary": "Kathmandu. Thirty-six individuals who were causing trouble and behaving indecently to public transport passengers in Kathmandu's new buspark area have...",
+     "image": ""
+    },
+    {
+     "title": "Coordinated Efforts Needed for Rights of Persons with Disabilities",
+     "url": "http://english.ratopati.com/story/89286/collective-efforts-are-needed-for-the-rights-of-citizens-with-disabilities",
+     "source": "Ratopati",
+     "published": "2026-12-02T16:48:38+00:00",
+     "summary": "Kathmandu. Coordinated efforts among all three tiers of government are necessary for the rights of persons with disabilities. At a...",
+     "image": ""
+    },
+    {
+     "title": "Police Fire Shot to Control Vehicle Carrying Illegal Ganja",
      "url": "http://english.ratopati.com/story/89285/one-arrested-for-smuggling-marijuana-under-wedding-banner",
      "source": "Ratopati",
-     "published": "2026-12-02T16:33:36+00:00",
+     "published": "2026-12-02T16:34:02+00:00",
      "summary": "Dhanusha. Police have taken under control a vehicle smuggling ganja illegally by displaying a wedding banner, by firing a shot....",
      "image": ""
     },
@@ -116,27 +132,11 @@
      "published": "2026-12-02T14:53:18+00:00",
      "summary": "काठमाडौं। अस्ट्रेलियाको कुल गार्हस्थ्य उत्पादन (जीडीपी) सन् २०२६ को तेस्रो त्रैमासिकमा ०.३ प्रतिशतले मात्र वृद्धि भएको छ। जुलाईदेखि सेप्टेम्बरसम्मको यो वृद्धिदर अर्थशास्त्रीहरूको अ",
      "image": ""
-    },
-    {
-     "title": "National Dalit Commission Recommends Suspension of Dalit Surname List Amidst Controversy",
-     "url": "http://english.ratopati.com/story/89274/our-aim-is-not-to-erase-the-identity-of-the-newar-community",
-     "source": "Ratopati",
-     "published": "2026-12-02T14:45:00+00:00",
-     "summary": "Kathmandu. On the recommendation of the National Dalit Commission, a notice titled 'Definition and Surname List of Dalit Community' was...",
-     "image": ""
-    },
-    {
-     "title": "Australia's GDP Growth Slows in Q3 2026, Below Economist Forecasts",
-     "url": "http://english.ratopati.com/story/89277/australias-economic-growth-rate-weaker-than-expected",
-     "source": "Ratopati",
-     "published": "2026-12-02T14:38:11+00:00",
-     "summary": "Kathmandu. Australia's Gross Domestic Product (GDP) grew by 0.3 percent in the third quarter of 2026. According to public government...",
-     "image": ""
     }
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-02T16:44:30.298058+00:00",
+   "fetched_at": "2026-12-02T17:14:59.282549+00:00",
    "stale": false,
    "items": [
     {
@@ -238,7 +238,7 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T16:44:30.298062+00:00",
+   "fetched_at": "2026-12-02T17:14:59.282553+00:00",
    "stale": false,
    "items": [
     {
@@ -258,11 +258,11 @@
      "image": ""
     },
     {
-     "title": "Government of Nepal, European Union and United Nations Celebrate Progress on Gender Equality Through Empowered Women, Prosperous Nepal ‘My World, My Frame’ Photo Exhibition",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcndmNzNpV0NCZkE5d3pXRkY2LTFocTBwNG9LYnF5a25fZEd5T09YZUdmeVozM181U0VELVctNUxwdDRDRlg2ajkxQlYwV1VpcllsTDdlUnlqMmdNeVA4SFIzUWlWWW1EbzJSVTZLTm8tZmFSaXJfMWNxYmVJckNLNWk0ZkhwMUFVTHpIcVBSejdIQlpNS09Ud2NveFNhcGtrbjk3Q3lmSEIyWDlYYUdxeENUN29xajFjZmRaVw?oc=5",
-     "source": "UNICEF",
-     "published": "2026-12-02T14:32:22+00:00",
-     "summary": "Government of Nepal, European Union and United Nations Celebrate Progress on Gender Equality Through Empowered Women, Prosperous Nepal ‘My World, My Frame’ Photo Exhibition&nbsp;&n",
+     "title": "Australia's GDP Growth Slows in Q3 2026, Below Economist Forecasts",
+     "url": "http://english.ratopati.com/story/89277/australias-economic-growth-rate-weaker-than-expected",
+     "source": "Ratopati",
+     "published": "2026-12-02T14:38:11+00:00",
+     "summary": "Kathmandu. Australia's Gross Domestic Product (GDP) grew by 0.3 percent in the third quarter of 2026. According to public government...",
      "image": ""
     },
     {
@@ -340,9 +340,81 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-02T16:44:30.298065+00:00",
+   "fetched_at": "2026-12-02T17:14:59.282556+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "साधारण जीवन बिताएर असाधारण साम्राज्य बनाउने वारेनका यस्ता थिए जीवनमन्त्र",
+     "url": "https://baahrakhari.com/detail/508901",
+     "source": "Baahrakhari (बाह्रखरी)",
+     "published": "2026-12-02T17:07:59+00:00",
+     "summary": "",
+     "image": ""
+    },
+    {
+     "title": "पूर्वराष्ट्रपति भण्डारीद्वारा चित्रकार रागिनी उपाध्यायप्रति श्रद्धाञ्जली",
+     "url": "https://www.ratopati.com/story/609217/former-president-bhandari-pays-tribute-to-painter-ragini-upadhyay",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T17:04:03+00:00",
+     "summary": "काठमाडौँ । पूर्वराष्ट्रपति विद्यादेवी भण्डारीले नेपाल ललितकला प्रज्ञा–प्रतिष्ठानकी पूर्वकुलपति तथा वरिष्ठ चित्रकार रागिनी उपाध्यायको निधनप्रति दुःख व्यक्त गर्दै भावपूर्ण श्रद्धाञ्ज",
+     "image": "https://npcdn.ratopati.com/media/news/ragani3_8r6Dv5DMWa.webp"
+    },
+    {
+     "title": "नयाँ बसपार्कमा यात्रुलाई दुःख दिने ३६ जना पक्राउ",
+     "url": "https://www.ratopati.com/story/609216/36-people-arrested-for-harassing-passengers-at-new-bus-park",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T17:01:12+00:00",
+     "summary": "काठमाडौँ । काठमाडौँकाे नयाँ बसपार्क क्षेत्रमा सार्वजनिक यातायातका यात्रुलाई दुःख दिने र अभद्र व्यवहार गर्ने ३६ जनालाई प्रहरीले नियन्त्रणमा लिएको छ। जिल्ला प्रहरी परिसर काठमाडौँका अ",
+     "image": "https://rpcdn.ratopati.com/archived-media/naya-buspark.jpg"
+    },
+    {
+     "title": "तनहुँमा विद्यार्थी सवार बस दुर्घटना : यी हुन् ११ घाइते (सूचीसहित)",
+     "url": "https://www.ratopati.com/story/609215/bus-accident-involving-students-in-tanahun-these-are-the-11-injured-with-list",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T16:58:52+00:00",
+     "summary": "काठमाडौँ । तनहुँको बन्दीपुरमा शैक्षिक भ्रमणमा गएको विद्यार्थी सवार बस बुधबार दुर्घटना हुँदा एक विद्यार्थीको मृत्यु भएको छ भने ११ जना घाइते भएका छन् । मृत्यु हुनेमा काठमाडौँको तारके",
+     "image": "https://npcdn.ratopati.com/media/news/accident1_0hvvweueaj_opitpBEPf3.webp"
+    },
+    {
+     "title": "जलवायु लक्ष्य हासिल गर्न जर्मन कम्पनीहरूको लगानी अपर्याप्त : अनुसन्धान",
+     "url": "https://www.ratopati.com/story/609214/german-companies-investment-insufficient-to-achieve-climate-goals-research",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T16:54:02+00:00",
+     "summary": "काठमाडौँ । जर्मनीका कम्पनीहरूले जलवायु संरक्षणका क्षेत्रमा लगानी बढाए पनि मुलुकले निर्धारण गरेको जलवायु तटस्थताको लक्ष्य हासिल गर्न आवश्यक गतिमा प्रगति गर्न नसकेको एक अध्ययनले देखा",
+     "image": "https://rpcdn.ratopati.com/archived-media/Germany-Flag.png"
+    },
+    {
+     "title": "बाँके र बर्दियाका बिद्यालयमा असल अभ्यास आदानप्रदान",
+     "url": "https://gorkhapatraonline.com/news/231319",
+     "source": "Gorkhapatra (गोरखापत्र)",
+     "published": "2026-12-02T16:53:10+00:00",
+     "summary": "सिराज खानबाँके, मङ्सिर १६ गते । बाँके र बर्दियाका सामुदायिक तथा संस्थागत विद्यालयले पछिल्लो समय शैक्षिक गुणस्तर सुधारका लागि असल तथा नवीन अभ्यास गर्दै आएका छन् । विद्यालयले गरेका य",
+     "image": "https://gorkhapatraonline.com/storage/media/394588/conversions/bidhalay-dwara-abhyas-aadan-pardaan-original.jpg"
+    },
+    {
+     "title": "अपाङ्गता भएका नागरिकको अधिकारका लागि सामूहिक प्रयास आवश्यक",
+     "url": "https://www.ratopati.com/story/609212/collective-efforts-are-needed-for-the-rights-of-citizens-with-disabilities",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T16:48:47+00:00",
+     "summary": "काठमाडौँ । अपाङ्गता भएका नागरिकको अधिकारका लागि तीनै तहका सरकारबीच सामूहिक प्रयास आवश्यक रहेकामा जोड दिइएको छ । राष्ट्रिय अपाङ्ग महासङ्घले आज यहाँ आयोजना गरेको पत्रकार सम्मेलनमा अप",
+     "image": "https://npcdn.ratopati.com/media/news/apang_G4lXEpNYCI.webp"
+    },
+    {
+     "title": "विवाहको ब्यानर टाँसेर गाँजा तस्करी, २८४ किलो गाँजासहित एक जना पक्राउ",
+     "url": "https://khabarhub.com/2026/02/1054003/",
+     "source": "Khabarhub (नेपाली)",
+     "published": "2026-12-02T16:44:56+00:00",
+     "summary": "धनुषा &#8211; विवाहको ब्यानर टाँसेर गाँजा तस्करी गरिरहेको विङ्गर हाइसलाई प्रहरीले गोली प्रहार गरेर नियन्त्रणमा लिएको छ । धनुषामा प्रहरीले उक्त सवारीबाट करिब २८४ किलो गाँजा बरामद गर",
+     "image": ""
+    },
+    {
+     "title": "प्राविधिक प्रहरी उपरीक्षक रामेश्वर अधिकारी एसएसपीमा बढुवा सिफारिस",
+     "url": "https://www.ratopati.com/story/609211/recommendation-for-promotion-of-technical-superintendent-of-police-rameshwor-adhikari-to-ssp",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T16:44:31+00:00",
+     "summary": "काठमाडौँ । नेपाल प्रहरीको प्राविधिकतर्फ रिक्त रहेको प्रहरी वरिष्ठ उपरीक्षक (एसएसपी) पदमा प्रहरी उपरीक्षक (एसपी) रामेश्वर अधिकारी बढुवाका लागि सिफारिस भएका छन् । गृह मन्त्रालयस्थित ",
+     "image": "https://rpcdn.ratopati.com/media/albums/ssp123_jcrcXX3Atm.jpg"
+    },
     {
      "title": "एआईबारे अन्तर्राष्ट्रिय सम्मेलन हुँदै",
      "url": "https://baahrakhari.com/detail/508900",
@@ -368,7 +440,7 @@
      "image": "https://npcdn.ratopati.com/media/news/3yGrRJQS0W.jpg"
     },
     {
-     "title": "विवाहको ब्यानर टाँसेर गाँजा तस्करी,  एक जना पक्राउ",
+     "title": "विवाहको ब्यानर टाँसेर चलाइएको गाडीमा भेटियो २८३ किलो गाँजा",
      "url": "https://www.ratopati.com/story/609209/one-arrested-for-smuggling-marijuana-under-wedding-banner",
      "source": "Ratopati (नेपाली)",
      "published": "2026-12-02T16:34:02+00:00",
@@ -397,78 +469,6 @@
      "source": "Online Khabar (नेपाली)",
      "published": "2026-12-02T16:27:43+00:00",
      "summary": "काठमाडौं । नेपाली उद्यमीद्वय रामप्रसाद रिमाल र लक्ष्मणप्रसाद रिमालले विकास गरेको डिजिटल ठेगाना प्रणाली ‘कताहो’ले ‘शार्क ट्यांक नेपाल’बाट ७ करोड ५० लाख रुपैयाँ लगानी प्राप्त गरेको छ",
-     "image": ""
-    },
-    {
-     "title": "प्रथम स्यात प्रिमियम लिग बिहीबारदेखि, १० टाेली सहभागी",
-     "url": "https://www.ratopati.com/story/609208/first-syat-premium-league-from-thursday-10-teams-participating",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T16:25:40+00:00",
-     "summary": "काठमाडौँ। स्कुल्स एलायन्स फर एकेडेमिक ट्रान्सफर्मेसन (स्यात) को आयोजनामा ‘प्रथम स्यात प्रिमियम लिग (एसपिएल सिजन–१)’ क्रिकेट प्रतियोगिता हुने भएको छ। आयोजकका अनुसार प्रतियोगितामा स्",
-     "image": "https://npcdn.ratopati.com/media/news/player_jx3aAvT3x4.webp"
-    },
-    {
-     "title": "दशौँ राष्ट्रिय खेलकुद प्रतियोगिता : तेक्वान्दोमा पाँच स्वर्ण पदकको टुङ्गो",
-     "url": "https://www.thahakhabar.com/detail/312894",
-     "source": "Thaha Khabar (थाहा खबर)",
-     "published": "2026-12-02T16:20:00+00:00",
-     "summary": "",
-     "image": "https://www.thahakhabar.com/uploads/posts/pumse-1796228393.jpg"
-    },
-    {
-     "title": "तरुण दलको केन्द्रीय समितिमा १३८ जना मनोनीत (सूची)",
-     "url": "https://www.ratopati.com/story/609206/138-people-nominated-to-tarun-dals-central-working-committee",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T16:18:39+00:00",
-     "summary": "काठमाडाैँ। नेपाली कांग्रेसकाे युवा दस्ता तरुण दलकाे केन्द्रीय कार्यसमितिमा १३८ जना मनाेनीत भएका छन्। बुधबार अध्यक्ष मनिष काेइरालाले उनीहरूलाई केन्द्रीय समितिमा मनाेनीत गरेका हुन्। ",
-     "image": "https://rpcdn.ratopati.com/media/albums/Tarun-Dal_1QsMRyz1YA.jpg"
-    },
-    {
-     "title": "साउदीमा  नेपालीका लागि न्यायोचित  रोजगारी सुनिश्चित गर्न  सरकारको आग्रह",
-     "url": "https://baahrakhari.com/detail/508898",
-     "source": "Baahrakhari (बाह्रखरी)",
-     "published": "2026-12-02T16:16:25+00:00",
-     "summary": "",
-     "image": ""
-    },
-    {
-     "title": "१० बजे १० समाचार : भद्रगोल उद्घाटन, पूर्वमुख्यसचिव अर्यालले स्विकारे गल्ती",
-     "url": "https://www.ratopati.com/story/609188/10-news-at-10",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T16:15:00+00:00",
-     "summary": "आज २०८३ मंसिर १६ गते बुधबार । आज दिनभरका मुख्य १० घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१० बजे १० समाचार’मा प्रस्तुत गरेका छौँ– न्यायालय सर्वोच्च अदालतमा संवैधानिक इजलास गठनको",
-     "image": "https://npcdn.ratopati.com/media/news/10_tjb0cPIRbk.webp"
-    },
-    {
-     "title": "म्याग्दीको मालिकामा खानेपानीको पाइप तान्ने क्रममा लडेर युवकको मृत्यु",
-     "url": "https://dcnepal.com/2026/12/820095/",
-     "source": "DC Nepal (डीसी नेपाल)",
-     "published": "2026-12-02T16:10:10+00:00",
-     "summary": "म्याग्दी । म्याग्दीको मालिका गाउँपालिका-६ साँगाबोटमा खानेपानीको पाइप तान्ने क्रममा बुधबार भिरबाट लडेर एक युवकको मृत्यु भएको छ। मृत्यु हुनेमा मालिका-६ का लिलबहादुर फगामी रहेको जिल्ल",
-     "image": ""
-    },
-    {
-     "title": "दशौं राष्ट्रिय खेलकुद : तेक्वान्दोमा आर्मीले पहिलो दिनमै जित्यो ५ स्वर्णसहित १० पदक",
-     "url": "https://www.setopati.com/sports/NationalGames/403895",
-     "source": "Setopati (सेतोपाटी)",
-     "published": "2026-12-02T16:02:00+00:00",
-     "summary": "दशौं राष्ट्रिय खेलकुदअन्तर्गत तेक्वान्दोको पहिलो दिन पुम्सेतर्फ ५ स्वर्णको टुंगो लगोको छ। त्यसमा आर्मीले सर्वाधिक ४ स्वर्ण जित्यो भने बाँकी १ स्वर्ण पुलिसले हात पार्‍यो। आर्मीका यु",
-     "image": ""
-    },
-    {
-     "title": "कोदाली भेन्चरले पायो शार्क ट्यांक नेपालबाट साढे दुई करोड लगानी",
-     "url": "https://www.onlinekhabar.com/2026/12/2069624/kodali-ventures-receives-rs-25-million-investment-from-shark-tank-nepal",
-     "source": "Online Khabar (नेपाली)",
-     "published": "2026-12-02T15:59:46+00:00",
-     "summary": "काठमाडौं । नेपाली मौलिक तथा रैथाने खाद्य पदार्थको उत्पादन गर्दै आएको ब्रान्ड ‘कोदाली भेन्चर’ले ‘शार्क ट्यांक नेपाल’बाट २ करोड ५० लाख रुपैयाँ लगानी प्राप्त गरेको छ । बुधबारदेखि सुरु",
-     "image": ""
-    },
-    {
-     "title": "नेपाली क्रिकेटका तीन पूर्वस्टार विदेशी भूमिकामा, शरद युगान्डामा, ज्ञानेन्द्र यूएईमा र विनोद मलेसियामा",
-     "url": "https://www.setopati.com/sports/cricket/403894",
-     "source": "Setopati (सेतोपाटी)",
-     "published": "2026-12-02T15:58:00+00:00",
-     "summary": "केही महिनाको अन्तरालमा नेपाली क्रिकेटका तीन परिचित अनुहार विदेशी क्रिकेटको फरक–फरक जिम्मेवारीमा पुगेका छन्। उनीहरूमध्ये दुई जना प्रशिक्षकका रूपमा मैदानमा देखिँदा एक जना क्रिकेट प्र",
      "image": ""
     }
    ]
