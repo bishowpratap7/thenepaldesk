@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T19:17:00.143548+00:00",
+ "generated_at": "2026-12-02T19:47:29.700441+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-02T19:17:00.143507+00:00",
+   "fetched_at": "2026-12-02T19:47:29.700390+00:00",
    "stale": false,
    "items": [
     {
@@ -136,7 +136,7 @@
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-02T19:17:00.143523+00:00",
+   "fetched_at": "2026-12-02T19:47:29.700406+00:00",
    "stale": false,
    "items": [
     {
@@ -238,9 +238,17 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T19:17:00.143527+00:00",
+   "fetched_at": "2026-12-02T19:47:29.700410+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "Government to pay medical expenses of those injured at National Games opening",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGctcTEwUllsOGdnZE9XdTNfdkctb3JzNldJbEJJa1Qtc1B0RnNUcWtBVWVYZmdkVC1VVVFJMmV6WlZtQnBlRDE2S1Jrc0kxNkZFSS1IaVpmXzdOQm1PZWlndHBHYmw0UlA2czRYaU5jS3cxc0pKNXM4TlNyMktjbHUyQThkemVlRlJobHlPNUdlejkxT3N5a3FyZ25tYWtRbmYzSGlTLVVkajJKVmF3NzhzTGlkVVN1R2c?oc=5",
+     "source": "Nepalnews.com",
+     "published": "2026-12-02T18:26:03+00:00",
+     "summary": "Government to pay medical expenses of those injured at National Games opening&nbsp;&nbsp;Nepalnews.com",
+     "image": ""
+    },
     {
      "title": "Nepal Highlights Mountain Issues at COP-31, Seeks Climate Finance",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcm5VbnVmdjE5UGFlTGk5dXEzNEJTSGdiT28xQ0UtQy00ZjdrVzJ0S3hRMW04elhjUHlXcmlvWm1CQktZNlp5QUlrY0tLdThhM2xDckMyd3FmaGJiU1JBZFVUN0dOMFFmOFctN2M0RUM3TGU3ampOcjRsM2RDNEJQSjF3MXR2cGFsOU5PaTlhQS1LQl9jMlU4VFI0SmZfQkNMRVJXeUp3aHN1MkxVM3JvLVBRSVkwUGJHbzlMQlA0eHF3RkphTEg0MUln?oc=5",
@@ -263,14 +271,6 @@
      "source": "Ratopati",
      "published": "2026-12-02T14:38:11+00:00",
      "summary": "Kathmandu. Australia's Gross Domestic Product (GDP) grew by 0.3 percent in the third quarter of 2026. According to public government...",
-     "image": ""
-    },
-    {
-     "title": "Government of Nepal, European Union and United Nations Celebrate Progress on Gender Equality Through Empowered Women, Prosperous Nepal ‘My World, My Frame’ Photo Exhibition",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcndmNzNpV0NCZkE5d3pXRkY2LTFocTBwNG9LYnF5a25fZEd5T09YZUdmeVozM181U0VELVctNUxwdDRDRlg2ajkxQlYwV1VpcllsTDdlUnlqMmdNeVA4SFIzUWlWWW1EbzJSVTZLTm8tZmFSaXJfMWNxYmVJckNLNWk0ZkhwMUFVTHpIcVBSejdIQlpNS09Ud2NveFNhcGtrbjk3Q3lmSEIyWDlYYUdxeENUN29xajFjZmRaVw?oc=5",
-     "source": "UNICEF",
-     "published": "2026-12-02T14:32:22+00:00",
-     "summary": "Government of Nepal, European Union and United Nations Celebrate Progress on Gender Equality Through Empowered Women, Prosperous Nepal ‘My World, My Frame’ Photo Exhibition&nbsp;&n",
      "image": ""
     },
     {
@@ -325,7 +325,7 @@
      "title": "Foreign Minister Khanal, German ambassador discuss strengthening bilateral cooperation",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdWlqVjBDa0tnVUFiSklQdEY1RHhVMHY0eFIwUzFyeWliTHktdGs1YzZySXNRTUIweVJZWWdVdE5hR3RIX05ISWY1X2p5akJ3UVBKa216d2pteVBoZkxyVVZVUDZ2V3RkUC1Ea25uSEpvNDZqY0lYY2hueXI4TWVnMjR0ajBkOXU4YkZxZVA0d212SklKT3haRlF2b3FkbnZIUVUweUJaN25MNkFHa0I2ZTVYOXVUYWpWaGcxT2NxM0RWYm5wZ2J3?oc=5",
      "source": "Nepalnews.com",
-     "published": "2026-12-02T13:36:24+00:00",
+     "published": "2026-12-02T13:35:39+00:00",
      "summary": "Foreign Minister Khanal, German ambassador discuss strengthening bilateral cooperation&nbsp;&nbsp;Nepalnews.com",
      "image": ""
     },
@@ -340,9 +340,17 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-02T19:17:00.143530+00:00",
+   "fetched_at": "2026-12-02T19:47:29.700413+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "पाल्पामा तीन सय ६३ एचआइभी सङ्क्रमित",
+     "url": "https://www.ratopati.com/story/609221/363-hiv-infected-in-palpa",
+     "source": "Ratopati (नेपाली)",
+     "published": "2026-12-02T19:25:08+00:00",
+     "summary": "पाल्पा । जिल्लामा हालसम्म एचआइभी सङ्क्रमितको सङ्ख्या ३६३ पुगेको छ । स्वास्थ्य कार्यालय पाल्पाका प्रमुख गौरव ढकालका अनुसार मङ्सिर पहिलो हप्तासम्मको तथ्याङ्क अनुसार १९७ महिला र १६६ प",
+     "image": "https://npcdn.ratopati.com/media/news/palpa_x8jognuxc8_BxrpeHWV2v.jpg"
+    },
     {
      "title": "दसौँ राष्ट्रिय खेलकुद: ई–फुटबलमा लुम्बिनीका क्षेत्रीलाई स्वर्ण",
      "url": "https://www.ratopati.com/story/609220/10th-national-games-lumbinis-chhetri-wins-gold-in-e-football",
@@ -462,14 +470,6 @@
      "published": "2026-12-02T17:04:03+00:00",
      "summary": "काठमाडौँ । पूर्वराष्ट्रपति विद्यादेवी भण्डारीले नेपाल ललितकला प्रज्ञा–प्रतिष्ठानकी पूर्वकुलपति तथा वरिष्ठ चित्रकार रागिनी उपाध्यायको निधनप्रति दुःख व्यक्त गर्दै भावपूर्ण श्रद्धाञ्ज",
      "image": "https://npcdn.ratopati.com/media/news/ragani3_8r6Dv5DMWa.webp"
-    },
-    {
-     "title": "नयाँ बसपार्कमा यात्रुलाई दुःख दिने ३६ जना पक्राउ",
-     "url": "https://www.ratopati.com/story/609216/36-people-arrested-for-harassing-passengers-at-new-bus-park",
-     "source": "Ratopati (नेपाली)",
-     "published": "2026-12-02T17:01:12+00:00",
-     "summary": "काठमाडौँ । काठमाडौँकाे नयाँ बसपार्क क्षेत्रमा सार्वजनिक यातायातका यात्रुलाई दुःख दिने र अभद्र व्यवहार गर्ने ३६ जनालाई प्रहरीले नियन्त्रणमा लिएको छ। जिल्ला प्रहरी परिसर काठमाडौँका अ",
-     "image": "https://rpcdn.ratopati.com/archived-media/naya-buspark.jpg"
     }
    ]
   }
