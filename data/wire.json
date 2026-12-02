@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T16:13:23.669044+00:00",
+ "generated_at": "2026-12-02T16:14:00.812125+00:00",
  "sections": {
   "top_nepal": {
-   "fetched_at": "2026-12-02T16:13:23.669013+00:00",
+   "fetched_at": "2026-12-02T16:14:00.812067+00:00",
    "stale": false,
    "items": [
     {
@@ -136,9 +136,17 @@
    ]
   },
   "diaspora": {
-   "fetched_at": "2026-12-02T16:13:23.669028+00:00",
+   "fetched_at": "2026-12-02T16:14:00.812089+00:00",
    "stale": false,
    "items": [
+    {
+     "title": "अमेरिकाको निजी क्षेत्रमा नोभेम्बरमा ७६ हजार रोजगारी थपियो, स्वास्थ्य र आतिथ्य क्षेत्र अग्रस्थानमा",
+     "url": "https://www.khasokhas.com/238106",
+     "source": "Khasokhas",
+     "published": "2026-12-02T15:07:59+00:00",
+     "summary": "अमेरिकी निजी क्षेत्रका रोजगारदाताहरूले नोभेम्बर महिनामा स्थिर गतिमा रोजगारी सिर्जना गरेका छन्। पेरोल प्रोसेसिङ कम्पनी एडीपीले बुधबार सार्वजनिक गरेको प्रतिवेदन अनुसार नोभेम्बरमा कुल",
+     "image": ""
+    },
     {
      "title": "क्यालिफोर्नियाको ग्रोसरी स्टोरभित्र पसेर आइस एजेन्टको धरपकड, बचाउन खोज्ने सहकर्मीमाथि पेपर स्प्रे प्रहार",
      "url": "https://www.khasokhas.com/238102",
@@ -196,14 +204,6 @@
      "image": ""
     },
     {
-     "title": "अमेरिकामा ३ हजारदेखि १० हजार डलरसम्म नगद कारोबारमा बैंकले राख्नुपर्छ पाँच वर्षसम्म विवरण",
-     "url": "https://www.khasokhas.com/238078",
-     "source": "Khasokhas",
-     "published": "2026-12-02T00:25:49+00:00",
-     "summary": "अमेरिकामा ३ हजारदेखि १० हजार डलरसम्म नगद प्रयोग गरेर मनी अर्डर, क्यासियर चेक वा अन्य निश्चित प्रकारका बैंक चेक खरिद गर्दा अब बैंक तथा वित्तीय सेवा प्रदायकले खरिदकर्ताको पहिचानसम्बन",
-     "image": ""
-    },
-    {
      "title": "Non-resident Nepalis to get the same investment and property rights as Nepali citizens",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkc3a1VOZ1JtRDBNVjNaVEh0NVJLSE1CM0QycHotcXB6U2RlUjNfTGdlbFZPNi1nd0tXRDFDQjJXaFVaeEhjbEtGckZKNDhCMDIzVURKV2M1R05oYjNQeHFGVk1DYnlUeXNuV1NETVVoQ2xPc2FDRXRqaUtFdlVwdXJzbG1HUHVwWnZRZ2o4dkNJQ096WEJzV0tpblFmbW8zck9HNkc3dHhrRTV0ckFEYVFPdlNoZW0tWUt3RWFBc2U5NnR4OUxoOVduV3k?oc=5",
      "source": "The Kathmandu Post",
@@ -238,7 +238,7 @@
    ]
   },
   "politics": {
-   "fetched_at": "2026-12-02T16:13:23.669032+00:00",
+   "fetched_at": "2026-12-02T16:14:00.812094+00:00",
    "stale": false,
    "items": [
     {
@@ -340,7 +340,7 @@
    ]
   },
   "nepali": {
-   "fetched_at": "2026-12-02T16:13:23.669034+00:00",
+   "fetched_at": "2026-12-02T16:14:00.812096+00:00",
    "stale": false,
    "items": [
     {
@@ -377,7 +377,7 @@
     },
     {
      "title": "कोप–३१ को उपलब्धि समीक्षा तथा आगामी रणनीतिबारे परराष्ट्र र कृषिमन्त्रीबिच छलफल",
-     "url": "https://www.gorkhapatraonline.com/news/231315",
+     "url": "https://gorkhapatraonline.com/news/231315",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-12-02T15:57:58+00:00",
      "summary": "काठमाडौँ, मङ्सिर १६ गते । संयुक्त राष्ट्रसङ्घीय जलवायु परिवर्तनसम्बन्धी सम्मेलन (कोप–३१) मा नेपालको सहभागिता, उपलब्धि, उठाइएका प्रमुख मुद्दा तथा आगामी कार्यदिशाका विषयमा परराष्ट्र.",
@@ -441,7 +441,7 @@
     },
     {
      "title": "भिरबाट लडेर एकको मृत्यु",
-     "url": "https://www.gorkhapatraonline.com/news/231314",
+     "url": "https://gorkhapatraonline.com/news/231314",
      "source": "Gorkhapatra (गोरखापत्र)",
      "published": "2026-12-02T15:43:59+00:00",
      "summary": "अमरराज नहर्कीतनहुँ, मङ्सिर १६ गते । तनहुँको व्यास नगरपालिका–१२ गौडापहरास्थित जङ्गलको भिरबाट लडेर एक महिलाको मृत्यु भएको छ ।मृत्यु हुनेमा व्यास नगरपालिका–१२ निवासी ५७ वर्षीया शान्ति",
